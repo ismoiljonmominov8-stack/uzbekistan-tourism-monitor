@@ -1,9 +1,3 @@
-2026-11-26 04:59:12 getUpdates offset=182455032 pending=3 got=0 kinds=[]
-2026-11-26 05:00:03 getUpdates offset=182455032 pending=3 got=0 kinds=[]
-2026-11-26 05:00:53 getUpdates offset=182455032 pending=3 got=0 kinds=[]
-2026-11-26 05:01:43 getUpdates offset=182455032 pending=3 got=0 kinds=[]
-2026-11-26 05:02:33 getUpdates offset=182455032 pending=3 got=0 kinds=[]
-2026-11-26 05:03:23 getUpdates offset=182455032 pending=3 got=0 kinds=[]
 2026-11-26 05:04:13 getUpdates offset=182455032 pending=3 got=0 kinds=[]
 2026-11-26 05:05:03 getUpdates offset=182455032 pending=3 got=0 kinds=[]
 2026-11-26 05:05:53 getUpdates offset=182455032 pending=3 got=0 kinds=[]
@@ -198,3 +192,9 @@
 2026-11-29 05:21:01 getUpdates offset=182455035 pending=8 got=0 kinds=[]
 2026-11-29 05:21:01 getUpdates offset=182455035 pending=8 got=0 kinds=[]
 2026-11-29 05:21:04 getUpdates offset=182455035 pending=8 got=0 kinds=[]
+2026-11-29 05:38:13 getUpdates offset=182455035 pending=8 got=2 kinds=['callback_query', 'callback_query']
+2026-11-29 05:38:13 not an event (type infrastructure): e9aa515979e5
+2026-11-29 05:38:14 press handled: ok e9aa515979e5
+2026-11-29 05:38:14 not an event (type infrastructure): f367a1489f42
+2026-11-29 05:38:14 press handled: ok f367a1489f42
+2026-11-29 05:38:14 getUpdates offset=182455037 pending=6 got=0 kinds=[]
