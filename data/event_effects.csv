@@ -82,7 +82,7 @@ E2026-12,2026-10-28,flight,tr,"Pegasus Airlines Istanbuldan Buxoro (14-dek), And
 E2026-13,2026-10-29,politics,tr,"Turkiy davlatlar tashkiloti sammiti, Anqara (29–30 oktabr 2026), Prezident Mirziyoyev ishtirokida",ok,,,,,,,,,waiting,,E2026-12,False,some,—,1.36,1.84,7.0,,,
 E2026-14,2026-11-10,marketing,ja,"NHK BS «Sekai Fureai Machiaruki»: «Silk Road: Blue Capital Samarkand» (10-noyabr 21:00 JST, takror 12-noyabr NHK BS4K)",ok,,,,,,,,,waiting,,,False,some,—,1.38,2.75,7.0,,,
 E2026-15,2026-11-06,flight,kk,O'zbekiston va Qozog'iston o'rtasidagi aviaqatnovlar soni oshirilmoqda,ok,,,,,,,,,waiting,,E2026-17 E2026-18 E2026-19,False,none,—,1.1,1.38,7.0,,,
-E2026-16,2026-11-29,flight,kk, Nukus va Atyrau shaharlari o'rtasida yangi aviaqatnov ochiladi,partial,,,,,,,,,waiting,,,False,none,—,0.93,1.15,5.0,,,
+E2026-16,2026-11-29,flight,kk, Nukus va Atyrau shaharlari o'rtasida yangi aviaqatnov ochiladi,partial,,,,,,,,,waiting,,,False,none,—,0.89,1.15,6.0,,,
 E2026-17,2026-11-07,flight,kk,Qozog'iston va O'zbekiston o'rtasidagi aviaqatnovlar soni oshiriladi,ok,,,,,,,,,waiting,,E2026-15 E2026-18 E2026-19,False,none,—,0.99,1.38,7.0,,,
 E2026-18,2026-11-10,flight,kk,Qozog'iston va Xitoy bilan parvozlar soni oshiriladi,ok,,,,,,,,,waiting,,E2026-15 E2026-17 E2026-19,False,none,—,1.02,1.4,7.0,,,
 E2026-18,2026-11-10,flight,zh,Qozog'iston va Xitoy bilan parvozlar soni oshiriladi,ok,,,,,,,,,waiting,,E2026-19,False,none,—,0.68,0.79,7.0,,,
