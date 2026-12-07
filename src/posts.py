@@ -166,6 +166,39 @@ def _trends_lines() -> list[str]:
         return []
 
 
+
+def weekly_chart(weeks, path):
+    """Small multiples: one panel per market with its own scale (a shared index made the 10 lines pile up in one
+    band and look alike). Bars = weekly views; last week coloured green/red with its change vs the week before."""
+    from matplotlib.ticker import FuncFormatter
+    cols = sorted(weeks.columns, key=lambda c: -weeks[c].iloc[-4:].sum())   # biggest markets first
+    n, ncol = len(cols), 5
+    nrow = -(-n // ncol)
+    fig, axes = plt.subplots(nrow, ncol, figsize=(12, 2.5 * nrow + 0.6), dpi=150)
+    axes = list(axes.flatten()) if hasattr(axes, "flatten") else [axes]
+    x = range(len(weeks))
+    for ax, lang in zip(axes, cols):
+        v = weeks[lang].values
+        chg = v[-1] / v[-2] - 1 if v[-2] else 0
+        last = "#3E6B4F" if chg >= 0.05 else "#9B3B32" if chg <= -0.05 else "#C9A04A"
+        ax.bar(x, v, color=["#B9C2D0"] * (len(v) - 1) + [last], width=0.75)
+        ax.set_title(f"{market_name(lang)}  {chg:+.0%}", fontsize=10.5, loc="left",
+                     color=last if abs(chg) >= 0.05 else "#14213D", fontweight="bold")
+        ax.yaxis.set_major_formatter(FuncFormatter(lambda y, _: (f"{y/1000:.0f}k" if y >= 10000 else f"{y/1000:.1f}".rstrip("0").rstrip(".") + "k")
+                                                     if y >= 1000 else f"{y:.0f}"))
+        ax.set_xticks([0, len(v) - 1])
+        ax.set_xticklabels([weeks.index[0].strftime("%d.%m"), weeks.index[-1].strftime("%d.%m")], fontsize=8)
+        ax.tick_params(axis="y", labelsize=8)
+        ax.spines[["top", "right"]].set_visible(False)
+        ax.grid(axis="y", alpha=0.25)
+        ax.set_ylim(0, max(v) * 1.15)
+    for ax in axes[n:]:
+        ax.axis("off")
+    fig.suptitle(t("weekly_caption"), fontsize=12, x=0.01, ha="left")
+    fig.tight_layout(rect=(0, 0, 1, 0.95))
+    fig.savefig(path)
+    plt.close(fig)
+
 def weekly():
     wide = pageviews.market_daily(pageviews.load())
     if len(wide) < 7 * 13:
@@ -184,18 +217,7 @@ def weekly():
 
     config.CHARTS.mkdir(exist_ok=True)
     path = config.CHARTS / "weekly.png"
-    fig, ax = plt.subplots(figsize=(9, 5), dpi=150)
-    for lang in index.columns:
-        style = "--" if config.MARKETS[lang]["flag"] == "🌐" else "-"
-        ax.plot(index.index, index[lang], style, linewidth=2, label=config.MARKETS[lang]["en"])
-    ax.axhline(100, color="#999", linewidth=0.8)
-    ax.set_title(t("weekly_caption"), fontsize=11)
-    ax.legend(ncol=3, fontsize=8, frameon=False)
-    ax.spines[["top", "right"]].set_visible(False)
-    ax.grid(axis="y", alpha=0.3)
-    fig.tight_layout()
-    fig.savefig(path)
-    plt.close(fig)
+    weekly_chart(weeks, path)
 
     change = weeks.iloc[-1] / weeks.iloc[-2] - 1
     start = (last_full - pd.Timedelta(days=6)).strftime("%d.%m")
