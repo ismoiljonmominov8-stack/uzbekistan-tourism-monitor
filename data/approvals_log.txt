@@ -1,11 +1,3 @@
-2026-12-06 15:39:59 getUpdates offset=182455045 pending=13 got=0 kinds=[]
-2026-12-06 15:39:59 getUpdates offset=182455045 pending=13 got=0 kinds=[]
-2026-12-06 15:40:02 getUpdates offset=182455045 pending=13 got=0 kinds=[]
-2026-12-06 18:51:56 getUpdates offset=182455045 pending=13 got=0 kinds=[]
-2026-12-07 00:46:24 getUpdates offset=182455045 pending=13 got=0 kinds=[]
-2026-12-07 04:50:43 getUpdates offset=182455045 pending=13 got=0 kinds=[]
-2026-12-07 04:51:33 getUpdates offset=182455045 pending=13 got=0 kinds=[]
-2026-12-07 04:52:23 getUpdates offset=182455045 pending=13 got=0 kinds=[]
 2026-12-07 04:53:13 getUpdates offset=182455045 pending=13 got=0 kinds=[]
 2026-12-07 04:54:03 getUpdates offset=182455045 pending=13 got=0 kinds=[]
 2026-12-07 04:54:53 getUpdates offset=182455045 pending=13 got=0 kinds=[]
@@ -198,3 +190,11 @@
 2026-12-09 19:35:42 getUpdates offset=182455046 pending=16 got=0 kinds=[]
 2026-12-09 19:36:28 getUpdates offset=182455046 pending=16 got=0 kinds=[]
 2026-12-09 19:36:28 getUpdates offset=182455046 pending=16 got=0 kinds=[]
+2026-12-09 19:39:19 getUpdates offset=182455046 pending=16 got=3 kinds=['callback_query', 'callback_query', 'callback_query']
+2026-12-09 19:39:20 not an event (no country named): 5fdf8fa57342
+2026-12-09 19:39:20 press handled: ok 5fdf8fa57342
+2026-12-09 19:39:20 not an event (country not tracked or duplicate): 8392bf6b0c97
+2026-12-09 19:39:20 press handled: ok 8392bf6b0c97
+2026-12-09 19:39:21 event registered: E2026-26 from news fdef5578f8b9
+2026-12-09 19:39:21 press handled: ok fdef5578f8b9
+2026-12-09 19:39:21 getUpdates offset=182455049 pending=13 got=0 kinds=[]
