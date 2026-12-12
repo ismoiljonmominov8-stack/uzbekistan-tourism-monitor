@@ -1,5 +1,4 @@
 2026-12-09 19:36:28 getUpdates offset=182455046 pending=16 got=0 kinds=[]
-2026-12-09 19:36:28 getUpdates offset=182455046 pending=16 got=0 kinds=[]
 2026-12-09 19:39:19 getUpdates offset=182455046 pending=16 got=3 kinds=['callback_query', 'callback_query', 'callback_query']
 2026-12-09 19:39:20 not an event (no country named): 5fdf8fa57342
 2026-12-09 19:39:20 press handled: ok 5fdf8fa57342
@@ -198,3 +197,4 @@
 2026-12-12 22:08:27 getUpdates offset=182455058 pending=13 got=0 kinds=[]
 2026-12-12 22:08:27 getUpdates offset=182455058 pending=13 got=0 kinds=[]
 2026-12-12 22:08:30 getUpdates offset=182455058 pending=13 got=0 kinds=[]
+2026-12-12 23:32:10 getUpdates offset=182455058 pending=13 got=0 kinds=[]
