@@ -18009,426 +18009,430 @@ period,geo,country,destination,share
 90d-2026-12-14,YE,Yemen,Tajikistan,6
 90d-2026-12-14,ZM,Zambia,Tajikistan,10
 90d-2026-12-14,ZW,Zimbabwe,Tajikistan,9
-2026,AF,Afghanistan,Uzbekistan,30
+2026,AF,Afghanistan,Uzbekistan,32
 2026,AL,Albania,Uzbekistan,23
-2026,DZ,Algeria,Uzbekistan,38
-2026,AS,American Samoa,Uzbekistan,19
-2026,AD,Andorra,Uzbekistan,26
+2026,DZ,Algeria,Uzbekistan,39
+2026,AS,American Samoa,Uzbekistan,17
+2026,AD,Andorra,Uzbekistan,27
 2026,AO,Angola,Uzbekistan,42
-2026,AG,Antigua & Barbuda,Uzbekistan,29
+2026,AG,Antigua & Barbuda,Uzbekistan,23
 2026,AR,Argentina,Uzbekistan,50
 2026,AM,Armenia,Uzbekistan,10
 2026,AW,Aruba,Uzbekistan,63
-2026,AU,Australia,Uzbekistan,19
+2026,AU,Australia,Uzbekistan,18
 2026,AT,Austria,Uzbekistan,23
-2026,AZ,Azerbaijan,Uzbekistan,25
+2026,AZ,Azerbaijan,Uzbekistan,26
 2026,BS,Bahamas,Uzbekistan,21
 2026,BH,Bahrain,Uzbekistan,22
-2026,BD,Bangladesh,Uzbekistan,26
-2026,BB,Barbados,Uzbekistan,37
-2026,BY,Belarus,Uzbekistan,15
+2026,BD,Bangladesh,Uzbekistan,27
+2026,BB,Barbados,Uzbekistan,35
+2026,BY,Belarus,Uzbekistan,14
 2026,BE,Belgium,Uzbekistan,26
 2026,BZ,Belize,Uzbekistan,39
 2026,BJ,Benin,Uzbekistan,32
-2026,BM,Bermuda,Uzbekistan,23
-2026,BT,Bhutan,Uzbekistan,32
+2026,BM,Bermuda,Uzbekistan,27
+2026,BT,Bhutan,Uzbekistan,31
 2026,BO,Bolivia,Uzbekistan,55
-2026,BA,Bosnia & Herzegovina,Uzbekistan,27
-2026,BW,Botswana,Uzbekistan,33
-2026,BR,Brazil,Uzbekistan,42
-2026,BN,Brunei,Uzbekistan,26
-2026,BG,Bulgaria,Uzbekistan,26
-2026,BF,Burkina Faso,Uzbekistan,43
-2026,BI,Burundi,Uzbekistan,71
+2026,BA,Bosnia & Herzegovina,Uzbekistan,26
+2026,BW,Botswana,Uzbekistan,35
+2026,BR,Brazil,Uzbekistan,41
+2026,BN,Brunei,Uzbekistan,27
+2026,BG,Bulgaria,Uzbekistan,25
+2026,BF,Burkina Faso,Uzbekistan,44
+2026,BI,Burundi,Uzbekistan,66
 2026,KH,Cambodia,Uzbekistan,19
 2026,CM,Cameroon,Uzbekistan,44
-2026,CA,Canada,Uzbekistan,25
-2026,CV,Cape Verde,Uzbekistan,35
+2026,CA,Canada,Uzbekistan,24
+2026,CV,Cape Verde,Uzbekistan,32
 2026,BQ,Caribbean Netherlands,Uzbekistan,57
-2026,KY,Cayman Islands,Uzbekistan,21
+2026,KY,Cayman Islands,Uzbekistan,22
 2026,CF,Central African Republic,Uzbekistan,39
-2026,TD,Chad,Uzbekistan,34
-2026,CL,Chile,Uzbekistan,46
+2026,TD,Chad,Uzbekistan,37
+2026,CL,Chile,Uzbekistan,45
 2026,CN,China,Uzbekistan,22
 2026,CO,Colombia,Uzbekistan,76
-2026,KM,Comoros,Uzbekistan,100
+2026,KM,Comoros,Uzbekistan,59
 2026,CG,Congo - Brazzaville,Uzbekistan,58
 2026,CD,Congo - Kinshasa,Uzbekistan,86
 2026,CR,Costa Rica,Uzbekistan,47
 2026,HR,Croatia,Uzbekistan,24
 2026,CU,Cuba,Uzbekistan,12
-2026,CW,Curaçao,Uzbekistan,56
-2026,CY,Cyprus,Uzbekistan,17
+2026,CW,Curaçao,Uzbekistan,59
+2026,CY,Cyprus,Uzbekistan,18
 2026,CZ,Czechia,Uzbekistan,19
 2026,CI,Côte d’Ivoire,Uzbekistan,48
-2026,DK,Denmark,Uzbekistan,21
-2026,DJ,Djibouti,Uzbekistan,45
+2026,DK,Denmark,Uzbekistan,20
+2026,DJ,Djibouti,Uzbekistan,42
+2026,DM,Dominica,Uzbekistan,0
 2026,DO,Dominican Republic,Uzbekistan,24
-2026,EC,Ecuador,Uzbekistan,47
-2026,EG,Egypt,Uzbekistan,29
+2026,EC,Ecuador,Uzbekistan,48
+2026,EG,Egypt,Uzbekistan,30
 2026,SV,El Salvador,Uzbekistan,56
-2026,GQ,Equatorial Guinea,Uzbekistan,39
+2026,GQ,Equatorial Guinea,Uzbekistan,43
 2026,EE,Estonia,Uzbekistan,19
-2026,SZ,Eswatini,Uzbekistan,27
+2026,SZ,Eswatini,Uzbekistan,26
 2026,ET,Ethiopia,Uzbekistan,27
-2026,FO,Faroe Islands,Uzbekistan,13
-2026,FJ,Fiji,Uzbekistan,26
-2026,FI,Finland,Uzbekistan,20
-2026,FR,France,Uzbekistan,31
-2026,GF,French Guiana,Uzbekistan,57
-2026,PF,French Polynesia,Uzbekistan,26
-2026,GA,Gabon,Uzbekistan,52
+2026,FO,Faroe Islands,Uzbekistan,11
+2026,FJ,Fiji,Uzbekistan,28
+2026,FI,Finland,Uzbekistan,21
+2026,FR,France,Uzbekistan,30
+2026,GF,French Guiana,Uzbekistan,52
+2026,PF,French Polynesia,Uzbekistan,0
+2026,GA,Gabon,Uzbekistan,53
 2026,GM,Gambia,Uzbekistan,30
 2026,GE,Georgia,Uzbekistan,1
 2026,DE,Germany,Uzbekistan,25
 2026,GH,Ghana,Uzbekistan,21
-2026,GI,Gibraltar,Uzbekistan,36
+2026,GI,Gibraltar,Uzbekistan,30
 2026,GR,Greece,Uzbekistan,17
 2026,GL,Greenland,Uzbekistan,0
-2026,GD,Grenada,Uzbekistan,24
-2026,GP,Guadeloupe,Uzbekistan,47
-2026,GU,Guam,Uzbekistan,23
-2026,GT,Guatemala,Uzbekistan,62
-2026,GG,Guernsey,Uzbekistan,27
-2026,GN,Guinea,Uzbekistan,41
-2026,GW,Guinea-Bissau,Uzbekistan,59
-2026,GY,Guyana,Uzbekistan,28
-2026,HT,Haiti,Uzbekistan,41
+2026,GD,Grenada,Uzbekistan,26
+2026,GP,Guadeloupe,Uzbekistan,43
+2026,GU,Guam,Uzbekistan,19
+2026,GT,Guatemala,Uzbekistan,61
+2026,GG,Guernsey,Uzbekistan,20
+2026,GN,Guinea,Uzbekistan,42
+2026,GW,Guinea-Bissau,Uzbekistan,56
+2026,GY,Guyana,Uzbekistan,24
+2026,HT,Haiti,Uzbekistan,42
 2026,HN,Honduras,Uzbekistan,54
-2026,HK,Hong Kong,Uzbekistan,25
-2026,HU,Hungary,Uzbekistan,16
-2026,IS,Iceland,Uzbekistan,24
-2026,IN,India,Uzbekistan,23
-2026,ID,Indonesia,Uzbekistan,27
-2026,IR,Iran,Uzbekistan,26
-2026,IQ,Iraq,Uzbekistan,25
+2026,HK,Hong Kong,Uzbekistan,27
+2026,HU,Hungary,Uzbekistan,17
+2026,IS,Iceland,Uzbekistan,23
+2026,IN,India,Uzbekistan,22
+2026,ID,Indonesia,Uzbekistan,25
+2026,IR,Iran,Uzbekistan,25
+2026,IQ,Iraq,Uzbekistan,26
 2026,IE,Ireland,Uzbekistan,21
 2026,IM,Isle of Man,Uzbekistan,27
-2026,IL,Israel,Uzbekistan,19
+2026,IL,Israel,Uzbekistan,18
 2026,IT,Italy,Uzbekistan,28
 2026,JM,Jamaica,Uzbekistan,28
 2026,JP,Japan,Uzbekistan,27
 2026,JE,Jersey,Uzbekistan,28
 2026,JO,Jordan,Uzbekistan,24
 2026,KZ,Kazakhstan,Uzbekistan,3
-2026,KE,Kenya,Uzbekistan,27
+2026,KE,Kenya,Uzbekistan,26
 2026,XK,Kosovo,Uzbekistan,26
-2026,KW,Kuwait,Uzbekistan,21
+2026,KW,Kuwait,Uzbekistan,20
 2026,KG,Kyrgyzstan,Uzbekistan,9
 2026,LA,Laos,Uzbekistan,27
 2026,LV,Latvia,Uzbekistan,22
-2026,LB,Lebanon,Uzbekistan,19
-2026,LS,Lesotho,Uzbekistan,37
-2026,LR,Liberia,Uzbekistan,35
+2026,LB,Lebanon,Uzbekistan,18
+2026,LS,Lesotho,Uzbekistan,39
+2026,LR,Liberia,Uzbekistan,37
 2026,LY,Libya,Uzbekistan,31
-2026,LI,Liechtenstein,Uzbekistan,24
-2026,LT,Lithuania,Uzbekistan,19
+2026,LI,Liechtenstein,Uzbekistan,26
+2026,LT,Lithuania,Uzbekistan,20
 2026,LU,Luxembourg,Uzbekistan,28
 2026,MO,Macao,Uzbekistan,31
 2026,MG,Madagascar,Uzbekistan,38
 2026,MW,Malawi,Uzbekistan,28
 2026,MY,Malaysia,Uzbekistan,25
 2026,MV,Maldives,Uzbekistan,24
-2026,ML,Mali,Uzbekistan,53
-2026,MT,Malta,Uzbekistan,24
-2026,MQ,Martinique,Uzbekistan,43
-2026,MR,Mauritania,Uzbekistan,35
+2026,ML,Mali,Uzbekistan,54
+2026,MT,Malta,Uzbekistan,25
+2026,MQ,Martinique,Uzbekistan,42
+2026,MR,Mauritania,Uzbekistan,34
 2026,MU,Mauritius,Uzbekistan,35
 2026,MX,Mexico,Uzbekistan,47
-2026,MD,Moldova,Uzbekistan,21
+2026,FM,Micronesia,Uzbekistan,0
+2026,MD,Moldova,Uzbekistan,20
 2026,MN,Mongolia,Uzbekistan,14
 2026,ME,Montenegro,Uzbekistan,19
 2026,MA,Morocco,Uzbekistan,33
 2026,MZ,Mozambique,Uzbekistan,45
-2026,MM,Myanmar (Burma),Uzbekistan,24
-2026,NA,Namibia,Uzbekistan,30
+2026,MM,Myanmar (Burma),Uzbekistan,23
+2026,NA,Namibia,Uzbekistan,29
 2026,NP,Nepal,Uzbekistan,28
-2026,NL,Netherlands,Uzbekistan,37
-2026,NC,New Caledonia,Uzbekistan,60
+2026,NL,Netherlands,Uzbekistan,35
+2026,NC,New Caledonia,Uzbekistan,55
 2026,NZ,New Zealand,Uzbekistan,20
 2026,NI,Nicaragua,Uzbekistan,55
-2026,NE,Niger,Uzbekistan,55
-2026,NG,Nigeria,Uzbekistan,25
+2026,NE,Niger,Uzbekistan,58
+2026,NG,Nigeria,Uzbekistan,26
 2026,MK,North Macedonia,Uzbekistan,23
-2026,MP,Northern Mariana Islands,Uzbekistan,2
+2026,MP,Northern Mariana Islands,Uzbekistan,0
 2026,NO,Norway,Uzbekistan,23
 2026,OM,Oman,Uzbekistan,26
 2026,PK,Pakistan,Uzbekistan,32
 2026,PS,Palestine,Uzbekistan,21
-2026,PA,Panama,Uzbekistan,48
-2026,PG,Papua New Guinea,Uzbekistan,19
+2026,PA,Panama,Uzbekistan,49
+2026,PG,Papua New Guinea,Uzbekistan,21
 2026,PY,Paraguay,Uzbekistan,48
-2026,PE,Peru,Uzbekistan,51
-2026,PH,Philippines,Uzbekistan,17
-2026,PL,Poland,Uzbekistan,18
-2026,PT,Portugal,Uzbekistan,39
+2026,PE,Peru,Uzbekistan,52
+2026,PH,Philippines,Uzbekistan,16
+2026,PL,Poland,Uzbekistan,17
+2026,PT,Portugal,Uzbekistan,38
 2026,PR,Puerto Rico,Uzbekistan,28
-2026,QA,Qatar,Uzbekistan,21
-2026,RO,Romania,Uzbekistan,22
+2026,QA,Qatar,Uzbekistan,20
+2026,RO,Romania,Uzbekistan,23
 2026,RU,Russia,Uzbekistan,21
-2026,RW,Rwanda,Uzbekistan,33
-2026,RE,Réunion,Uzbekistan,33
-2026,SM,San Marino,Uzbekistan,25
+2026,RW,Rwanda,Uzbekistan,32
+2026,RE,Réunion,Uzbekistan,37
+2026,SM,San Marino,Uzbekistan,24
 2026,SA,Saudi Arabia,Uzbekistan,28
 2026,SN,Senegal,Uzbekistan,54
-2026,RS,Serbia,Uzbekistan,22
-2026,SC,Seychelles,Uzbekistan,23
-2026,SL,Sierra Leone,Uzbekistan,24
+2026,RS,Serbia,Uzbekistan,23
+2026,SC,Seychelles,Uzbekistan,24
+2026,SL,Sierra Leone,Uzbekistan,26
 2026,SG,Singapore,Uzbekistan,19
-2026,SX,Sint Maarten,Uzbekistan,0
-2026,SK,Slovakia,Uzbekistan,17
+2026,SK,Slovakia,Uzbekistan,18
 2026,SI,Slovenia,Uzbekistan,23
-2026,SB,Solomon Islands,Uzbekistan,47
+2026,SB,Solomon Islands,Uzbekistan,100
 2026,SO,Somalia,Uzbekistan,29
 2026,ZA,South Africa,Uzbekistan,25
-2026,KR,South Korea,Uzbekistan,22
-2026,SS,South Sudan,Uzbekistan,30
+2026,KR,South Korea,Uzbekistan,23
+2026,SS,South Sudan,Uzbekistan,31
 2026,ES,Spain,Uzbekistan,29
-2026,LK,Sri Lanka,Uzbekistan,19
-2026,BL,St. Barthélemy,Uzbekistan,95
-2026,SH,"St. Helena, Ascension & Tristan da Cunha",Uzbekistan,26
-2026,KN,St. Kitts & Nevis,Uzbekistan,43
+2026,LK,Sri Lanka,Uzbekistan,20
+2026,SH,"St. Helena, Ascension & Tristan da Cunha",Uzbekistan,25
+2026,KN,St. Kitts & Nevis,Uzbekistan,45
 2026,LC,St. Lucia,Uzbekistan,35
+2026,MF,St. Martin,Uzbekistan,0
 2026,VC,St. Vincent & Grenadines,Uzbekistan,0
-2026,SD,Sudan,Uzbekistan,24
-2026,SR,Suriname,Uzbekistan,41
-2026,SE,Sweden,Uzbekistan,24
-2026,CH,Switzerland,Uzbekistan,25
+2026,SD,Sudan,Uzbekistan,23
+2026,SR,Suriname,Uzbekistan,44
+2026,SE,Sweden,Uzbekistan,25
+2026,CH,Switzerland,Uzbekistan,27
 2026,SY,Syria,Uzbekistan,31
 2026,TW,Taiwan,Uzbekistan,23
 2026,TJ,Tajikistan,Uzbekistan,14
 2026,TZ,Tanzania,Uzbekistan,30
 2026,TH,Thailand,Uzbekistan,14
-2026,TL,Timor-Leste,Uzbekistan,48
+2026,TL,Timor-Leste,Uzbekistan,50
 2026,TG,Togo,Uzbekistan,39
 2026,TT,Trinidad & Tobago,Uzbekistan,30
 2026,TN,Tunisia,Uzbekistan,31
-2026,TM,Turkmenistan,Uzbekistan,66
-2026,TC,Turks & Caicos Islands,Uzbekistan,26
+2026,TM,Turkmenistan,Uzbekistan,67
+2026,TC,Turks & Caicos Islands,Uzbekistan,0
 2026,TR,Türkiye,Uzbekistan,30
-2026,VI,U.S. Virgin Islands,Uzbekistan,27
+2026,VI,U.S. Virgin Islands,Uzbekistan,26
 2026,UG,Uganda,Uzbekistan,31
-2026,UA,Ukraine,Uzbekistan,16
+2026,UA,Ukraine,Uzbekistan,17
 2026,AE,United Arab Emirates,Uzbekistan,23
-2026,GB,United Kingdom,Uzbekistan,29
-2026,US,United States,Uzbekistan,27
+2026,GB,United Kingdom,Uzbekistan,30
+2026,US,United States,Uzbekistan,28
 2026,UY,Uruguay,Uzbekistan,43
 2026,UZ,Uzbekistan,Uzbekistan,90
-2026,VE,Venezuela,Uzbekistan,59
-2026,VN,Vietnam,Uzbekistan,34
-2026,EH,Western Sahara,Uzbekistan,24
+2026,VU,Vanuatu,Uzbekistan,0
+2026,VE,Venezuela,Uzbekistan,60
+2026,VN,Vietnam,Uzbekistan,35
+2026,EH,Western Sahara,Uzbekistan,26
 2026,YE,Yemen,Uzbekistan,33
-2026,ZM,Zambia,Uzbekistan,33
+2026,ZM,Zambia,Uzbekistan,32
 2026,ZW,Zimbabwe,Uzbekistan,36
 2026,AX,Åland Islands,Uzbekistan,0
-2026,AF,Afghanistan,Kazakhstan,10
+2026,AF,Afghanistan,Kazakhstan,9
 2026,AL,Albania,Kazakhstan,37
-2026,DZ,Algeria,Kazakhstan,27
+2026,DZ,Algeria,Kazakhstan,28
 2026,AS,American Samoa,Kazakhstan,62
 2026,AD,Andorra,Kazakhstan,33
 2026,AO,Angola,Kazakhstan,28
-2026,AG,Antigua & Barbuda,Kazakhstan,27
-2026,AR,Argentina,Kazakhstan,23
+2026,AG,Antigua & Barbuda,Kazakhstan,31
+2026,AR,Argentina,Kazakhstan,24
 2026,AM,Armenia,Kazakhstan,20
-2026,AW,Aruba,Kazakhstan,17
-2026,AU,Australia,Kazakhstan,44
-2026,AT,Austria,Kazakhstan,30
+2026,AW,Aruba,Kazakhstan,18
+2026,AU,Australia,Kazakhstan,43
+2026,AT,Austria,Kazakhstan,29
 2026,AZ,Azerbaijan,Kazakhstan,25
 2026,BS,Bahamas,Kazakhstan,43
 2026,BH,Bahrain,Kazakhstan,27
-2026,BD,Bangladesh,Kazakhstan,45
-2026,BB,Barbados,Kazakhstan,33
-2026,BY,Belarus,Kazakhstan,33
-2026,BE,Belgium,Kazakhstan,27
-2026,BZ,Belize,Kazakhstan,40
+2026,BD,Bangladesh,Kazakhstan,44
+2026,BB,Barbados,Kazakhstan,31
+2026,BY,Belarus,Kazakhstan,34
+2026,BE,Belgium,Kazakhstan,26
+2026,BZ,Belize,Kazakhstan,36
 2026,BJ,Benin,Kazakhstan,24
-2026,BM,Bermuda,Kazakhstan,46
-2026,BT,Bhutan,Kazakhstan,42
+2026,BM,Bermuda,Kazakhstan,53
+2026,BT,Bhutan,Kazakhstan,48
 2026,BO,Bolivia,Kazakhstan,22
 2026,BA,Bosnia & Herzegovina,Kazakhstan,31
-2026,BW,Botswana,Kazakhstan,33
-2026,BR,Brazil,Kazakhstan,25
+2026,BW,Botswana,Kazakhstan,31
+2026,BR,Brazil,Kazakhstan,26
 2026,BN,Brunei,Kazakhstan,48
-2026,BG,Bulgaria,Kazakhstan,33
-2026,BF,Burkina Faso,Kazakhstan,32
-2026,BI,Burundi,Kazakhstan,0
-2026,KH,Cambodia,Kazakhstan,40
+2026,BG,Bulgaria,Kazakhstan,32
+2026,BF,Burkina Faso,Kazakhstan,31
+2026,BI,Burundi,Kazakhstan,9
+2026,KH,Cambodia,Kazakhstan,39
 2026,CM,Cameroon,Kazakhstan,23
-2026,CA,Canada,Kazakhstan,35
-2026,CV,Cape Verde,Kazakhstan,26
+2026,CA,Canada,Kazakhstan,37
+2026,CV,Cape Verde,Kazakhstan,29
 2026,BQ,Caribbean Netherlands,Kazakhstan,43
-2026,KY,Cayman Islands,Kazakhstan,49
-2026,CF,Central African Republic,Kazakhstan,23
+2026,KY,Cayman Islands,Kazakhstan,46
+2026,CF,Central African Republic,Kazakhstan,30
 2026,TD,Chad,Kazakhstan,22
-2026,CL,Chile,Kazakhstan,29
+2026,CL,Chile,Kazakhstan,30
 2026,CN,China,Kazakhstan,43
 2026,CO,Colombia,Kazakhstan,12
-2026,KM,Comoros,Kazakhstan,0
-2026,CG,Congo - Brazzaville,Kazakhstan,19
+2026,KM,Comoros,Kazakhstan,41
+2026,CG,Congo - Brazzaville,Kazakhstan,18
 2026,CD,Congo - Kinshasa,Kazakhstan,7
 2026,CR,Costa Rica,Kazakhstan,23
-2026,HR,Croatia,Kazakhstan,30
+2026,HR,Croatia,Kazakhstan,31
 2026,CU,Cuba,Kazakhstan,9
-2026,CW,Curaçao,Kazakhstan,24
-2026,CY,Cyprus,Kazakhstan,29
+2026,CW,Curaçao,Kazakhstan,21
+2026,CY,Cyprus,Kazakhstan,28
 2026,CZ,Czechia,Kazakhstan,33
 2026,CI,Côte d’Ivoire,Kazakhstan,18
-2026,DK,Denmark,Kazakhstan,29
-2026,DJ,Djibouti,Kazakhstan,20
+2026,DK,Denmark,Kazakhstan,30
+2026,DJ,Djibouti,Kazakhstan,23
+2026,DM,Dominica,Kazakhstan,100
 2026,DO,Dominican Republic,Kazakhstan,29
-2026,EC,Ecuador,Kazakhstan,27
-2026,EG,Egypt,Kazakhstan,28
+2026,EC,Ecuador,Kazakhstan,25
+2026,EG,Egypt,Kazakhstan,26
 2026,SV,El Salvador,Kazakhstan,17
-2026,GQ,Equatorial Guinea,Kazakhstan,24
-2026,EE,Estonia,Kazakhstan,33
-2026,SZ,Eswatini,Kazakhstan,34
+2026,GQ,Equatorial Guinea,Kazakhstan,23
+2026,EE,Estonia,Kazakhstan,34
+2026,SZ,Eswatini,Kazakhstan,35
 2026,ET,Ethiopia,Kazakhstan,36
-2026,FO,Faroe Islands,Kazakhstan,52
-2026,FJ,Fiji,Kazakhstan,42
+2026,FO,Faroe Islands,Kazakhstan,59
+2026,FJ,Fiji,Kazakhstan,44
 2026,FI,Finland,Kazakhstan,35
 2026,FR,France,Kazakhstan,26
-2026,GF,French Guiana,Kazakhstan,43
-2026,PF,French Polynesia,Kazakhstan,38
+2026,GF,French Guiana,Kazakhstan,0
+2026,PF,French Polynesia,Kazakhstan,51
 2026,GA,Gabon,Kazakhstan,15
-2026,GM,Gambia,Kazakhstan,39
+2026,GM,Gambia,Kazakhstan,36
 2026,GE,Georgia,Kazakhstan,2
 2026,DE,Germany,Kazakhstan,34
 2026,GH,Ghana,Kazakhstan,36
-2026,GI,Gibraltar,Kazakhstan,34
-2026,GR,Greece,Kazakhstan,23
+2026,GI,Gibraltar,Kazakhstan,27
+2026,GR,Greece,Kazakhstan,22
 2026,GL,Greenland,Kazakhstan,0
-2026,GD,Grenada,Kazakhstan,29
-2026,GP,Guadeloupe,Kazakhstan,23
+2026,GD,Grenada,Kazakhstan,35
+2026,GP,Guadeloupe,Kazakhstan,25
 2026,GU,Guam,Kazakhstan,38
 2026,GT,Guatemala,Kazakhstan,16
-2026,GG,Guernsey,Kazakhstan,37
-2026,GN,Guinea,Kazakhstan,26
-2026,GW,Guinea-Bissau,Kazakhstan,41
-2026,GY,Guyana,Kazakhstan,33
-2026,HT,Haiti,Kazakhstan,15
+2026,GG,Guernsey,Kazakhstan,41
+2026,GN,Guinea,Kazakhstan,24
+2026,GW,Guinea-Bissau,Kazakhstan,44
+2026,GY,Guyana,Kazakhstan,36
+2026,HT,Haiti,Kazakhstan,14
 2026,HN,Honduras,Kazakhstan,20
-2026,HK,Hong Kong,Kazakhstan,45
-2026,HU,Hungary,Kazakhstan,34
+2026,HK,Hong Kong,Kazakhstan,44
+2026,HU,Hungary,Kazakhstan,32
 2026,IS,Iceland,Kazakhstan,28
-2026,IN,India,Kazakhstan,40
+2026,IN,India,Kazakhstan,39
 2026,ID,Indonesia,Kazakhstan,47
 2026,IR,Iran,Kazakhstan,13
 2026,IQ,Iraq,Kazakhstan,26
 2026,IE,Ireland,Kazakhstan,32
-2026,IM,Isle of Man,Kazakhstan,28
+2026,IM,Isle of Man,Kazakhstan,31
 2026,IL,Israel,Kazakhstan,16
-2026,IT,Italy,Kazakhstan,27
-2026,JM,Jamaica,Kazakhstan,30
-2026,JP,Japan,Kazakhstan,42
-2026,JE,Jersey,Kazakhstan,24
-2026,JO,Jordan,Kazakhstan,20
+2026,IT,Italy,Kazakhstan,26
+2026,JM,Jamaica,Kazakhstan,29
+2026,JP,Japan,Kazakhstan,40
+2026,JE,Jersey,Kazakhstan,25
+2026,JO,Jordan,Kazakhstan,21
 2026,KZ,Kazakhstan,Kazakhstan,95
-2026,KE,Kenya,Kazakhstan,38
+2026,KE,Kenya,Kazakhstan,40
 2026,XK,Kosovo,Kazakhstan,39
-2026,KW,Kuwait,Kazakhstan,25
-2026,KG,Kyrgyzstan,Kazakhstan,9
+2026,KW,Kuwait,Kazakhstan,24
+2026,KG,Kyrgyzstan,Kazakhstan,10
 2026,LA,Laos,Kazakhstan,40
-2026,LV,Latvia,Kazakhstan,32
+2026,LV,Latvia,Kazakhstan,31
 2026,LB,Lebanon,Kazakhstan,22
-2026,LS,Lesotho,Kazakhstan,45
-2026,LR,Liberia,Kazakhstan,32
+2026,LS,Lesotho,Kazakhstan,46
+2026,LR,Liberia,Kazakhstan,27
 2026,LY,Libya,Kazakhstan,26
 2026,LI,Liechtenstein,Kazakhstan,31
-2026,LT,Lithuania,Kazakhstan,31
+2026,LT,Lithuania,Kazakhstan,30
 2026,LU,Luxembourg,Kazakhstan,32
-2026,MO,Macao,Kazakhstan,35
-2026,MG,Madagascar,Kazakhstan,28
-2026,MW,Malawi,Kazakhstan,43
+2026,MO,Macao,Kazakhstan,36
+2026,MG,Madagascar,Kazakhstan,27
+2026,MW,Malawi,Kazakhstan,42
 2026,MY,Malaysia,Kazakhstan,48
 2026,MV,Maldives,Kazakhstan,48
 2026,ML,Mali,Kazakhstan,22
 2026,MT,Malta,Kazakhstan,25
-2026,MQ,Martinique,Kazakhstan,34
-2026,MR,Mauritania,Kazakhstan,28
-2026,MU,Mauritius,Kazakhstan,31
+2026,MQ,Martinique,Kazakhstan,32
+2026,MR,Mauritania,Kazakhstan,27
+2026,MU,Mauritius,Kazakhstan,30
 2026,MX,Mexico,Kazakhstan,26
-2026,MD,Moldova,Kazakhstan,36
-2026,MN,Mongolia,Kazakhstan,61
+2026,FM,Micronesia,Kazakhstan,100
+2026,MD,Moldova,Kazakhstan,39
+2026,MN,Mongolia,Kazakhstan,62
 2026,ME,Montenegro,Kazakhstan,36
 2026,MA,Morocco,Kazakhstan,34
 2026,MZ,Mozambique,Kazakhstan,25
-2026,MM,Myanmar (Burma),Kazakhstan,40
-2026,NA,Namibia,Kazakhstan,37
+2026,MM,Myanmar (Burma),Kazakhstan,41
+2026,NA,Namibia,Kazakhstan,36
 2026,NP,Nepal,Kazakhstan,37
-2026,NL,Netherlands,Kazakhstan,26
-2026,NC,New Caledonia,Kazakhstan,40
+2026,NL,Netherlands,Kazakhstan,28
+2026,NC,New Caledonia,Kazakhstan,2
 2026,NZ,New Zealand,Kazakhstan,44
 2026,NI,Nicaragua,Kazakhstan,17
 2026,NE,Niger,Kazakhstan,23
-2026,NG,Nigeria,Kazakhstan,34
+2026,NG,Nigeria,Kazakhstan,33
 2026,MK,North Macedonia,Kazakhstan,33
-2026,MP,Northern Mariana Islands,Kazakhstan,50
-2026,NO,Norway,Kazakhstan,30
+2026,MP,Northern Mariana Islands,Kazakhstan,100
+2026,NO,Norway,Kazakhstan,29
 2026,OM,Oman,Kazakhstan,33
-2026,PK,Pakistan,Kazakhstan,29
+2026,PK,Pakistan,Kazakhstan,28
 2026,PS,Palestine,Kazakhstan,26
-2026,PA,Panama,Kazakhstan,23
-2026,PG,Papua New Guinea,Kazakhstan,50
+2026,PA,Panama,Kazakhstan,22
+2026,PG,Papua New Guinea,Kazakhstan,49
 2026,PY,Paraguay,Kazakhstan,24
-2026,PE,Peru,Kazakhstan,23
-2026,PH,Philippines,Kazakhstan,54
+2026,PE,Peru,Kazakhstan,21
+2026,PH,Philippines,Kazakhstan,55
 2026,PL,Poland,Kazakhstan,26
 2026,PT,Portugal,Kazakhstan,26
 2026,PR,Puerto Rico,Kazakhstan,27
-2026,QA,Qatar,Kazakhstan,31
+2026,QA,Qatar,Kazakhstan,32
 2026,RO,Romania,Kazakhstan,28
-2026,RU,Russia,Kazakhstan,42
+2026,RU,Russia,Kazakhstan,41
 2026,RW,Rwanda,Kazakhstan,32
-2026,RE,Réunion,Kazakhstan,20
-2026,SM,San Marino,Kazakhstan,37
+2026,RE,Réunion,Kazakhstan,19
+2026,SM,San Marino,Kazakhstan,35
 2026,SA,Saudi Arabia,Kazakhstan,22
-2026,SN,Senegal,Kazakhstan,22
+2026,SN,Senegal,Kazakhstan,21
 2026,RS,Serbia,Kazakhstan,32
-2026,SC,Seychelles,Kazakhstan,43
-2026,SL,Sierra Leone,Kazakhstan,39
+2026,SC,Seychelles,Kazakhstan,37
+2026,SL,Sierra Leone,Kazakhstan,43
 2026,SG,Singapore,Kazakhstan,56
-2026,SX,Sint Maarten,Kazakhstan,0
-2026,SK,Slovakia,Kazakhstan,36
+2026,SK,Slovakia,Kazakhstan,33
 2026,SI,Slovenia,Kazakhstan,29
-2026,SB,Solomon Islands,Kazakhstan,53
+2026,SB,Solomon Islands,Kazakhstan,0
 2026,SO,Somalia,Kazakhstan,38
-2026,ZA,South Africa,Kazakhstan,40
+2026,ZA,South Africa,Kazakhstan,39
 2026,KR,South Korea,Kazakhstan,54
 2026,SS,South Sudan,Kazakhstan,33
 2026,ES,Spain,Kazakhstan,28
-2026,LK,Sri Lanka,Kazakhstan,40
-2026,BL,St. Barthélemy,Kazakhstan,5
-2026,SH,"St. Helena, Ascension & Tristan da Cunha",Kazakhstan,42
-2026,KN,St. Kitts & Nevis,Kazakhstan,57
-2026,LC,St. Lucia,Kazakhstan,33
+2026,LK,Sri Lanka,Kazakhstan,39
+2026,SH,"St. Helena, Ascension & Tristan da Cunha",Kazakhstan,43
+2026,KN,St. Kitts & Nevis,Kazakhstan,55
+2026,LC,St. Lucia,Kazakhstan,42
+2026,MF,St. Martin,Kazakhstan,100
 2026,VC,St. Vincent & Grenadines,Kazakhstan,100
 2026,SD,Sudan,Kazakhstan,24
-2026,SR,Suriname,Kazakhstan,34
-2026,SE,Sweden,Kazakhstan,28
+2026,SR,Suriname,Kazakhstan,37
+2026,SE,Sweden,Kazakhstan,29
 2026,CH,Switzerland,Kazakhstan,29
 2026,SY,Syria,Kazakhstan,20
-2026,TW,Taiwan,Kazakhstan,50
+2026,TW,Taiwan,Kazakhstan,49
 2026,TJ,Tajikistan,Kazakhstan,3
-2026,TZ,Tanzania,Kazakhstan,34
+2026,TZ,Tanzania,Kazakhstan,35
 2026,TH,Thailand,Kazakhstan,46
-2026,TL,Timor-Leste,Kazakhstan,23
-2026,TG,Togo,Kazakhstan,29
+2026,TL,Timor-Leste,Kazakhstan,30
+2026,TG,Togo,Kazakhstan,28
 2026,TT,Trinidad & Tobago,Kazakhstan,36
 2026,TN,Tunisia,Kazakhstan,30
-2026,TM,Turkmenistan,Kazakhstan,21
-2026,TC,Turks & Caicos Islands,Kazakhstan,36
+2026,TM,Turkmenistan,Kazakhstan,20
+2026,TC,Turks & Caicos Islands,Kazakhstan,40
 2026,TR,Türkiye,Kazakhstan,21
-2026,VI,U.S. Virgin Islands,Kazakhstan,40
+2026,VI,U.S. Virgin Islands,Kazakhstan,45
 2026,UG,Uganda,Kazakhstan,36
-2026,UA,Ukraine,Kazakhstan,37
-2026,AE,United Arab Emirates,Kazakhstan,32
-2026,GB,United Kingdom,Kazakhstan,33
-2026,US,United States,Kazakhstan,38
+2026,UA,Ukraine,Kazakhstan,35
+2026,AE,United Arab Emirates,Kazakhstan,31
+2026,GB,United Kingdom,Kazakhstan,32
+2026,US,United States,Kazakhstan,37
 2026,UY,Uruguay,Kazakhstan,25
-2026,UZ,Uzbekistan,Kazakhstan,6
-2026,VE,Venezuela,Kazakhstan,19
+2026,UZ,Uzbekistan,Kazakhstan,5
+2026,VU,Vanuatu,Kazakhstan,100
+2026,VE,Venezuela,Kazakhstan,18
 2026,VN,Vietnam,Kazakhstan,39
-2026,EH,Western Sahara,Kazakhstan,38
+2026,EH,Western Sahara,Kazakhstan,39
 2026,YE,Yemen,Kazakhstan,25
 2026,ZM,Zambia,Kazakhstan,38
 2026,ZW,Zimbabwe,Kazakhstan,30
@@ -18436,26 +18440,26 @@ period,geo,country,destination,share
 2026,AF,Afghanistan,Kyrgyzstan,2
 2026,AL,Albania,Kyrgyzstan,10
 2026,DZ,Algeria,Kyrgyzstan,6
-2026,AS,American Samoa,Kyrgyzstan,12
-2026,AD,Andorra,Kyrgyzstan,11
+2026,AS,American Samoa,Kyrgyzstan,11
+2026,AD,Andorra,Kyrgyzstan,10
 2026,AO,Angola,Kyrgyzstan,6
 2026,AG,Antigua & Barbuda,Kyrgyzstan,0
 2026,AR,Argentina,Kyrgyzstan,5
 2026,AM,Armenia,Kyrgyzstan,4
 2026,AW,Aruba,Kyrgyzstan,0
-2026,AU,Australia,Kyrgyzstan,16
+2026,AU,Australia,Kyrgyzstan,17
 2026,AT,Austria,Kyrgyzstan,12
 2026,AZ,Azerbaijan,Kyrgyzstan,5
-2026,BS,Bahamas,Kyrgyzstan,6
+2026,BS,Bahamas,Kyrgyzstan,7
 2026,BH,Bahrain,Kyrgyzstan,10
-2026,BD,Bangladesh,Kyrgyzstan,9
-2026,BB,Barbados,Kyrgyzstan,0
-2026,BY,Belarus,Kyrgyzstan,10
+2026,BD,Bangladesh,Kyrgyzstan,10
+2026,BB,Barbados,Kyrgyzstan,11
+2026,BY,Belarus,Kyrgyzstan,9
 2026,BE,Belgium,Kyrgyzstan,15
 2026,BZ,Belize,Kyrgyzstan,0
 2026,BJ,Benin,Kyrgyzstan,8
 2026,BM,Bermuda,Kyrgyzstan,0
-2026,BT,Bhutan,Kyrgyzstan,12
+2026,BT,Bhutan,Kyrgyzstan,13
 2026,BO,Bolivia,Kyrgyzstan,5
 2026,BA,Bosnia & Herzegovina,Kyrgyzstan,9
 2026,BW,Botswana,Kyrgyzstan,6
@@ -18464,19 +18468,19 @@ period,geo,country,destination,share
 2026,BG,Bulgaria,Kyrgyzstan,9
 2026,BF,Burkina Faso,Kyrgyzstan,6
 2026,BI,Burundi,Kyrgyzstan,0
-2026,KH,Cambodia,Kyrgyzstan,10
+2026,KH,Cambodia,Kyrgyzstan,11
 2026,CM,Cameroon,Kyrgyzstan,4
-2026,CA,Canada,Kyrgyzstan,11
+2026,CA,Canada,Kyrgyzstan,10
 2026,CV,Cape Verde,Kyrgyzstan,8
 2026,BQ,Caribbean Netherlands,Kyrgyzstan,0
-2026,KY,Cayman Islands,Kyrgyzstan,11
+2026,KY,Cayman Islands,Kyrgyzstan,12
 2026,CF,Central African Republic,Kyrgyzstan,0
-2026,TD,Chad,Kyrgyzstan,7
-2026,CL,Chile,Kyrgyzstan,5
+2026,TD,Chad,Kyrgyzstan,10
+2026,CL,Chile,Kyrgyzstan,6
 2026,CN,China,Kyrgyzstan,17
 2026,CO,Colombia,Kyrgyzstan,2
 2026,KM,Comoros,Kyrgyzstan,0
-2026,CG,Congo - Brazzaville,Kyrgyzstan,3
+2026,CG,Congo - Brazzaville,Kyrgyzstan,4
 2026,CD,Congo - Kinshasa,Kyrgyzstan,1
 2026,CR,Costa Rica,Kyrgyzstan,6
 2026,HR,Croatia,Kyrgyzstan,9
@@ -18487,6 +18491,7 @@ period,geo,country,destination,share
 2026,CI,Côte d’Ivoire,Kyrgyzstan,4
 2026,DK,Denmark,Kyrgyzstan,13
 2026,DJ,Djibouti,Kyrgyzstan,0
+2026,DM,Dominica,Kyrgyzstan,0
 2026,DO,Dominican Republic,Kyrgyzstan,5
 2026,EC,Ecuador,Kyrgyzstan,5
 2026,EG,Egypt,Kyrgyzstan,8
@@ -18495,14 +18500,14 @@ period,geo,country,destination,share
 2026,EE,Estonia,Kyrgyzstan,7
 2026,SZ,Eswatini,Kyrgyzstan,10
 2026,ET,Ethiopia,Kyrgyzstan,9
-2026,FO,Faroe Islands,Kyrgyzstan,11
+2026,FO,Faroe Islands,Kyrgyzstan,14
 2026,FJ,Fiji,Kyrgyzstan,9
-2026,FI,Finland,Kyrgyzstan,11
+2026,FI,Finland,Kyrgyzstan,10
 2026,FR,France,Kyrgyzstan,9
 2026,GF,French Guiana,Kyrgyzstan,0
 2026,PF,French Polynesia,Kyrgyzstan,0
-2026,GA,Gabon,Kyrgyzstan,5
-2026,GM,Gambia,Kyrgyzstan,8
+2026,GA,Gabon,Kyrgyzstan,6
+2026,GM,Gambia,Kyrgyzstan,12
 2026,GE,Georgia,Kyrgyzstan,0
 2026,DE,Germany,Kyrgyzstan,10
 2026,GH,Ghana,Kyrgyzstan,7
@@ -18513,39 +18518,39 @@ period,geo,country,destination,share
 2026,GP,Guadeloupe,Kyrgyzstan,0
 2026,GU,Guam,Kyrgyzstan,0
 2026,GT,Guatemala,Kyrgyzstan,4
-2026,GG,Guernsey,Kyrgyzstan,0
-2026,GN,Guinea,Kyrgyzstan,6
+2026,GG,Guernsey,Kyrgyzstan,11
+2026,GN,Guinea,Kyrgyzstan,8
 2026,GW,Guinea-Bissau,Kyrgyzstan,0
-2026,GY,Guyana,Kyrgyzstan,7
+2026,GY,Guyana,Kyrgyzstan,8
 2026,HT,Haiti,Kyrgyzstan,3
 2026,HN,Honduras,Kyrgyzstan,5
-2026,HK,Hong Kong,Kyrgyzstan,12
+2026,HK,Hong Kong,Kyrgyzstan,11
 2026,HU,Hungary,Kyrgyzstan,7
 2026,IS,Iceland,Kyrgyzstan,11
 2026,IN,India,Kyrgyzstan,10
-2026,ID,Indonesia,Kyrgyzstan,10
+2026,ID,Indonesia,Kyrgyzstan,11
 2026,IR,Iran,Kyrgyzstan,3
 2026,IQ,Iraq,Kyrgyzstan,8
 2026,IE,Ireland,Kyrgyzstan,10
-2026,IM,Isle of Man,Kyrgyzstan,12
+2026,IM,Isle of Man,Kyrgyzstan,10
 2026,IL,Israel,Kyrgyzstan,5
 2026,IT,Italy,Kyrgyzstan,9
-2026,JM,Jamaica,Kyrgyzstan,7
-2026,JP,Japan,Kyrgyzstan,12
+2026,JM,Jamaica,Kyrgyzstan,8
+2026,JP,Japan,Kyrgyzstan,13
 2026,JE,Jersey,Kyrgyzstan,11
 2026,JO,Jordan,Kyrgyzstan,12
 2026,KZ,Kazakhstan,Kyrgyzstan,1
 2026,KE,Kenya,Kyrgyzstan,7
 2026,XK,Kosovo,Kyrgyzstan,10
-2026,KW,Kuwait,Kyrgyzstan,11
-2026,KG,Kyrgyzstan,Kyrgyzstan,81
+2026,KW,Kuwait,Kyrgyzstan,10
+2026,KG,Kyrgyzstan,Kyrgyzstan,80
 2026,LA,Laos,Kyrgyzstan,10
 2026,LV,Latvia,Kyrgyzstan,7
 2026,LB,Lebanon,Kyrgyzstan,8
 2026,LS,Lesotho,Kyrgyzstan,0
-2026,LR,Liberia,Kyrgyzstan,7
-2026,LY,Libya,Kyrgyzstan,8
-2026,LI,Liechtenstein,Kyrgyzstan,12
+2026,LR,Liberia,Kyrgyzstan,9
+2026,LY,Libya,Kyrgyzstan,9
+2026,LI,Liechtenstein,Kyrgyzstan,16
 2026,LT,Lithuania,Kyrgyzstan,8
 2026,LU,Luxembourg,Kyrgyzstan,10
 2026,MO,Macao,Kyrgyzstan,12
@@ -18553,21 +18558,22 @@ period,geo,country,destination,share
 2026,MW,Malawi,Kyrgyzstan,7
 2026,MY,Malaysia,Kyrgyzstan,11
 2026,MV,Maldives,Kyrgyzstan,11
-2026,ML,Mali,Kyrgyzstan,9
+2026,ML,Mali,Kyrgyzstan,8
 2026,MT,Malta,Kyrgyzstan,13
 2026,MQ,Martinique,Kyrgyzstan,0
-2026,MR,Mauritania,Kyrgyzstan,8
+2026,MR,Mauritania,Kyrgyzstan,9
 2026,MU,Mauritius,Kyrgyzstan,8
 2026,MX,Mexico,Kyrgyzstan,5
+2026,FM,Micronesia,Kyrgyzstan,0
 2026,MD,Moldova,Kyrgyzstan,8
-2026,MN,Mongolia,Kyrgyzstan,14
-2026,ME,Montenegro,Kyrgyzstan,8
+2026,MN,Mongolia,Kyrgyzstan,13
+2026,ME,Montenegro,Kyrgyzstan,9
 2026,MA,Morocco,Kyrgyzstan,8
 2026,MZ,Mozambique,Kyrgyzstan,5
 2026,MM,Myanmar (Burma),Kyrgyzstan,11
-2026,NA,Namibia,Kyrgyzstan,11
+2026,NA,Namibia,Kyrgyzstan,8
 2026,NP,Nepal,Kyrgyzstan,9
-2026,NL,Netherlands,Kyrgyzstan,10
+2026,NL,Netherlands,Kyrgyzstan,9
 2026,NC,New Caledonia,Kyrgyzstan,0
 2026,NZ,New Zealand,Kyrgyzstan,14
 2026,NI,Nicaragua,Kyrgyzstan,5
@@ -18580,7 +18586,7 @@ period,geo,country,destination,share
 2026,PK,Pakistan,Kyrgyzstan,17
 2026,PS,Palestine,Kyrgyzstan,8
 2026,PA,Panama,Kyrgyzstan,6
-2026,PG,Papua New Guinea,Kyrgyzstan,11
+2026,PG,Papua New Guinea,Kyrgyzstan,13
 2026,PY,Paraguay,Kyrgyzstan,6
 2026,PE,Peru,Kyrgyzstan,5
 2026,PH,Philippines,Kyrgyzstan,10
@@ -18588,44 +18594,43 @@ period,geo,country,destination,share
 2026,PT,Portugal,Kyrgyzstan,7
 2026,PR,Puerto Rico,Kyrgyzstan,8
 2026,QA,Qatar,Kyrgyzstan,9
-2026,RO,Romania,Kyrgyzstan,7
+2026,RO,Romania,Kyrgyzstan,6
 2026,RU,Russia,Kyrgyzstan,12
-2026,RW,Rwanda,Kyrgyzstan,8
-2026,RE,Réunion,Kyrgyzstan,8
+2026,RW,Rwanda,Kyrgyzstan,9
+2026,RE,Réunion,Kyrgyzstan,7
 2026,SM,San Marino,Kyrgyzstan,0
 2026,SA,Saudi Arabia,Kyrgyzstan,9
 2026,SN,Senegal,Kyrgyzstan,5
 2026,RS,Serbia,Kyrgyzstan,10
-2026,SC,Seychelles,Kyrgyzstan,18
-2026,SL,Sierra Leone,Kyrgyzstan,11
-2026,SG,Singapore,Kyrgyzstan,12
-2026,SX,Sint Maarten,Kyrgyzstan,0
-2026,SK,Slovakia,Kyrgyzstan,9
+2026,SC,Seychelles,Kyrgyzstan,15
+2026,SL,Sierra Leone,Kyrgyzstan,8
+2026,SG,Singapore,Kyrgyzstan,13
+2026,SK,Slovakia,Kyrgyzstan,8
 2026,SI,Slovenia,Kyrgyzstan,14
 2026,SB,Solomon Islands,Kyrgyzstan,0
-2026,SO,Somalia,Kyrgyzstan,7
+2026,SO,Somalia,Kyrgyzstan,8
 2026,ZA,South Africa,Kyrgyzstan,7
 2026,KR,South Korea,Kyrgyzstan,11
 2026,SS,South Sudan,Kyrgyzstan,11
 2026,ES,Spain,Kyrgyzstan,9
 2026,LK,Sri Lanka,Kyrgyzstan,11
-2026,BL,St. Barthélemy,Kyrgyzstan,0
 2026,SH,"St. Helena, Ascension & Tristan da Cunha",Kyrgyzstan,8
 2026,KN,St. Kitts & Nevis,Kyrgyzstan,0
 2026,LC,St. Lucia,Kyrgyzstan,0
+2026,MF,St. Martin,Kyrgyzstan,0
 2026,VC,St. Vincent & Grenadines,Kyrgyzstan,0
-2026,SD,Sudan,Kyrgyzstan,7
-2026,SR,Suriname,Kyrgyzstan,7
-2026,SE,Sweden,Kyrgyzstan,12
-2026,CH,Switzerland,Kyrgyzstan,13
+2026,SD,Sudan,Kyrgyzstan,8
+2026,SR,Suriname,Kyrgyzstan,0
+2026,SE,Sweden,Kyrgyzstan,11
+2026,CH,Switzerland,Kyrgyzstan,12
 2026,SY,Syria,Kyrgyzstan,7
-2026,TW,Taiwan,Kyrgyzstan,12
+2026,TW,Taiwan,Kyrgyzstan,13
 2026,TJ,Tajikistan,Kyrgyzstan,3
-2026,TZ,Tanzania,Kyrgyzstan,10
+2026,TZ,Tanzania,Kyrgyzstan,9
 2026,TH,Thailand,Kyrgyzstan,9
-2026,TL,Timor-Leste,Kyrgyzstan,12
-2026,TG,Togo,Kyrgyzstan,10
-2026,TT,Trinidad & Tobago,Kyrgyzstan,8
+2026,TL,Timor-Leste,Kyrgyzstan,10
+2026,TG,Togo,Kyrgyzstan,12
+2026,TT,Trinidad & Tobago,Kyrgyzstan,7
 2026,TN,Tunisia,Kyrgyzstan,8
 2026,TM,Turkmenistan,Kyrgyzstan,5
 2026,TC,Turks & Caicos Islands,Kyrgyzstan,0
@@ -18638,226 +18643,229 @@ period,geo,country,destination,share
 2026,US,United States,Kyrgyzstan,10
 2026,UY,Uruguay,Kyrgyzstan,7
 2026,UZ,Uzbekistan,Kyrgyzstan,3
+2026,VU,Vanuatu,Kyrgyzstan,0
 2026,VE,Venezuela,Kyrgyzstan,4
 2026,VN,Vietnam,Kyrgyzstan,12
-2026,EH,Western Sahara,Kyrgyzstan,10
+2026,EH,Western Sahara,Kyrgyzstan,11
 2026,YE,Yemen,Kyrgyzstan,15
-2026,ZM,Zambia,Kyrgyzstan,7
+2026,ZM,Zambia,Kyrgyzstan,6
 2026,ZW,Zimbabwe,Kyrgyzstan,5
 2026,AX,Åland Islands,Kyrgyzstan,0
 2026,AF,Afghanistan,Georgia,1
 2026,AL,Albania,Georgia,26
-2026,DZ,Algeria,Georgia,24
-2026,AS,American Samoa,Georgia,7
+2026,DZ,Algeria,Georgia,22
+2026,AS,American Samoa,Georgia,10
 2026,AD,Andorra,Georgia,26
 2026,AO,Angola,Georgia,19
-2026,AG,Antigua & Barbuda,Georgia,44
-2026,AR,Argentina,Georgia,19
+2026,AG,Antigua & Barbuda,Georgia,46
+2026,AR,Argentina,Georgia,18
 2026,AM,Armenia,Georgia,63
-2026,AW,Aruba,Georgia,20
-2026,AU,Australia,Georgia,17
-2026,AT,Austria,Georgia,30
-2026,AZ,Azerbaijan,Georgia,41
-2026,BS,Bahamas,Georgia,24
+2026,AW,Aruba,Georgia,19
+2026,AU,Australia,Georgia,18
+2026,AT,Austria,Georgia,31
+2026,AZ,Azerbaijan,Georgia,40
+2026,BS,Bahamas,Georgia,25
 2026,BH,Bahrain,Georgia,37
-2026,BD,Bangladesh,Georgia,14
-2026,BB,Barbados,Georgia,30
-2026,BY,Belarus,Georgia,39
-2026,BE,Belgium,Georgia,28
-2026,BZ,Belize,Georgia,21
-2026,BJ,Benin,Georgia,22
-2026,BM,Bermuda,Georgia,31
-2026,BT,Bhutan,Georgia,8
+2026,BD,Bangladesh,Georgia,13
+2026,BB,Barbados,Georgia,23
+2026,BY,Belarus,Georgia,40
+2026,BE,Belgium,Georgia,29
+2026,BZ,Belize,Georgia,25
+2026,BJ,Benin,Georgia,21
+2026,BM,Bermuda,Georgia,20
+2026,BT,Bhutan,Georgia,0
 2026,BO,Bolivia,Georgia,15
-2026,BA,Bosnia & Herzegovina,Georgia,28
+2026,BA,Bosnia & Herzegovina,Georgia,29
 2026,BW,Botswana,Georgia,19
 2026,BR,Brazil,Georgia,24
 2026,BN,Brunei,Georgia,12
-2026,BG,Bulgaria,Georgia,28
+2026,BG,Bulgaria,Georgia,30
 2026,BF,Burkina Faso,Georgia,15
-2026,BI,Burundi,Georgia,29
+2026,BI,Burundi,Georgia,25
 2026,KH,Cambodia,Georgia,26
 2026,CM,Cameroon,Georgia,23
 2026,CA,Canada,Georgia,23
 2026,CV,Cape Verde,Georgia,31
 2026,BQ,Caribbean Netherlands,Georgia,0
-2026,KY,Cayman Islands,Georgia,19
-2026,CF,Central African Republic,Georgia,38
+2026,KY,Cayman Islands,Georgia,20
+2026,CF,Central African Republic,Georgia,31
 2026,TD,Chad,Georgia,31
-2026,CL,Chile,Georgia,17
+2026,CL,Chile,Georgia,16
 2026,CN,China,Georgia,12
 2026,CO,Colombia,Georgia,9
 2026,KM,Comoros,Georgia,0
 2026,CG,Congo - Brazzaville,Georgia,17
 2026,CD,Congo - Kinshasa,Georgia,5
-2026,CR,Costa Rica,Georgia,22
-2026,HR,Croatia,Georgia,33
-2026,CU,Cuba,Georgia,71
+2026,CR,Costa Rica,Georgia,21
+2026,HR,Croatia,Georgia,32
+2026,CU,Cuba,Georgia,72
 2026,CW,Curaçao,Georgia,20
 2026,CY,Cyprus,Georgia,43
 2026,CZ,Czechia,Georgia,35
 2026,CI,Côte d’Ivoire,Georgia,27
 2026,DK,Denmark,Georgia,33
 2026,DJ,Djibouti,Georgia,35
+2026,DM,Dominica,Georgia,0
 2026,DO,Dominican Republic,Georgia,39
-2026,EC,Ecuador,Georgia,18
-2026,EG,Egypt,Georgia,30
+2026,EC,Ecuador,Georgia,19
+2026,EG,Egypt,Georgia,31
 2026,SV,El Salvador,Georgia,21
-2026,GQ,Equatorial Guinea,Georgia,28
-2026,EE,Estonia,Georgia,37
+2026,GQ,Equatorial Guinea,Georgia,34
+2026,EE,Estonia,Georgia,36
 2026,SZ,Eswatini,Georgia,22
 2026,ET,Ethiopia,Georgia,22
 2026,FO,Faroe Islands,Georgia,16
-2026,FJ,Fiji,Georgia,15
+2026,FJ,Fiji,Georgia,19
 2026,FI,Finland,Georgia,29
-2026,FR,France,Georgia,30
-2026,GF,French Guiana,Georgia,0
-2026,PF,French Polynesia,Georgia,36
-2026,GA,Gabon,Georgia,19
-2026,GM,Gambia,Georgia,23
+2026,FR,France,Georgia,31
+2026,GF,French Guiana,Georgia,48
+2026,PF,French Polynesia,Georgia,49
+2026,GA,Gabon,Georgia,18
+2026,GM,Gambia,Georgia,22
 2026,GE,Georgia,Georgia,97
 2026,DE,Germany,Georgia,26
 2026,GH,Ghana,Georgia,32
-2026,GI,Gibraltar,Georgia,30
-2026,GR,Greece,Georgia,50
+2026,GI,Gibraltar,Georgia,43
+2026,GR,Greece,Georgia,51
 2026,GL,Greenland,Georgia,100
-2026,GD,Grenada,Georgia,47
-2026,GP,Guadeloupe,Georgia,30
-2026,GU,Guam,Georgia,39
-2026,GT,Guatemala,Georgia,16
-2026,GG,Guernsey,Georgia,36
+2026,GD,Grenada,Georgia,39
+2026,GP,Guadeloupe,Georgia,32
+2026,GU,Guam,Georgia,43
+2026,GT,Guatemala,Georgia,17
+2026,GG,Guernsey,Georgia,28
 2026,GN,Guinea,Georgia,21
 2026,GW,Guinea-Bissau,Georgia,0
-2026,GY,Guyana,Georgia,24
+2026,GY,Guyana,Georgia,25
 2026,HT,Haiti,Georgia,39
 2026,HN,Honduras,Georgia,18
 2026,HK,Hong Kong,Georgia,14
-2026,HU,Hungary,Georgia,40
-2026,IS,Iceland,Georgia,32
-2026,IN,India,Georgia,21
-2026,ID,Indonesia,Georgia,12
+2026,HU,Hungary,Georgia,41
+2026,IS,Iceland,Georgia,33
+2026,IN,India,Georgia,23
+2026,ID,Indonesia,Georgia,13
 2026,IR,Iran,Georgia,23
 2026,IQ,Iraq,Georgia,32
 2026,IE,Ireland,Georgia,33
-2026,IM,Isle of Man,Georgia,33
-2026,IL,Israel,Georgia,58
+2026,IM,Isle of Man,Georgia,32
+2026,IL,Israel,Georgia,59
 2026,IT,Italy,Georgia,33
 2026,JM,Jamaica,Georgia,31
-2026,JP,Japan,Georgia,16
+2026,JP,Japan,Georgia,17
 2026,JE,Jersey,Georgia,30
-2026,JO,Jordan,Georgia,39
+2026,JO,Jordan,Georgia,38
 2026,KZ,Kazakhstan,Georgia,1
-2026,KE,Kenya,Georgia,22
+2026,KE,Kenya,Georgia,21
 2026,XK,Kosovo,Georgia,20
-2026,KW,Kuwait,Georgia,38
+2026,KW,Kuwait,Georgia,41
 2026,KG,Kyrgyzstan,Georgia,0
-2026,LA,Laos,Georgia,17
-2026,LV,Latvia,Georgia,35
-2026,LB,Lebanon,Georgia,47
-2026,LS,Lesotho,Georgia,18
-2026,LR,Liberia,Georgia,19
+2026,LA,Laos,Georgia,18
+2026,LV,Latvia,Georgia,36
+2026,LB,Lebanon,Georgia,48
+2026,LS,Lesotho,Georgia,15
+2026,LR,Liberia,Georgia,20
 2026,LY,Libya,Georgia,29
-2026,LI,Liechtenstein,Georgia,33
+2026,LI,Liechtenstein,Georgia,27
 2026,LT,Lithuania,Georgia,37
 2026,LU,Luxembourg,Georgia,26
 2026,MO,Macao,Georgia,18
-2026,MG,Madagascar,Georgia,19
+2026,MG,Madagascar,Georgia,20
 2026,MW,Malawi,Georgia,19
 2026,MY,Malaysia,Georgia,12
 2026,MV,Maldives,Georgia,12
-2026,ML,Mali,Georgia,12
-2026,MT,Malta,Georgia,34
-2026,MQ,Martinique,Georgia,23
-2026,MR,Mauritania,Georgia,21
+2026,ML,Mali,Georgia,13
+2026,MT,Malta,Georgia,33
+2026,MQ,Martinique,Georgia,26
+2026,MR,Mauritania,Georgia,22
 2026,MU,Mauritius,Georgia,23
 2026,MX,Mexico,Georgia,19
-2026,MD,Moldova,Georgia,30
+2026,FM,Micronesia,Georgia,0
+2026,MD,Moldova,Georgia,28
 2026,MN,Mongolia,Georgia,7
 2026,ME,Montenegro,Georgia,33
 2026,MA,Morocco,Georgia,20
 2026,MZ,Mozambique,Georgia,21
-2026,MM,Myanmar (Burma),Georgia,19
-2026,NA,Namibia,Georgia,18
+2026,MM,Myanmar (Burma),Georgia,18
+2026,NA,Namibia,Georgia,20
 2026,NP,Nepal,Georgia,21
-2026,NL,Netherlands,Georgia,23
-2026,NC,New Caledonia,Georgia,0
+2026,NL,Netherlands,Georgia,24
+2026,NC,New Caledonia,Georgia,43
 2026,NZ,New Zealand,Georgia,17
 2026,NI,Nicaragua,Georgia,21
-2026,NE,Niger,Georgia,14
+2026,NE,Niger,Georgia,11
 2026,NG,Nigeria,Georgia,29
 2026,MK,North Macedonia,Georgia,30
-2026,MP,Northern Mariana Islands,Georgia,48
-2026,NO,Norway,Georgia,31
+2026,MP,Northern Mariana Islands,Georgia,0
+2026,NO,Norway,Georgia,32
 2026,OM,Oman,Georgia,24
-2026,PK,Pakistan,Georgia,12
+2026,PK,Pakistan,Georgia,13
 2026,PS,Palestine,Georgia,40
 2026,PA,Panama,Georgia,20
 2026,PG,Papua New Guinea,Georgia,10
 2026,PY,Paraguay,Georgia,19
-2026,PE,Peru,Georgia,18
+2026,PE,Peru,Georgia,19
 2026,PH,Philippines,Georgia,16
-2026,PL,Poland,Georgia,44
+2026,PL,Poland,Georgia,45
 2026,PT,Portugal,Georgia,25
 2026,PR,Puerto Rico,Georgia,33
 2026,QA,Qatar,Georgia,34
 2026,RO,Romania,Georgia,40
-2026,RU,Russia,Georgia,16
-2026,RW,Rwanda,Georgia,23
-2026,RE,Réunion,Georgia,34
-2026,SM,San Marino,Georgia,38
+2026,RU,Russia,Georgia,17
+2026,RW,Rwanda,Georgia,22
+2026,RE,Réunion,Georgia,37
+2026,SM,San Marino,Georgia,41
 2026,SA,Saudi Arabia,Georgia,36
-2026,SN,Senegal,Georgia,15
-2026,RS,Serbia,Georgia,32
-2026,SC,Seychelles,Georgia,16
-2026,SL,Sierra Leone,Georgia,20
-2026,SG,Singapore,Georgia,10
-2026,SX,Sint Maarten,Georgia,100
-2026,SK,Slovakia,Georgia,35
+2026,SN,Senegal,Georgia,16
+2026,RS,Serbia,Georgia,31
+2026,SC,Seychelles,Georgia,24
+2026,SL,Sierra Leone,Georgia,23
+2026,SG,Singapore,Georgia,9
+2026,SK,Slovakia,Georgia,38
 2026,SI,Slovenia,Georgia,31
 2026,SB,Solomon Islands,Georgia,0
-2026,SO,Somalia,Georgia,20
-2026,ZA,South Africa,Georgia,25
-2026,KR,South Korea,Georgia,11
-2026,SS,South Sudan,Georgia,16
-2026,ES,Spain,Georgia,30
+2026,SO,Somalia,Georgia,19
+2026,ZA,South Africa,Georgia,26
+2026,KR,South Korea,Georgia,10
+2026,SS,South Sudan,Georgia,18
+2026,ES,Spain,Georgia,31
 2026,LK,Sri Lanka,Georgia,25
-2026,BL,St. Barthélemy,Georgia,0
 2026,SH,"St. Helena, Ascension & Tristan da Cunha",Georgia,19
 2026,KN,St. Kitts & Nevis,Georgia,0
-2026,LC,St. Lucia,Georgia,32
+2026,LC,St. Lucia,Georgia,23
+2026,MF,St. Martin,Georgia,0
 2026,VC,St. Vincent & Grenadines,Georgia,0
-2026,SD,Sudan,Georgia,36
-2026,SR,Suriname,Georgia,18
-2026,SE,Sweden,Georgia,31
-2026,CH,Switzerland,Georgia,28
+2026,SD,Sudan,Georgia,37
+2026,SR,Suriname,Georgia,19
+2026,SE,Sweden,Georgia,30
+2026,CH,Switzerland,Georgia,27
 2026,SY,Syria,Georgia,32
 2026,TW,Taiwan,Georgia,12
 2026,TJ,Tajikistan,Georgia,0
 2026,TZ,Tanzania,Georgia,20
 2026,TH,Thailand,Georgia,29
-2026,TL,Timor-Leste,Georgia,9
-2026,TG,Togo,Georgia,17
-2026,TT,Trinidad & Tobago,Georgia,22
+2026,TL,Timor-Leste,Georgia,10
+2026,TG,Togo,Georgia,16
+2026,TT,Trinidad & Tobago,Georgia,23
 2026,TN,Tunisia,Georgia,26
 2026,TM,Turkmenistan,Georgia,4
-2026,TC,Turks & Caicos Islands,Georgia,38
+2026,TC,Turks & Caicos Islands,Georgia,60
 2026,TR,Türkiye,Georgia,35
-2026,VI,U.S. Virgin Islands,Georgia,33
+2026,VI,U.S. Virgin Islands,Georgia,29
 2026,UG,Uganda,Georgia,21
-2026,UA,Ukraine,Georgia,37
-2026,AE,United Arab Emirates,Georgia,30
+2026,UA,Ukraine,Georgia,38
+2026,AE,United Arab Emirates,Georgia,31
 2026,GB,United Kingdom,Georgia,24
 2026,US,United States,Georgia,20
 2026,UY,Uruguay,Georgia,21
 2026,UZ,Uzbekistan,Georgia,0
+2026,VU,Vanuatu,Georgia,0
 2026,VE,Venezuela,Georgia,16
 2026,VN,Vietnam,Georgia,12
-2026,EH,Western Sahara,Georgia,21
+2026,EH,Western Sahara,Georgia,24
 2026,YE,Yemen,Georgia,21
-2026,ZM,Zambia,Georgia,17
-2026,ZW,Zimbabwe,Georgia,25
+2026,ZM,Zambia,Georgia,19
+2026,ZW,Zimbabwe,Georgia,24
 2026,AX,Åland Islands,Georgia,100
-2026,AF,Afghanistan,Tajikistan,57
+2026,AF,Afghanistan,Tajikistan,56
 2026,AL,Albania,Tajikistan,4
 2026,DZ,Algeria,Tajikistan,5
 2026,AS,American Samoa,Tajikistan,0
@@ -18870,21 +18878,21 @@ period,geo,country,destination,share
 2026,AU,Australia,Tajikistan,4
 2026,AT,Austria,Tajikistan,5
 2026,AZ,Azerbaijan,Tajikistan,4
-2026,BS,Bahamas,Tajikistan,6
+2026,BS,Bahamas,Tajikistan,4
 2026,BH,Bahrain,Tajikistan,4
 2026,BD,Bangladesh,Tajikistan,6
 2026,BB,Barbados,Tajikistan,0
 2026,BY,Belarus,Tajikistan,3
 2026,BE,Belgium,Tajikistan,4
 2026,BZ,Belize,Tajikistan,0
-2026,BJ,Benin,Tajikistan,14
+2026,BJ,Benin,Tajikistan,15
 2026,BM,Bermuda,Tajikistan,0
-2026,BT,Bhutan,Tajikistan,6
+2026,BT,Bhutan,Tajikistan,8
 2026,BO,Bolivia,Tajikistan,3
 2026,BA,Bosnia & Herzegovina,Tajikistan,5
 2026,BW,Botswana,Tajikistan,9
 2026,BR,Brazil,Tajikistan,3
-2026,BN,Brunei,Tajikistan,4
+2026,BN,Brunei,Tajikistan,3
 2026,BG,Bulgaria,Tajikistan,4
 2026,BF,Burkina Faso,Tajikistan,4
 2026,BI,Burundi,Tajikistan,0
@@ -18895,37 +18903,38 @@ period,geo,country,destination,share
 2026,BQ,Caribbean Netherlands,Tajikistan,0
 2026,KY,Cayman Islands,Tajikistan,0
 2026,CF,Central African Republic,Tajikistan,0
-2026,TD,Chad,Tajikistan,6
+2026,TD,Chad,Tajikistan,0
 2026,CL,Chile,Tajikistan,3
 2026,CN,China,Tajikistan,6
 2026,CO,Colombia,Tajikistan,1
 2026,KM,Comoros,Tajikistan,0
 2026,CG,Congo - Brazzaville,Tajikistan,3
 2026,CD,Congo - Kinshasa,Tajikistan,1
-2026,CR,Costa Rica,Tajikistan,2
+2026,CR,Costa Rica,Tajikistan,3
 2026,HR,Croatia,Tajikistan,4
-2026,CU,Cuba,Tajikistan,3
+2026,CU,Cuba,Tajikistan,2
 2026,CW,Curaçao,Tajikistan,0
 2026,CY,Cyprus,Tajikistan,3
 2026,CZ,Czechia,Tajikistan,4
 2026,CI,Côte d’Ivoire,Tajikistan,3
 2026,DK,Denmark,Tajikistan,4
 2026,DJ,Djibouti,Tajikistan,0
+2026,DM,Dominica,Tajikistan,0
 2026,DO,Dominican Republic,Tajikistan,3
 2026,EC,Ecuador,Tajikistan,3
 2026,EG,Egypt,Tajikistan,5
 2026,SV,El Salvador,Tajikistan,2
-2026,GQ,Equatorial Guinea,Tajikistan,9
+2026,GQ,Equatorial Guinea,Tajikistan,0
 2026,EE,Estonia,Tajikistan,4
 2026,SZ,Eswatini,Tajikistan,7
 2026,ET,Ethiopia,Tajikistan,6
-2026,FO,Faroe Islands,Tajikistan,8
-2026,FJ,Fiji,Tajikistan,8
+2026,FO,Faroe Islands,Tajikistan,0
+2026,FJ,Fiji,Tajikistan,0
 2026,FI,Finland,Tajikistan,5
 2026,FR,France,Tajikistan,4
 2026,GF,French Guiana,Tajikistan,0
 2026,PF,French Polynesia,Tajikistan,0
-2026,GA,Gabon,Tajikistan,9
+2026,GA,Gabon,Tajikistan,8
 2026,GM,Gambia,Tajikistan,0
 2026,GE,Georgia,Tajikistan,0
 2026,DE,Germany,Tajikistan,5
@@ -18938,9 +18947,9 @@ period,geo,country,destination,share
 2026,GU,Guam,Tajikistan,0
 2026,GT,Guatemala,Tajikistan,2
 2026,GG,Guernsey,Tajikistan,0
-2026,GN,Guinea,Tajikistan,6
+2026,GN,Guinea,Tajikistan,5
 2026,GW,Guinea-Bissau,Tajikistan,0
-2026,GY,Guyana,Tajikistan,8
+2026,GY,Guyana,Tajikistan,7
 2026,HT,Haiti,Tajikistan,2
 2026,HN,Honduras,Tajikistan,3
 2026,HK,Hong Kong,Tajikistan,4
@@ -18948,48 +18957,49 @@ period,geo,country,destination,share
 2026,IS,Iceland,Tajikistan,5
 2026,IN,India,Tajikistan,6
 2026,ID,Indonesia,Tajikistan,4
-2026,IR,Iran,Tajikistan,35
-2026,IQ,Iraq,Tajikistan,9
+2026,IR,Iran,Tajikistan,36
+2026,IQ,Iraq,Tajikistan,8
 2026,IE,Ireland,Tajikistan,4
 2026,IM,Isle of Man,Tajikistan,0
 2026,IL,Israel,Tajikistan,2
-2026,IT,Italy,Tajikistan,3
+2026,IT,Italy,Tajikistan,4
 2026,JM,Jamaica,Tajikistan,4
 2026,JP,Japan,Tajikistan,3
-2026,JE,Jersey,Tajikistan,7
+2026,JE,Jersey,Tajikistan,6
 2026,JO,Jordan,Tajikistan,5
 2026,KZ,Kazakhstan,Tajikistan,0
 2026,KE,Kenya,Tajikistan,6
 2026,XK,Kosovo,Tajikistan,5
 2026,KW,Kuwait,Tajikistan,5
 2026,KG,Kyrgyzstan,Tajikistan,1
-2026,LA,Laos,Tajikistan,6
+2026,LA,Laos,Tajikistan,5
 2026,LV,Latvia,Tajikistan,4
 2026,LB,Lebanon,Tajikistan,4
 2026,LS,Lesotho,Tajikistan,0
 2026,LR,Liberia,Tajikistan,7
-2026,LY,Libya,Tajikistan,6
+2026,LY,Libya,Tajikistan,5
 2026,LI,Liechtenstein,Tajikistan,0
 2026,LT,Lithuania,Tajikistan,5
 2026,LU,Luxembourg,Tajikistan,4
-2026,MO,Macao,Tajikistan,4
+2026,MO,Macao,Tajikistan,3
 2026,MG,Madagascar,Tajikistan,4
-2026,MW,Malawi,Tajikistan,3
+2026,MW,Malawi,Tajikistan,4
 2026,MY,Malaysia,Tajikistan,4
 2026,MV,Maldives,Tajikistan,5
-2026,ML,Mali,Tajikistan,4
+2026,ML,Mali,Tajikistan,3
 2026,MT,Malta,Tajikistan,4
 2026,MQ,Martinique,Tajikistan,0
 2026,MR,Mauritania,Tajikistan,8
-2026,MU,Mauritius,Tajikistan,3
+2026,MU,Mauritius,Tajikistan,4
 2026,MX,Mexico,Tajikistan,3
+2026,FM,Micronesia,Tajikistan,0
 2026,MD,Moldova,Tajikistan,5
 2026,MN,Mongolia,Tajikistan,4
-2026,ME,Montenegro,Tajikistan,4
+2026,ME,Montenegro,Tajikistan,3
 2026,MA,Morocco,Tajikistan,5
 2026,MZ,Mozambique,Tajikistan,4
-2026,MM,Myanmar (Burma),Tajikistan,6
-2026,NA,Namibia,Tajikistan,4
+2026,MM,Myanmar (Burma),Tajikistan,7
+2026,NA,Namibia,Tajikistan,7
 2026,NP,Nepal,Tajikistan,5
 2026,NL,Netherlands,Tajikistan,4
 2026,NC,New Caledonia,Tajikistan,0
@@ -19004,41 +19014,40 @@ period,geo,country,destination,share
 2026,PK,Pakistan,Tajikistan,10
 2026,PS,Palestine,Tajikistan,5
 2026,PA,Panama,Tajikistan,3
-2026,PG,Papua New Guinea,Tajikistan,10
+2026,PG,Papua New Guinea,Tajikistan,7
 2026,PY,Paraguay,Tajikistan,3
 2026,PE,Peru,Tajikistan,3
 2026,PH,Philippines,Tajikistan,3
 2026,PL,Poland,Tajikistan,4
-2026,PT,Portugal,Tajikistan,3
+2026,PT,Portugal,Tajikistan,4
 2026,PR,Puerto Rico,Tajikistan,4
 2026,QA,Qatar,Tajikistan,5
 2026,RO,Romania,Tajikistan,3
 2026,RU,Russia,Tajikistan,9
-2026,RW,Rwanda,Tajikistan,4
-2026,RE,Réunion,Tajikistan,5
+2026,RW,Rwanda,Tajikistan,5
+2026,RE,Réunion,Tajikistan,0
 2026,SM,San Marino,Tajikistan,0
 2026,SA,Saudi Arabia,Tajikistan,5
 2026,SN,Senegal,Tajikistan,4
 2026,RS,Serbia,Tajikistan,4
 2026,SC,Seychelles,Tajikistan,0
-2026,SL,Sierra Leone,Tajikistan,6
+2026,SL,Sierra Leone,Tajikistan,0
 2026,SG,Singapore,Tajikistan,3
-2026,SX,Sint Maarten,Tajikistan,0
 2026,SK,Slovakia,Tajikistan,3
 2026,SI,Slovenia,Tajikistan,3
 2026,SB,Solomon Islands,Tajikistan,0
 2026,SO,Somalia,Tajikistan,6
 2026,ZA,South Africa,Tajikistan,3
 2026,KR,South Korea,Tajikistan,2
-2026,SS,South Sudan,Tajikistan,10
-2026,ES,Spain,Tajikistan,4
+2026,SS,South Sudan,Tajikistan,7
+2026,ES,Spain,Tajikistan,3
 2026,LK,Sri Lanka,Tajikistan,5
-2026,BL,St. Barthélemy,Tajikistan,0
 2026,SH,"St. Helena, Ascension & Tristan da Cunha",Tajikistan,5
 2026,KN,St. Kitts & Nevis,Tajikistan,0
 2026,LC,St. Lucia,Tajikistan,0
+2026,MF,St. Martin,Tajikistan,0
 2026,VC,St. Vincent & Grenadines,Tajikistan,0
-2026,SD,Sudan,Tajikistan,9
+2026,SD,Sudan,Tajikistan,8
 2026,SR,Suriname,Tajikistan,0
 2026,SE,Sweden,Tajikistan,5
 2026,CH,Switzerland,Tajikistan,5
@@ -19047,7 +19056,7 @@ period,geo,country,destination,share
 2026,TJ,Tajikistan,Tajikistan,80
 2026,TZ,Tanzania,Tajikistan,6
 2026,TH,Thailand,Tajikistan,2
-2026,TL,Timor-Leste,Tajikistan,8
+2026,TL,Timor-Leste,Tajikistan,0
 2026,TG,Togo,Tajikistan,5
 2026,TT,Trinidad & Tobago,Tajikistan,4
 2026,TN,Tunisia,Tajikistan,5
@@ -19061,385 +19070,388 @@ period,geo,country,destination,share
 2026,GB,United Kingdom,Tajikistan,5
 2026,US,United States,Tajikistan,5
 2026,UY,Uruguay,Tajikistan,4
-2026,UZ,Uzbekistan,Tajikistan,1
+2026,UZ,Uzbekistan,Tajikistan,2
+2026,VU,Vanuatu,Tajikistan,0
 2026,VE,Venezuela,Tajikistan,2
-2026,VN,Vietnam,Tajikistan,3
-2026,EH,Western Sahara,Tajikistan,7
+2026,VN,Vietnam,Tajikistan,2
+2026,EH,Western Sahara,Tajikistan,0
 2026,YE,Yemen,Tajikistan,6
 2026,ZM,Zambia,Tajikistan,5
-2026,ZW,Zimbabwe,Tajikistan,4
+2026,ZW,Zimbabwe,Tajikistan,5
 2026,AX,Åland Islands,Tajikistan,0
-90d-2026-12-21,AF,Afghanistan,Uzbekistan,31
+90d-2026-12-21,AF,Afghanistan,Uzbekistan,29
 90d-2026-12-21,AL,Albania,Uzbekistan,15
 90d-2026-12-21,DZ,Algeria,Uzbekistan,24
-90d-2026-12-21,AD,Andorra,Uzbekistan,0
-90d-2026-12-21,AO,Angola,Uzbekistan,20
+90d-2026-12-21,AD,Andorra,Uzbekistan,78
+90d-2026-12-21,AO,Angola,Uzbekistan,22
 90d-2026-12-21,AG,Antigua & Barbuda,Uzbekistan,0
 90d-2026-12-21,AR,Argentina,Uzbekistan,19
 90d-2026-12-21,AM,Armenia,Uzbekistan,9
 90d-2026-12-21,AU,Australia,Uzbekistan,17
-90d-2026-12-21,AT,Austria,Uzbekistan,17
+90d-2026-12-21,AT,Austria,Uzbekistan,16
 90d-2026-12-21,AZ,Azerbaijan,Uzbekistan,25
-90d-2026-12-21,BS,Bahamas,Uzbekistan,2
-90d-2026-12-21,BH,Bahrain,Uzbekistan,21
+90d-2026-12-21,BS,Bahamas,Uzbekistan,3
+90d-2026-12-21,BH,Bahrain,Uzbekistan,20
 90d-2026-12-21,BD,Bangladesh,Uzbekistan,28
-90d-2026-12-21,BB,Barbados,Uzbekistan,25
+90d-2026-12-21,BB,Barbados,Uzbekistan,22
 90d-2026-12-21,BY,Belarus,Uzbekistan,15
-90d-2026-12-21,BE,Belgium,Uzbekistan,17
+90d-2026-12-21,BE,Belgium,Uzbekistan,18
 90d-2026-12-21,BZ,Belize,Uzbekistan,0
-90d-2026-12-21,BJ,Benin,Uzbekistan,19
-90d-2026-12-21,BT,Bhutan,Uzbekistan,4
-90d-2026-12-21,BO,Bolivia,Uzbekistan,14
-90d-2026-12-21,BA,Bosnia & Herzegovina,Uzbekistan,17
-90d-2026-12-21,BW,Botswana,Uzbekistan,24
+90d-2026-12-21,BJ,Benin,Uzbekistan,15
+90d-2026-12-21,BM,Bermuda,Uzbekistan,0
+90d-2026-12-21,BT,Bhutan,Uzbekistan,0
+90d-2026-12-21,BO,Bolivia,Uzbekistan,12
+90d-2026-12-21,BA,Bosnia & Herzegovina,Uzbekistan,18
+90d-2026-12-21,BW,Botswana,Uzbekistan,25
 90d-2026-12-21,BR,Brazil,Uzbekistan,16
-90d-2026-12-21,BN,Brunei,Uzbekistan,27
+90d-2026-12-21,BN,Brunei,Uzbekistan,30
 90d-2026-12-21,BG,Bulgaria,Uzbekistan,22
-90d-2026-12-21,BF,Burkina Faso,Uzbekistan,3
+90d-2026-12-21,BF,Burkina Faso,Uzbekistan,27
 90d-2026-12-21,BI,Burundi,Uzbekistan,0
-90d-2026-12-21,KH,Cambodia,Uzbekistan,18
-90d-2026-12-21,CM,Cameroon,Uzbekistan,15
+90d-2026-12-21,KH,Cambodia,Uzbekistan,20
+90d-2026-12-21,CM,Cameroon,Uzbekistan,18
 90d-2026-12-21,CA,Canada,Uzbekistan,19
 90d-2026-12-21,CV,Cape Verde,Uzbekistan,0
-90d-2026-12-21,KY,Cayman Islands,Uzbekistan,42
-90d-2026-12-21,TD,Chad,Uzbekistan,2
+90d-2026-12-21,KY,Cayman Islands,Uzbekistan,100
+90d-2026-12-21,CF,Central African Republic,Uzbekistan,0
+90d-2026-12-21,TD,Chad,Uzbekistan,7
 90d-2026-12-21,CL,Chile,Uzbekistan,18
 90d-2026-12-21,CN,China,Uzbekistan,20
 90d-2026-12-21,CO,Colombia,Uzbekistan,21
-90d-2026-12-21,CG,Congo - Brazzaville,Uzbekistan,24
-90d-2026-12-21,CD,Congo - Kinshasa,Uzbekistan,35
-90d-2026-12-21,CR,Costa Rica,Uzbekistan,20
+90d-2026-12-21,CG,Congo - Brazzaville,Uzbekistan,22
+90d-2026-12-21,CD,Congo - Kinshasa,Uzbekistan,36
+90d-2026-12-21,CR,Costa Rica,Uzbekistan,21
 90d-2026-12-21,HR,Croatia,Uzbekistan,21
-90d-2026-12-21,CU,Cuba,Uzbekistan,6
+90d-2026-12-21,CU,Cuba,Uzbekistan,7
 90d-2026-12-21,CW,Curaçao,Uzbekistan,0
 90d-2026-12-21,CY,Cyprus,Uzbekistan,13
-90d-2026-12-21,CZ,Czechia,Uzbekistan,13
-90d-2026-12-21,CI,Côte d’Ivoire,Uzbekistan,25
+90d-2026-12-21,CZ,Czechia,Uzbekistan,14
+90d-2026-12-21,CI,Côte d’Ivoire,Uzbekistan,26
 90d-2026-12-21,DK,Denmark,Uzbekistan,15
-90d-2026-12-21,DO,Dominican Republic,Uzbekistan,11
-90d-2026-12-21,EC,Ecuador,Uzbekistan,22
-90d-2026-12-21,EG,Egypt,Uzbekistan,25
-90d-2026-12-21,SV,El Salvador,Uzbekistan,19
+90d-2026-12-21,DO,Dominican Republic,Uzbekistan,10
+90d-2026-12-21,EC,Ecuador,Uzbekistan,23
+90d-2026-12-21,EG,Egypt,Uzbekistan,26
+90d-2026-12-21,SV,El Salvador,Uzbekistan,22
 90d-2026-12-21,GQ,Equatorial Guinea,Uzbekistan,100
 90d-2026-12-21,EE,Estonia,Uzbekistan,14
-90d-2026-12-21,SZ,Eswatini,Uzbekistan,24
-90d-2026-12-21,ET,Ethiopia,Uzbekistan,23
+90d-2026-12-21,SZ,Eswatini,Uzbekistan,20
+90d-2026-12-21,ET,Ethiopia,Uzbekistan,24
 90d-2026-12-21,FO,Faroe Islands,Uzbekistan,0
-90d-2026-12-21,FJ,Fiji,Uzbekistan,0
+90d-2026-12-21,FJ,Fiji,Uzbekistan,34
 90d-2026-12-21,FI,Finland,Uzbekistan,15
-90d-2026-12-21,FR,France,Uzbekistan,19
+90d-2026-12-21,FR,France,Uzbekistan,20
 90d-2026-12-21,PF,French Polynesia,Uzbekistan,0
-90d-2026-12-21,GA,Gabon,Uzbekistan,42
-90d-2026-12-21,GM,Gambia,Uzbekistan,46
+90d-2026-12-21,GA,Gabon,Uzbekistan,24
+90d-2026-12-21,GM,Gambia,Uzbekistan,55
 90d-2026-12-21,GE,Georgia,Uzbekistan,1
-90d-2026-12-21,DE,Germany,Uzbekistan,17
-90d-2026-12-21,GH,Ghana,Uzbekistan,18
-90d-2026-12-21,GR,Greece,Uzbekistan,7
+90d-2026-12-21,DE,Germany,Uzbekistan,16
+90d-2026-12-21,GH,Ghana,Uzbekistan,17
+90d-2026-12-21,GI,Gibraltar,Uzbekistan,0
+90d-2026-12-21,GR,Greece,Uzbekistan,8
 90d-2026-12-21,GP,Guadeloupe,Uzbekistan,0
-90d-2026-12-21,GU,Guam,Uzbekistan,4
+90d-2026-12-21,GU,Guam,Uzbekistan,0
 90d-2026-12-21,GT,Guatemala,Uzbekistan,19
 90d-2026-12-21,GG,Guernsey,Uzbekistan,0
-90d-2026-12-21,GN,Guinea,Uzbekistan,23
-90d-2026-12-21,GY,Guyana,Uzbekistan,0
-90d-2026-12-21,HT,Haiti,Uzbekistan,17
-90d-2026-12-21,HN,Honduras,Uzbekistan,30
+90d-2026-12-21,GN,Guinea,Uzbekistan,30
+90d-2026-12-21,GY,Guyana,Uzbekistan,5
+90d-2026-12-21,HT,Haiti,Uzbekistan,19
+90d-2026-12-21,HN,Honduras,Uzbekistan,28
 90d-2026-12-21,HK,Hong Kong,Uzbekistan,26
 90d-2026-12-21,HU,Hungary,Uzbekistan,7
 90d-2026-12-21,IS,Iceland,Uzbekistan,14
 90d-2026-12-21,IN,India,Uzbekistan,27
-90d-2026-12-21,ID,Indonesia,Uzbekistan,23
-90d-2026-12-21,IR,Iran,Uzbekistan,27
+90d-2026-12-21,ID,Indonesia,Uzbekistan,25
+90d-2026-12-21,IR,Iran,Uzbekistan,26
 90d-2026-12-21,IQ,Iraq,Uzbekistan,21
 90d-2026-12-21,IE,Ireland,Uzbekistan,12
 90d-2026-12-21,IM,Isle of Man,Uzbekistan,0
 90d-2026-12-21,IL,Israel,Uzbekistan,17
 90d-2026-12-21,IT,Italy,Uzbekistan,22
-90d-2026-12-21,JM,Jamaica,Uzbekistan,16
-90d-2026-12-21,JP,Japan,Uzbekistan,44
+90d-2026-12-21,JM,Jamaica,Uzbekistan,17
+90d-2026-12-21,JP,Japan,Uzbekistan,43
 90d-2026-12-21,JE,Jersey,Uzbekistan,0
 90d-2026-12-21,JO,Jordan,Uzbekistan,29
 90d-2026-12-21,KZ,Kazakhstan,Uzbekistan,3
 90d-2026-12-21,KE,Kenya,Uzbekistan,22
-90d-2026-12-21,XK,Kosovo,Uzbekistan,21
+90d-2026-12-21,XK,Kosovo,Uzbekistan,23
 90d-2026-12-21,KW,Kuwait,Uzbekistan,17
 90d-2026-12-21,KG,Kyrgyzstan,Uzbekistan,8
-90d-2026-12-21,LA,Laos,Uzbekistan,22
+90d-2026-12-21,LA,Laos,Uzbekistan,25
 90d-2026-12-21,LV,Latvia,Uzbekistan,22
 90d-2026-12-21,LB,Lebanon,Uzbekistan,13
-90d-2026-12-21,LS,Lesotho,Uzbekistan,100
-90d-2026-12-21,LR,Liberia,Uzbekistan,36
-90d-2026-12-21,LY,Libya,Uzbekistan,30
+90d-2026-12-21,LS,Lesotho,Uzbekistan,94
+90d-2026-12-21,LR,Liberia,Uzbekistan,0
+90d-2026-12-21,LY,Libya,Uzbekistan,31
 90d-2026-12-21,LI,Liechtenstein,Uzbekistan,0
 90d-2026-12-21,LT,Lithuania,Uzbekistan,17
 90d-2026-12-21,LU,Luxembourg,Uzbekistan,19
-90d-2026-12-21,MO,Macao,Uzbekistan,30
-90d-2026-12-21,MG,Madagascar,Uzbekistan,32
-90d-2026-12-21,MW,Malawi,Uzbekistan,23
-90d-2026-12-21,MY,Malaysia,Uzbekistan,27
-90d-2026-12-21,MV,Maldives,Uzbekistan,20
-90d-2026-12-21,ML,Mali,Uzbekistan,50
+90d-2026-12-21,MO,Macao,Uzbekistan,32
+90d-2026-12-21,MG,Madagascar,Uzbekistan,34
+90d-2026-12-21,MW,Malawi,Uzbekistan,2
+90d-2026-12-21,MY,Malaysia,Uzbekistan,26
+90d-2026-12-21,MV,Maldives,Uzbekistan,21
+90d-2026-12-21,ML,Mali,Uzbekistan,25
 90d-2026-12-21,MT,Malta,Uzbekistan,16
 90d-2026-12-21,MQ,Martinique,Uzbekistan,0
-90d-2026-12-21,MR,Mauritania,Uzbekistan,10
-90d-2026-12-21,MU,Mauritius,Uzbekistan,33
+90d-2026-12-21,MR,Mauritania,Uzbekistan,7
+90d-2026-12-21,MU,Mauritius,Uzbekistan,32
 90d-2026-12-21,MX,Mexico,Uzbekistan,22
 90d-2026-12-21,MD,Moldova,Uzbekistan,14
-90d-2026-12-21,MN,Mongolia,Uzbekistan,13
+90d-2026-12-21,MN,Mongolia,Uzbekistan,12
 90d-2026-12-21,ME,Montenegro,Uzbekistan,18
-90d-2026-12-21,MA,Morocco,Uzbekistan,25
+90d-2026-12-21,MA,Morocco,Uzbekistan,26
 90d-2026-12-21,MZ,Mozambique,Uzbekistan,19
-90d-2026-12-21,MM,Myanmar (Burma),Uzbekistan,22
-90d-2026-12-21,NA,Namibia,Uzbekistan,18
-90d-2026-12-21,NP,Nepal,Uzbekistan,28
+90d-2026-12-21,MM,Myanmar (Burma),Uzbekistan,21
+90d-2026-12-21,NA,Namibia,Uzbekistan,19
+90d-2026-12-21,NP,Nepal,Uzbekistan,29
 90d-2026-12-21,NL,Netherlands,Uzbekistan,18
-90d-2026-12-21,NC,New Caledonia,Uzbekistan,100
-90d-2026-12-21,NZ,New Zealand,Uzbekistan,19
-90d-2026-12-21,NI,Nicaragua,Uzbekistan,20
-90d-2026-12-21,NE,Niger,Uzbekistan,95
+90d-2026-12-21,NC,New Caledonia,Uzbekistan,0
+90d-2026-12-21,NZ,New Zealand,Uzbekistan,20
+90d-2026-12-21,NI,Nicaragua,Uzbekistan,18
+90d-2026-12-21,NE,Niger,Uzbekistan,47
 90d-2026-12-21,NG,Nigeria,Uzbekistan,22
 90d-2026-12-21,MK,North Macedonia,Uzbekistan,18
-90d-2026-12-21,MP,Northern Mariana Islands,Uzbekistan,100
 90d-2026-12-21,NO,Norway,Uzbekistan,15
-90d-2026-12-21,OM,Oman,Uzbekistan,29
-90d-2026-12-21,PK,Pakistan,Uzbekistan,38
+90d-2026-12-21,OM,Oman,Uzbekistan,28
+90d-2026-12-21,PK,Pakistan,Uzbekistan,37
 90d-2026-12-21,PS,Palestine,Uzbekistan,12
-90d-2026-12-21,PA,Panama,Uzbekistan,15
+90d-2026-12-21,PA,Panama,Uzbekistan,14
 90d-2026-12-21,PG,Papua New Guinea,Uzbekistan,0
-90d-2026-12-21,PY,Paraguay,Uzbekistan,21
-90d-2026-12-21,PE,Peru,Uzbekistan,16
+90d-2026-12-21,PY,Paraguay,Uzbekistan,19
+90d-2026-12-21,PE,Peru,Uzbekistan,15
 90d-2026-12-21,PH,Philippines,Uzbekistan,17
-90d-2026-12-21,PL,Poland,Uzbekistan,12
+90d-2026-12-21,PL,Poland,Uzbekistan,13
 90d-2026-12-21,PT,Portugal,Uzbekistan,17
-90d-2026-12-21,PR,Puerto Rico,Uzbekistan,17
+90d-2026-12-21,PR,Puerto Rico,Uzbekistan,15
 90d-2026-12-21,QA,Qatar,Uzbekistan,23
 90d-2026-12-21,RO,Romania,Uzbekistan,16
 90d-2026-12-21,RU,Russia,Uzbekistan,20
-90d-2026-12-21,RW,Rwanda,Uzbekistan,27
-90d-2026-12-21,RE,Réunion,Uzbekistan,41
-90d-2026-12-21,SA,Saudi Arabia,Uzbekistan,33
+90d-2026-12-21,RW,Rwanda,Uzbekistan,20
+90d-2026-12-21,RE,Réunion,Uzbekistan,30
+90d-2026-12-21,SA,Saudi Arabia,Uzbekistan,32
 90d-2026-12-21,SN,Senegal,Uzbekistan,22
-90d-2026-12-21,RS,Serbia,Uzbekistan,14
-90d-2026-12-21,SC,Seychelles,Uzbekistan,5
+90d-2026-12-21,RS,Serbia,Uzbekistan,15
+90d-2026-12-21,SC,Seychelles,Uzbekistan,0
 90d-2026-12-21,SL,Sierra Leone,Uzbekistan,29
 90d-2026-12-21,SG,Singapore,Uzbekistan,23
 90d-2026-12-21,SK,Slovakia,Uzbekistan,10
 90d-2026-12-21,SI,Slovenia,Uzbekistan,17
-90d-2026-12-21,SO,Somalia,Uzbekistan,5
+90d-2026-12-21,SO,Somalia,Uzbekistan,19
 90d-2026-12-21,ZA,South Africa,Uzbekistan,26
 90d-2026-12-21,KR,South Korea,Uzbekistan,36
-90d-2026-12-21,SS,South Sudan,Uzbekistan,98
+90d-2026-12-21,SS,South Sudan,Uzbekistan,63
 90d-2026-12-21,ES,Spain,Uzbekistan,19
 90d-2026-12-21,LK,Sri Lanka,Uzbekistan,21
-90d-2026-12-21,BL,St. Barthélemy,Uzbekistan,0
 90d-2026-12-21,SH,"St. Helena, Ascension & Tristan da Cunha",Uzbekistan,19
+90d-2026-12-21,LC,St. Lucia,Uzbekistan,100
 90d-2026-12-21,SD,Sudan,Uzbekistan,23
 90d-2026-12-21,SR,Suriname,Uzbekistan,0
-90d-2026-12-21,SE,Sweden,Uzbekistan,17
+90d-2026-12-21,SE,Sweden,Uzbekistan,18
 90d-2026-12-21,CH,Switzerland,Uzbekistan,20
 90d-2026-12-21,SY,Syria,Uzbekistan,31
 90d-2026-12-21,TW,Taiwan,Uzbekistan,28
 90d-2026-12-21,TJ,Tajikistan,Uzbekistan,14
-90d-2026-12-21,TZ,Tanzania,Uzbekistan,23
+90d-2026-12-21,TZ,Tanzania,Uzbekistan,27
 90d-2026-12-21,TH,Thailand,Uzbekistan,16
-90d-2026-12-21,TL,Timor-Leste,Uzbekistan,43
-90d-2026-12-21,TG,Togo,Uzbekistan,32
-90d-2026-12-21,TT,Trinidad & Tobago,Uzbekistan,22
-90d-2026-12-21,TN,Tunisia,Uzbekistan,28
-90d-2026-12-21,TM,Turkmenistan,Uzbekistan,61
-90d-2026-12-21,TC,Turks & Caicos Islands,Uzbekistan,0
+90d-2026-12-21,TL,Timor-Leste,Uzbekistan,56
+90d-2026-12-21,TG,Togo,Uzbekistan,24
+90d-2026-12-21,TT,Trinidad & Tobago,Uzbekistan,24
+90d-2026-12-21,TN,Tunisia,Uzbekistan,27
+90d-2026-12-21,TM,Turkmenistan,Uzbekistan,63
 90d-2026-12-21,TR,Türkiye,Uzbekistan,28
 90d-2026-12-21,VI,U.S. Virgin Islands,Uzbekistan,0
 90d-2026-12-21,UG,Uganda,Uzbekistan,22
 90d-2026-12-21,UA,Ukraine,Uzbekistan,9
-90d-2026-12-21,AE,United Arab Emirates,Uzbekistan,21
-90d-2026-12-21,GB,United Kingdom,Uzbekistan,21
-90d-2026-12-21,US,United States,Uzbekistan,21
-90d-2026-12-21,UY,Uruguay,Uzbekistan,24
+90d-2026-12-21,AE,United Arab Emirates,Uzbekistan,20
+90d-2026-12-21,GB,United Kingdom,Uzbekistan,20
+90d-2026-12-21,US,United States,Uzbekistan,22
+90d-2026-12-21,UY,Uruguay,Uzbekistan,23
 90d-2026-12-21,UZ,Uzbekistan,Uzbekistan,90
 90d-2026-12-21,VE,Venezuela,Uzbekistan,24
-90d-2026-12-21,VN,Vietnam,Uzbekistan,24
+90d-2026-12-21,VN,Vietnam,Uzbekistan,23
 90d-2026-12-21,EH,Western Sahara,Uzbekistan,100
-90d-2026-12-21,YE,Yemen,Uzbekistan,18
-90d-2026-12-21,ZM,Zambia,Uzbekistan,24
-90d-2026-12-21,ZW,Zimbabwe,Uzbekistan,34
+90d-2026-12-21,YE,Yemen,Uzbekistan,17
+90d-2026-12-21,ZM,Zambia,Uzbekistan,32
+90d-2026-12-21,ZW,Zimbabwe,Uzbekistan,33
 90d-2026-12-21,AF,Afghanistan,Kazakhstan,6
-90d-2026-12-21,AL,Albania,Kazakhstan,37
+90d-2026-12-21,AL,Albania,Kazakhstan,36
 90d-2026-12-21,DZ,Algeria,Kazakhstan,33
-90d-2026-12-21,AD,Andorra,Kazakhstan,9
-90d-2026-12-21,AO,Angola,Kazakhstan,36
+90d-2026-12-21,AD,Andorra,Kazakhstan,6
+90d-2026-12-21,AO,Angola,Kazakhstan,33
 90d-2026-12-21,AG,Antigua & Barbuda,Kazakhstan,0
 90d-2026-12-21,AR,Argentina,Kazakhstan,31
 90d-2026-12-21,AM,Armenia,Kazakhstan,22
-90d-2026-12-21,AU,Australia,Kazakhstan,32
+90d-2026-12-21,AU,Australia,Kazakhstan,31
 90d-2026-12-21,AT,Austria,Kazakhstan,30
 90d-2026-12-21,AZ,Azerbaijan,Kazakhstan,26
-90d-2026-12-21,BS,Bahamas,Kazakhstan,55
-90d-2026-12-21,BH,Bahrain,Kazakhstan,25
-90d-2026-12-21,BD,Bangladesh,Kazakhstan,31
-90d-2026-12-21,BB,Barbados,Kazakhstan,37
+90d-2026-12-21,BS,Bahamas,Kazakhstan,60
+90d-2026-12-21,BH,Bahrain,Kazakhstan,28
+90d-2026-12-21,BD,Bangladesh,Kazakhstan,30
+90d-2026-12-21,BB,Barbados,Kazakhstan,40
 90d-2026-12-21,BY,Belarus,Kazakhstan,44
-90d-2026-12-21,BE,Belgium,Kazakhstan,25
-90d-2026-12-21,BZ,Belize,Kazakhstan,93
-90d-2026-12-21,BJ,Benin,Kazakhstan,26
-90d-2026-12-21,BT,Bhutan,Kazakhstan,93
-90d-2026-12-21,BO,Bolivia,Kazakhstan,28
+90d-2026-12-21,BE,Belgium,Kazakhstan,24
+90d-2026-12-21,BZ,Belize,Kazakhstan,39
+90d-2026-12-21,BJ,Benin,Kazakhstan,28
+90d-2026-12-21,BM,Bermuda,Kazakhstan,100
+90d-2026-12-21,BT,Bhutan,Kazakhstan,100
+90d-2026-12-21,BO,Bolivia,Kazakhstan,29
 90d-2026-12-21,BA,Bosnia & Herzegovina,Kazakhstan,30
-90d-2026-12-21,BW,Botswana,Kazakhstan,28
+90d-2026-12-21,BW,Botswana,Kazakhstan,30
 90d-2026-12-21,BR,Brazil,Kazakhstan,28
-90d-2026-12-21,BN,Brunei,Kazakhstan,48
+90d-2026-12-21,BN,Brunei,Kazakhstan,38
 90d-2026-12-21,BG,Bulgaria,Kazakhstan,29
-90d-2026-12-21,BF,Burkina Faso,Kazakhstan,44
-90d-2026-12-21,BI,Burundi,Kazakhstan,45
-90d-2026-12-21,KH,Cambodia,Kazakhstan,36
-90d-2026-12-21,CM,Cameroon,Kazakhstan,32
-90d-2026-12-21,CA,Canada,Kazakhstan,33
-90d-2026-12-21,CV,Cape Verde,Kazakhstan,4
-90d-2026-12-21,KY,Cayman Islands,Kazakhstan,58
-90d-2026-12-21,TD,Chad,Kazakhstan,39
-90d-2026-12-21,CL,Chile,Kazakhstan,36
+90d-2026-12-21,BF,Burkina Faso,Kazakhstan,45
+90d-2026-12-21,BI,Burundi,Kazakhstan,46
+90d-2026-12-21,KH,Cambodia,Kazakhstan,35
+90d-2026-12-21,CM,Cameroon,Kazakhstan,29
+90d-2026-12-21,CA,Canada,Kazakhstan,34
+90d-2026-12-21,CV,Cape Verde,Kazakhstan,50
+90d-2026-12-21,KY,Cayman Islands,Kazakhstan,0
+90d-2026-12-21,CF,Central African Republic,Kazakhstan,100
+90d-2026-12-21,TD,Chad,Kazakhstan,5
+90d-2026-12-21,CL,Chile,Kazakhstan,35
 90d-2026-12-21,CN,China,Kazakhstan,46
-90d-2026-12-21,CO,Colombia,Kazakhstan,27
-90d-2026-12-21,CG,Congo - Brazzaville,Kazakhstan,28
+90d-2026-12-21,CO,Colombia,Kazakhstan,28
+90d-2026-12-21,CG,Congo - Brazzaville,Kazakhstan,26
 90d-2026-12-21,CD,Congo - Kinshasa,Kazakhstan,23
 90d-2026-12-21,CR,Costa Rica,Kazakhstan,25
 90d-2026-12-21,HR,Croatia,Kazakhstan,32
-90d-2026-12-21,CU,Cuba,Kazakhstan,7
-90d-2026-12-21,CW,Curaçao,Kazakhstan,100
+90d-2026-12-21,CU,Cuba,Kazakhstan,6
+90d-2026-12-21,CW,Curaçao,Kazakhstan,7
 90d-2026-12-21,CY,Cyprus,Kazakhstan,27
 90d-2026-12-21,CZ,Czechia,Kazakhstan,36
 90d-2026-12-21,CI,Côte d’Ivoire,Kazakhstan,23
 90d-2026-12-21,DK,Denmark,Kazakhstan,28
-90d-2026-12-21,DO,Dominican Republic,Kazakhstan,21
-90d-2026-12-21,EC,Ecuador,Kazakhstan,26
+90d-2026-12-21,DO,Dominican Republic,Kazakhstan,22
+90d-2026-12-21,EC,Ecuador,Kazakhstan,25
 90d-2026-12-21,EG,Egypt,Kazakhstan,29
-90d-2026-12-21,SV,El Salvador,Kazakhstan,22
+90d-2026-12-21,SV,El Salvador,Kazakhstan,24
 90d-2026-12-21,GQ,Equatorial Guinea,Kazakhstan,0
-90d-2026-12-21,EE,Estonia,Kazakhstan,35
-90d-2026-12-21,SZ,Eswatini,Kazakhstan,35
-90d-2026-12-21,ET,Ethiopia,Kazakhstan,38
-90d-2026-12-21,FO,Faroe Islands,Kazakhstan,100
-90d-2026-12-21,FJ,Fiji,Kazakhstan,53
-90d-2026-12-21,FI,Finland,Kazakhstan,34
+90d-2026-12-21,EE,Estonia,Kazakhstan,34
+90d-2026-12-21,SZ,Eswatini,Kazakhstan,38
+90d-2026-12-21,ET,Ethiopia,Kazakhstan,40
+90d-2026-12-21,FO,Faroe Islands,Kazakhstan,99
+90d-2026-12-21,FJ,Fiji,Kazakhstan,39
+90d-2026-12-21,FI,Finland,Kazakhstan,35
 90d-2026-12-21,FR,France,Kazakhstan,25
-90d-2026-12-21,PF,French Polynesia,Kazakhstan,53
-90d-2026-12-21,GA,Gabon,Kazakhstan,53
-90d-2026-12-21,GM,Gambia,Kazakhstan,52
+90d-2026-12-21,PF,French Polynesia,Kazakhstan,100
+90d-2026-12-21,GA,Gabon,Kazakhstan,45
+90d-2026-12-21,GM,Gambia,Kazakhstan,43
 90d-2026-12-21,GE,Georgia,Kazakhstan,1
-90d-2026-12-21,DE,Germany,Kazakhstan,38
+90d-2026-12-21,DE,Germany,Kazakhstan,37
 90d-2026-12-21,GH,Ghana,Kazakhstan,32
+90d-2026-12-21,GI,Gibraltar,Kazakhstan,100
 90d-2026-12-21,GR,Greece,Kazakhstan,19
-90d-2026-12-21,GP,Guadeloupe,Kazakhstan,5
-90d-2026-12-21,GU,Guam,Kazakhstan,5
-90d-2026-12-21,GT,Guatemala,Kazakhstan,24
-90d-2026-12-21,GG,Guernsey,Kazakhstan,41
-90d-2026-12-21,GN,Guinea,Kazakhstan,38
-90d-2026-12-21,GY,Guyana,Kazakhstan,38
-90d-2026-12-21,HT,Haiti,Kazakhstan,18
-90d-2026-12-21,HN,Honduras,Kazakhstan,29
-90d-2026-12-21,HK,Hong Kong,Kazakhstan,43
+90d-2026-12-21,GP,Guadeloupe,Kazakhstan,100
+90d-2026-12-21,GU,Guam,Kazakhstan,7
+90d-2026-12-21,GT,Guatemala,Kazakhstan,26
+90d-2026-12-21,GG,Guernsey,Kazakhstan,50
+90d-2026-12-21,GN,Guinea,Kazakhstan,37
+90d-2026-12-21,GY,Guyana,Kazakhstan,7
+90d-2026-12-21,HT,Haiti,Kazakhstan,13
+90d-2026-12-21,HN,Honduras,Kazakhstan,28
+90d-2026-12-21,HK,Hong Kong,Kazakhstan,42
 90d-2026-12-21,HU,Hungary,Kazakhstan,13
-90d-2026-12-21,IS,Iceland,Kazakhstan,23
+90d-2026-12-21,IS,Iceland,Kazakhstan,26
 90d-2026-12-21,IN,India,Kazakhstan,29
 90d-2026-12-21,ID,Indonesia,Kazakhstan,41
 90d-2026-12-21,IR,Iran,Kazakhstan,21
 90d-2026-12-21,IQ,Iraq,Kazakhstan,25
 90d-2026-12-21,IE,Ireland,Kazakhstan,41
-90d-2026-12-21,IM,Isle of Man,Kazakhstan,5
+90d-2026-12-21,IM,Isle of Man,Kazakhstan,53
 90d-2026-12-21,IL,Israel,Kazakhstan,12
-90d-2026-12-21,IT,Italy,Kazakhstan,24
-90d-2026-12-21,JM,Jamaica,Kazakhstan,27
-90d-2026-12-21,JP,Japan,Kazakhstan,20
-90d-2026-12-21,JE,Jersey,Kazakhstan,45
+90d-2026-12-21,IT,Italy,Kazakhstan,25
+90d-2026-12-21,JM,Jamaica,Kazakhstan,25
+90d-2026-12-21,JP,Japan,Kazakhstan,21
+90d-2026-12-21,JE,Jersey,Kazakhstan,35
 90d-2026-12-21,JO,Jordan,Kazakhstan,20
 90d-2026-12-21,KZ,Kazakhstan,Kazakhstan,96
 90d-2026-12-21,KE,Kenya,Kazakhstan,36
 90d-2026-12-21,XK,Kosovo,Kazakhstan,37
 90d-2026-12-21,KW,Kuwait,Kazakhstan,21
 90d-2026-12-21,KG,Kyrgyzstan,Kazakhstan,9
-90d-2026-12-21,LA,Laos,Kazakhstan,35
+90d-2026-12-21,LA,Laos,Kazakhstan,34
 90d-2026-12-21,LV,Latvia,Kazakhstan,29
 90d-2026-12-21,LB,Lebanon,Kazakhstan,19
-90d-2026-12-21,LS,Lesotho,Kazakhstan,0
-90d-2026-12-21,LR,Liberia,Kazakhstan,31
-90d-2026-12-21,LY,Libya,Kazakhstan,26
-90d-2026-12-21,LI,Liechtenstein,Kazakhstan,57
+90d-2026-12-21,LS,Lesotho,Kazakhstan,6
+90d-2026-12-21,LR,Liberia,Kazakhstan,0
+90d-2026-12-21,LY,Libya,Kazakhstan,27
+90d-2026-12-21,LI,Liechtenstein,Kazakhstan,54
 90d-2026-12-21,LT,Lithuania,Kazakhstan,28
 90d-2026-12-21,LU,Luxembourg,Kazakhstan,31
-90d-2026-12-21,MO,Macao,Kazakhstan,42
-90d-2026-12-21,MG,Madagascar,Kazakhstan,34
-90d-2026-12-21,MW,Malawi,Kazakhstan,49
-90d-2026-12-21,MY,Malaysia,Kazakhstan,38
-90d-2026-12-21,MV,Maldives,Kazakhstan,50
-90d-2026-12-21,ML,Mali,Kazakhstan,43
-90d-2026-12-21,MT,Malta,Kazakhstan,26
-90d-2026-12-21,MQ,Martinique,Kazakhstan,0
-90d-2026-12-21,MR,Mauritania,Kazakhstan,86
-90d-2026-12-21,MU,Mauritius,Kazakhstan,27
+90d-2026-12-21,MO,Macao,Kazakhstan,38
+90d-2026-12-21,MG,Madagascar,Kazakhstan,26
+90d-2026-12-21,MW,Malawi,Kazakhstan,94
+90d-2026-12-21,MY,Malaysia,Kazakhstan,40
+90d-2026-12-21,MV,Maldives,Kazakhstan,54
+90d-2026-12-21,ML,Mali,Kazakhstan,29
+90d-2026-12-21,MT,Malta,Kazakhstan,23
+90d-2026-12-21,MQ,Martinique,Kazakhstan,5
+90d-2026-12-21,MR,Mauritania,Kazakhstan,84
+90d-2026-12-21,MU,Mauritius,Kazakhstan,26
 90d-2026-12-21,MX,Mexico,Kazakhstan,29
-90d-2026-12-21,MD,Moldova,Kazakhstan,51
+90d-2026-12-21,MD,Moldova,Kazakhstan,50
 90d-2026-12-21,MN,Mongolia,Kazakhstan,63
-90d-2026-12-21,ME,Montenegro,Kazakhstan,34
+90d-2026-12-21,ME,Montenegro,Kazakhstan,33
 90d-2026-12-21,MA,Morocco,Kazakhstan,33
-90d-2026-12-21,MZ,Mozambique,Kazakhstan,29
+90d-2026-12-21,MZ,Mozambique,Kazakhstan,28
 90d-2026-12-21,MM,Myanmar (Burma),Kazakhstan,35
-90d-2026-12-21,NA,Namibia,Kazakhstan,41
+90d-2026-12-21,NA,Namibia,Kazakhstan,38
 90d-2026-12-21,NP,Nepal,Kazakhstan,29
-90d-2026-12-21,NL,Netherlands,Kazakhstan,29
-90d-2026-12-21,NC,New Caledonia,Kazakhstan,0
+90d-2026-12-21,NL,Netherlands,Kazakhstan,30
+90d-2026-12-21,NC,New Caledonia,Kazakhstan,100
 90d-2026-12-21,NZ,New Zealand,Kazakhstan,34
-90d-2026-12-21,NI,Nicaragua,Kazakhstan,31
-90d-2026-12-21,NE,Niger,Kazakhstan,5
+90d-2026-12-21,NI,Nicaragua,Kazakhstan,34
+90d-2026-12-21,NE,Niger,Kazakhstan,53
 90d-2026-12-21,NG,Nigeria,Kazakhstan,33
-90d-2026-12-21,MK,North Macedonia,Kazakhstan,28
-90d-2026-12-21,MP,Northern Mariana Islands,Kazakhstan,0
-90d-2026-12-21,NO,Norway,Kazakhstan,29
+90d-2026-12-21,MK,North Macedonia,Kazakhstan,26
+90d-2026-12-21,NO,Norway,Kazakhstan,30
 90d-2026-12-21,OM,Oman,Kazakhstan,35
 90d-2026-12-21,PK,Pakistan,Kazakhstan,18
 90d-2026-12-21,PS,Palestine,Kazakhstan,20
-90d-2026-12-21,PA,Panama,Kazakhstan,26
-90d-2026-12-21,PG,Papua New Guinea,Kazakhstan,89
-90d-2026-12-21,PY,Paraguay,Kazakhstan,34
+90d-2026-12-21,PA,Panama,Kazakhstan,27
+90d-2026-12-21,PG,Papua New Guinea,Kazakhstan,90
+90d-2026-12-21,PY,Paraguay,Kazakhstan,33
 90d-2026-12-21,PE,Peru,Kazakhstan,33
 90d-2026-12-21,PH,Philippines,Kazakhstan,55
 90d-2026-12-21,PL,Poland,Kazakhstan,27
 90d-2026-12-21,PT,Portugal,Kazakhstan,27
-90d-2026-12-21,PR,Puerto Rico,Kazakhstan,20
-90d-2026-12-21,QA,Qatar,Kazakhstan,29
-90d-2026-12-21,RO,Romania,Kazakhstan,32
-90d-2026-12-21,RU,Russia,Kazakhstan,43
-90d-2026-12-21,RW,Rwanda,Kazakhstan,35
-90d-2026-12-21,RE,Réunion,Kazakhstan,53
-90d-2026-12-21,SA,Saudi Arabia,Kazakhstan,22
-90d-2026-12-21,SN,Senegal,Kazakhstan,24
-90d-2026-12-21,RS,Serbia,Kazakhstan,32
-90d-2026-12-21,SC,Seychelles,Kazakhstan,95
-90d-2026-12-21,SL,Sierra Leone,Kazakhstan,45
+90d-2026-12-21,PR,Puerto Rico,Kazakhstan,21
+90d-2026-12-21,QA,Qatar,Kazakhstan,30
+90d-2026-12-21,RO,Romania,Kazakhstan,31
+90d-2026-12-21,RU,Russia,Kazakhstan,44
+90d-2026-12-21,RW,Rwanda,Kazakhstan,28
+90d-2026-12-21,RE,Réunion,Kazakhstan,28
+90d-2026-12-21,SA,Saudi Arabia,Kazakhstan,21
+90d-2026-12-21,SN,Senegal,Kazakhstan,22
+90d-2026-12-21,RS,Serbia,Kazakhstan,31
+90d-2026-12-21,SC,Seychelles,Kazakhstan,64
+90d-2026-12-21,SL,Sierra Leone,Kazakhstan,29
 90d-2026-12-21,SG,Singapore,Kazakhstan,45
-90d-2026-12-21,SK,Slovakia,Kazakhstan,50
+90d-2026-12-21,SK,Slovakia,Kazakhstan,51
 90d-2026-12-21,SI,Slovenia,Kazakhstan,27
-90d-2026-12-21,SO,Somalia,Kazakhstan,54
+90d-2026-12-21,SO,Somalia,Kazakhstan,38
 90d-2026-12-21,ZA,South Africa,Kazakhstan,30
 90d-2026-12-21,KR,South Korea,Kazakhstan,33
-90d-2026-12-21,SS,South Sudan,Kazakhstan,0
-90d-2026-12-21,ES,Spain,Kazakhstan,27
+90d-2026-12-21,SS,South Sudan,Kazakhstan,37
+90d-2026-12-21,ES,Spain,Kazakhstan,26
 90d-2026-12-21,LK,Sri Lanka,Kazakhstan,23
-90d-2026-12-21,BL,St. Barthélemy,Kazakhstan,100
 90d-2026-12-21,SH,"St. Helena, Ascension & Tristan da Cunha",Kazakhstan,38
-90d-2026-12-21,SD,Sudan,Kazakhstan,27
-90d-2026-12-21,SR,Suriname,Kazakhstan,60
+90d-2026-12-21,LC,St. Lucia,Kazakhstan,0
+90d-2026-12-21,SD,Sudan,Kazakhstan,28
+90d-2026-12-21,SR,Suriname,Kazakhstan,59
 90d-2026-12-21,SE,Sweden,Kazakhstan,27
-90d-2026-12-21,CH,Switzerland,Kazakhstan,30
+90d-2026-12-21,CH,Switzerland,Kazakhstan,29
 90d-2026-12-21,SY,Syria,Kazakhstan,22
-90d-2026-12-21,TW,Taiwan,Kazakhstan,37
+90d-2026-12-21,TW,Taiwan,Kazakhstan,36
 90d-2026-12-21,TJ,Tajikistan,Kazakhstan,3
 90d-2026-12-21,TZ,Tanzania,Kazakhstan,29
-90d-2026-12-21,TH,Thailand,Kazakhstan,45
-90d-2026-12-21,TL,Timor-Leste,Kazakhstan,29
-90d-2026-12-21,TG,Togo,Kazakhstan,40
-90d-2026-12-21,TT,Trinidad & Tobago,Kazakhstan,36
-90d-2026-12-21,TN,Tunisia,Kazakhstan,26
+90d-2026-12-21,TH,Thailand,Kazakhstan,46
+90d-2026-12-21,TL,Timor-Leste,Kazakhstan,0
+90d-2026-12-21,TG,Togo,Kazakhstan,41
+90d-2026-12-21,TT,Trinidad & Tobago,Kazakhstan,34
+90d-2026-12-21,TN,Tunisia,Kazakhstan,28
 90d-2026-12-21,TM,Turkmenistan,Kazakhstan,24
-90d-2026-12-21,TC,Turks & Caicos Islands,Kazakhstan,0
 90d-2026-12-21,TR,Türkiye,Kazakhstan,20
 90d-2026-12-21,VI,U.S. Virgin Islands,Kazakhstan,0
 90d-2026-12-21,UG,Uganda,Kazakhstan,35
@@ -19449,77 +19461,80 @@ period,geo,country,destination,share
 90d-2026-12-21,US,United States,Kazakhstan,33
 90d-2026-12-21,UY,Uruguay,Kazakhstan,29
 90d-2026-12-21,UZ,Uzbekistan,Kazakhstan,6
-90d-2026-12-21,VE,Venezuela,Kazakhstan,29
-90d-2026-12-21,VN,Vietnam,Kazakhstan,34
+90d-2026-12-21,VE,Venezuela,Kazakhstan,30
+90d-2026-12-21,VN,Vietnam,Kazakhstan,38
 90d-2026-12-21,EH,Western Sahara,Kazakhstan,0
-90d-2026-12-21,YE,Yemen,Kazakhstan,18
-90d-2026-12-21,ZM,Zambia,Kazakhstan,39
-90d-2026-12-21,ZW,Zimbabwe,Kazakhstan,28
-90d-2026-12-21,AF,Afghanistan,Kyrgyzstan,2
-90d-2026-12-21,AL,Albania,Kyrgyzstan,8
-90d-2026-12-21,DZ,Algeria,Kyrgyzstan,5
-90d-2026-12-21,AD,Andorra,Kyrgyzstan,5
-90d-2026-12-21,AO,Angola,Kyrgyzstan,8
+90d-2026-12-21,YE,Yemen,Kazakhstan,21
+90d-2026-12-21,ZM,Zambia,Kazakhstan,45
+90d-2026-12-21,ZW,Zimbabwe,Kazakhstan,30
+90d-2026-12-21,AF,Afghanistan,Kyrgyzstan,1
+90d-2026-12-21,AL,Albania,Kyrgyzstan,9
+90d-2026-12-21,DZ,Algeria,Kyrgyzstan,6
+90d-2026-12-21,AD,Andorra,Kyrgyzstan,4
+90d-2026-12-21,AO,Angola,Kyrgyzstan,11
 90d-2026-12-21,AG,Antigua & Barbuda,Kyrgyzstan,0
 90d-2026-12-21,AR,Argentina,Kyrgyzstan,10
-90d-2026-12-21,AM,Armenia,Kyrgyzstan,5
-90d-2026-12-21,AU,Australia,Kyrgyzstan,20
+90d-2026-12-21,AM,Armenia,Kyrgyzstan,4
+90d-2026-12-21,AU,Australia,Kyrgyzstan,19
 90d-2026-12-21,AT,Austria,Kyrgyzstan,14
 90d-2026-12-21,AZ,Azerbaijan,Kyrgyzstan,5
 90d-2026-12-21,BS,Bahamas,Kyrgyzstan,0
-90d-2026-12-21,BH,Bahrain,Kyrgyzstan,7
+90d-2026-12-21,BH,Bahrain,Kyrgyzstan,6
 90d-2026-12-21,BD,Bangladesh,Kyrgyzstan,12
 90d-2026-12-21,BB,Barbados,Kyrgyzstan,0
 90d-2026-12-21,BY,Belarus,Kyrgyzstan,10
-90d-2026-12-21,BE,Belgium,Kyrgyzstan,18
+90d-2026-12-21,BE,Belgium,Kyrgyzstan,17
 90d-2026-12-21,BZ,Belize,Kyrgyzstan,0
 90d-2026-12-21,BJ,Benin,Kyrgyzstan,9
+90d-2026-12-21,BM,Bermuda,Kyrgyzstan,0
 90d-2026-12-21,BT,Bhutan,Kyrgyzstan,0
-90d-2026-12-21,BO,Bolivia,Kyrgyzstan,7
-90d-2026-12-21,BA,Bosnia & Herzegovina,Kyrgyzstan,12
-90d-2026-12-21,BW,Botswana,Kyrgyzstan,14
+90d-2026-12-21,BO,Bolivia,Kyrgyzstan,9
+90d-2026-12-21,BA,Bosnia & Herzegovina,Kyrgyzstan,11
+90d-2026-12-21,BW,Botswana,Kyrgyzstan,0
 90d-2026-12-21,BR,Brazil,Kyrgyzstan,10
-90d-2026-12-21,BN,Brunei,Kyrgyzstan,1
+90d-2026-12-21,BN,Brunei,Kyrgyzstan,14
 90d-2026-12-21,BG,Bulgaria,Kyrgyzstan,10
 90d-2026-12-21,BF,Burkina Faso,Kyrgyzstan,0
 90d-2026-12-21,BI,Burundi,Kyrgyzstan,0
 90d-2026-12-21,KH,Cambodia,Kyrgyzstan,14
-90d-2026-12-21,CM,Cameroon,Kyrgyzstan,4
+90d-2026-12-21,CM,Cameroon,Kyrgyzstan,6
 90d-2026-12-21,CA,Canada,Kyrgyzstan,14
 90d-2026-12-21,CV,Cape Verde,Kyrgyzstan,0
 90d-2026-12-21,KY,Cayman Islands,Kyrgyzstan,0
+90d-2026-12-21,CF,Central African Republic,Kyrgyzstan,0
 90d-2026-12-21,TD,Chad,Kyrgyzstan,0
-90d-2026-12-21,CL,Chile,Kyrgyzstan,7
+90d-2026-12-21,CL,Chile,Kyrgyzstan,8
 90d-2026-12-21,CN,China,Kyrgyzstan,15
 90d-2026-12-21,CO,Colombia,Kyrgyzstan,11
 90d-2026-12-21,CG,Congo - Brazzaville,Kyrgyzstan,0
-90d-2026-12-21,CD,Congo - Kinshasa,Kyrgyzstan,13
+90d-2026-12-21,CD,Congo - Kinshasa,Kyrgyzstan,12
 90d-2026-12-21,CR,Costa Rica,Kyrgyzstan,10
 90d-2026-12-21,HR,Croatia,Kyrgyzstan,12
 90d-2026-12-21,CU,Cuba,Kyrgyzstan,0
 90d-2026-12-21,CW,Curaçao,Kyrgyzstan,0
 90d-2026-12-21,CY,Cyprus,Kyrgyzstan,9
 90d-2026-12-21,CZ,Czechia,Kyrgyzstan,9
-90d-2026-12-21,CI,Côte d’Ivoire,Kyrgyzstan,4
+90d-2026-12-21,CI,Côte d’Ivoire,Kyrgyzstan,5
 90d-2026-12-21,DK,Denmark,Kyrgyzstan,15
 90d-2026-12-21,DO,Dominican Republic,Kyrgyzstan,6
 90d-2026-12-21,EC,Ecuador,Kyrgyzstan,9
 90d-2026-12-21,EG,Egypt,Kyrgyzstan,7
-90d-2026-12-21,SV,El Salvador,Kyrgyzstan,8
+90d-2026-12-21,SV,El Salvador,Kyrgyzstan,7
 90d-2026-12-21,GQ,Equatorial Guinea,Kyrgyzstan,0
 90d-2026-12-21,EE,Estonia,Kyrgyzstan,7
 90d-2026-12-21,SZ,Eswatini,Kyrgyzstan,8
-90d-2026-12-21,ET,Ethiopia,Kyrgyzstan,8
+90d-2026-12-21,ET,Ethiopia,Kyrgyzstan,11
 90d-2026-12-21,FO,Faroe Islands,Kyrgyzstan,0
 90d-2026-12-21,FJ,Fiji,Kyrgyzstan,0
-90d-2026-12-21,FI,Finland,Kyrgyzstan,14
+90d-2026-12-21,FI,Finland,Kyrgyzstan,13
 90d-2026-12-21,FR,France,Kyrgyzstan,10
 90d-2026-12-21,PF,French Polynesia,Kyrgyzstan,0
-90d-2026-12-21,GA,Gabon,Kyrgyzstan,2
+90d-2026-12-21,GA,Gabon,Kyrgyzstan,1
 90d-2026-12-21,GM,Gambia,Kyrgyzstan,0
 90d-2026-12-21,GE,Georgia,Kyrgyzstan,0
 90d-2026-12-21,DE,Germany,Kyrgyzstan,11
-90d-2026-12-21,GH,Ghana,Kyrgyzstan,5
+90d-2026-12-21,GH,Ghana,Kyrgyzstan,6
+90d-2026-12-21,GI,Gibraltar,Kyrgyzstan,0
 90d-2026-12-21,GR,Greece,Kyrgyzstan,5
 90d-2026-12-21,GP,Guadeloupe,Kyrgyzstan,0
 90d-2026-12-21,GU,Guam,Kyrgyzstan,0
@@ -19527,44 +19542,44 @@ period,geo,country,destination,share
 90d-2026-12-21,GG,Guernsey,Kyrgyzstan,0
 90d-2026-12-21,GN,Guinea,Kyrgyzstan,0
 90d-2026-12-21,GY,Guyana,Kyrgyzstan,0
-90d-2026-12-21,HT,Haiti,Kyrgyzstan,0
-90d-2026-12-21,HN,Honduras,Kyrgyzstan,8
+90d-2026-12-21,HT,Haiti,Kyrgyzstan,8
+90d-2026-12-21,HN,Honduras,Kyrgyzstan,10
 90d-2026-12-21,HK,Hong Kong,Kyrgyzstan,12
 90d-2026-12-21,HU,Hungary,Kyrgyzstan,4
-90d-2026-12-21,IS,Iceland,Kyrgyzstan,12
+90d-2026-12-21,IS,Iceland,Kyrgyzstan,13
 90d-2026-12-21,IN,India,Kyrgyzstan,10
-90d-2026-12-21,ID,Indonesia,Kyrgyzstan,13
+90d-2026-12-21,ID,Indonesia,Kyrgyzstan,12
 90d-2026-12-21,IR,Iran,Kyrgyzstan,4
 90d-2026-12-21,IQ,Iraq,Kyrgyzstan,7
 90d-2026-12-21,IE,Ireland,Kyrgyzstan,10
-90d-2026-12-21,IM,Isle of Man,Kyrgyzstan,3
+90d-2026-12-21,IM,Isle of Man,Kyrgyzstan,0
 90d-2026-12-21,IL,Israel,Kyrgyzstan,4
 90d-2026-12-21,IT,Italy,Kyrgyzstan,9
 90d-2026-12-21,JM,Jamaica,Kyrgyzstan,1
 90d-2026-12-21,JP,Japan,Kyrgyzstan,11
-90d-2026-12-21,JE,Jersey,Kyrgyzstan,0
+90d-2026-12-21,JE,Jersey,Kyrgyzstan,22
 90d-2026-12-21,JO,Jordan,Kyrgyzstan,6
 90d-2026-12-21,KZ,Kazakhstan,Kyrgyzstan,1
 90d-2026-12-21,KE,Kenya,Kyrgyzstan,8
-90d-2026-12-21,XK,Kosovo,Kyrgyzstan,11
-90d-2026-12-21,KW,Kuwait,Kyrgyzstan,8
+90d-2026-12-21,XK,Kosovo,Kyrgyzstan,10
+90d-2026-12-21,KW,Kuwait,Kyrgyzstan,9
 90d-2026-12-21,KG,Kyrgyzstan,Kyrgyzstan,82
-90d-2026-12-21,LA,Laos,Kyrgyzstan,13
+90d-2026-12-21,LA,Laos,Kyrgyzstan,11
 90d-2026-12-21,LV,Latvia,Kyrgyzstan,7
 90d-2026-12-21,LB,Lebanon,Kyrgyzstan,8
 90d-2026-12-21,LS,Lesotho,Kyrgyzstan,0
-90d-2026-12-21,LR,Liberia,Kyrgyzstan,0
+90d-2026-12-21,LR,Liberia,Kyrgyzstan,47
 90d-2026-12-21,LY,Libya,Kyrgyzstan,10
 90d-2026-12-21,LI,Liechtenstein,Kyrgyzstan,0
 90d-2026-12-21,LT,Lithuania,Kyrgyzstan,8
 90d-2026-12-21,LU,Luxembourg,Kyrgyzstan,11
-90d-2026-12-21,MO,Macao,Kyrgyzstan,11
+90d-2026-12-21,MO,Macao,Kyrgyzstan,14
 90d-2026-12-21,MG,Madagascar,Kyrgyzstan,0
 90d-2026-12-21,MW,Malawi,Kyrgyzstan,0
 90d-2026-12-21,MY,Malaysia,Kyrgyzstan,12
-90d-2026-12-21,MV,Maldives,Kyrgyzstan,13
-90d-2026-12-21,ML,Mali,Kyrgyzstan,4
-90d-2026-12-21,MT,Malta,Kyrgyzstan,12
+90d-2026-12-21,MV,Maldives,Kyrgyzstan,12
+90d-2026-12-21,ML,Mali,Kyrgyzstan,26
+90d-2026-12-21,MT,Malta,Kyrgyzstan,13
 90d-2026-12-21,MQ,Martinique,Kyrgyzstan,0
 90d-2026-12-21,MR,Mauritania,Kyrgyzstan,0
 90d-2026-12-21,MU,Mauritius,Kyrgyzstan,10
@@ -19573,10 +19588,10 @@ period,geo,country,destination,share
 90d-2026-12-21,MN,Mongolia,Kyrgyzstan,13
 90d-2026-12-21,ME,Montenegro,Kyrgyzstan,8
 90d-2026-12-21,MA,Morocco,Kyrgyzstan,9
-90d-2026-12-21,MZ,Mozambique,Kyrgyzstan,13
-90d-2026-12-21,MM,Myanmar (Burma),Kyrgyzstan,9
-90d-2026-12-21,NA,Namibia,Kyrgyzstan,19
-90d-2026-12-21,NP,Nepal,Kyrgyzstan,12
+90d-2026-12-21,MZ,Mozambique,Kyrgyzstan,0
+90d-2026-12-21,MM,Myanmar (Burma),Kyrgyzstan,10
+90d-2026-12-21,NA,Namibia,Kyrgyzstan,17
+90d-2026-12-21,NP,Nepal,Kyrgyzstan,11
 90d-2026-12-21,NL,Netherlands,Kyrgyzstan,16
 90d-2026-12-21,NC,New Caledonia,Kyrgyzstan,0
 90d-2026-12-21,NZ,New Zealand,Kyrgyzstan,18
@@ -19584,58 +19599,56 @@ period,geo,country,destination,share
 90d-2026-12-21,NE,Niger,Kyrgyzstan,0
 90d-2026-12-21,NG,Nigeria,Kyrgyzstan,6
 90d-2026-12-21,MK,North Macedonia,Kyrgyzstan,10
-90d-2026-12-21,MP,Northern Mariana Islands,Kyrgyzstan,0
 90d-2026-12-21,NO,Norway,Kyrgyzstan,13
-90d-2026-12-21,OM,Oman,Kyrgyzstan,7
+90d-2026-12-21,OM,Oman,Kyrgyzstan,8
 90d-2026-12-21,PK,Pakistan,Kyrgyzstan,20
 90d-2026-12-21,PS,Palestine,Kyrgyzstan,5
 90d-2026-12-21,PA,Panama,Kyrgyzstan,10
 90d-2026-12-21,PG,Papua New Guinea,Kyrgyzstan,0
-90d-2026-12-21,PY,Paraguay,Kyrgyzstan,8
+90d-2026-12-21,PY,Paraguay,Kyrgyzstan,9
 90d-2026-12-21,PE,Peru,Kyrgyzstan,9
 90d-2026-12-21,PH,Philippines,Kyrgyzstan,8
 90d-2026-12-21,PL,Poland,Kyrgyzstan,8
-90d-2026-12-21,PT,Portugal,Kyrgyzstan,11
-90d-2026-12-21,PR,Puerto Rico,Kyrgyzstan,11
+90d-2026-12-21,PT,Portugal,Kyrgyzstan,10
+90d-2026-12-21,PR,Puerto Rico,Kyrgyzstan,10
 90d-2026-12-21,QA,Qatar,Kyrgyzstan,7
 90d-2026-12-21,RO,Romania,Kyrgyzstan,10
 90d-2026-12-21,RU,Russia,Kyrgyzstan,12
-90d-2026-12-21,RW,Rwanda,Kyrgyzstan,0
-90d-2026-12-21,RE,Réunion,Kyrgyzstan,2
+90d-2026-12-21,RW,Rwanda,Kyrgyzstan,14
+90d-2026-12-21,RE,Réunion,Kyrgyzstan,1
 90d-2026-12-21,SA,Saudi Arabia,Kyrgyzstan,9
-90d-2026-12-21,SN,Senegal,Kyrgyzstan,11
+90d-2026-12-21,SN,Senegal,Kyrgyzstan,12
 90d-2026-12-21,RS,Serbia,Kyrgyzstan,12
-90d-2026-12-21,SC,Seychelles,Kyrgyzstan,0
+90d-2026-12-21,SC,Seychelles,Kyrgyzstan,36
 90d-2026-12-21,SL,Sierra Leone,Kyrgyzstan,0
 90d-2026-12-21,SG,Singapore,Kyrgyzstan,13
 90d-2026-12-21,SK,Slovakia,Kyrgyzstan,7
 90d-2026-12-21,SI,Slovenia,Kyrgyzstan,17
-90d-2026-12-21,SO,Somalia,Kyrgyzstan,2
+90d-2026-12-21,SO,Somalia,Kyrgyzstan,17
 90d-2026-12-21,ZA,South Africa,Kyrgyzstan,10
 90d-2026-12-21,KR,South Korea,Kyrgyzstan,11
 90d-2026-12-21,SS,South Sudan,Kyrgyzstan,0
 90d-2026-12-21,ES,Spain,Kyrgyzstan,12
-90d-2026-12-21,LK,Sri Lanka,Kyrgyzstan,11
-90d-2026-12-21,BL,St. Barthélemy,Kyrgyzstan,0
+90d-2026-12-21,LK,Sri Lanka,Kyrgyzstan,12
 90d-2026-12-21,SH,"St. Helena, Ascension & Tristan da Cunha",Kyrgyzstan,12
+90d-2026-12-21,LC,St. Lucia,Kyrgyzstan,0
 90d-2026-12-21,SD,Sudan,Kyrgyzstan,1
 90d-2026-12-21,SR,Suriname,Kyrgyzstan,0
-90d-2026-12-21,SE,Sweden,Kyrgyzstan,13
+90d-2026-12-21,SE,Sweden,Kyrgyzstan,12
 90d-2026-12-21,CH,Switzerland,Kyrgyzstan,14
 90d-2026-12-21,SY,Syria,Kyrgyzstan,7
 90d-2026-12-21,TW,Taiwan,Kyrgyzstan,15
 90d-2026-12-21,TJ,Tajikistan,Kyrgyzstan,3
-90d-2026-12-21,TZ,Tanzania,Kyrgyzstan,16
+90d-2026-12-21,TZ,Tanzania,Kyrgyzstan,14
 90d-2026-12-21,TH,Thailand,Kyrgyzstan,10
 90d-2026-12-21,TL,Timor-Leste,Kyrgyzstan,0
 90d-2026-12-21,TG,Togo,Kyrgyzstan,0
-90d-2026-12-21,TT,Trinidad & Tobago,Kyrgyzstan,1
+90d-2026-12-21,TT,Trinidad & Tobago,Kyrgyzstan,2
 90d-2026-12-21,TN,Tunisia,Kyrgyzstan,9
-90d-2026-12-21,TM,Turkmenistan,Kyrgyzstan,5
-90d-2026-12-21,TC,Turks & Caicos Islands,Kyrgyzstan,0
+90d-2026-12-21,TM,Turkmenistan,Kyrgyzstan,4
 90d-2026-12-21,TR,Türkiye,Kyrgyzstan,10
 90d-2026-12-21,VI,U.S. Virgin Islands,Kyrgyzstan,0
-90d-2026-12-21,UG,Uganda,Kyrgyzstan,8
+90d-2026-12-21,UG,Uganda,Kyrgyzstan,9
 90d-2026-12-21,UA,Ukraine,Kyrgyzstan,4
 90d-2026-12-21,AE,United Arab Emirates,Kyrgyzstan,10
 90d-2026-12-21,GB,United Kingdom,Kyrgyzstan,11
@@ -19643,207 +19656,208 @@ period,geo,country,destination,share
 90d-2026-12-21,UY,Uruguay,Kyrgyzstan,10
 90d-2026-12-21,UZ,Uzbekistan,Kyrgyzstan,3
 90d-2026-12-21,VE,Venezuela,Kyrgyzstan,8
-90d-2026-12-21,VN,Vietnam,Kyrgyzstan,18
+90d-2026-12-21,VN,Vietnam,Kyrgyzstan,17
 90d-2026-12-21,EH,Western Sahara,Kyrgyzstan,0
-90d-2026-12-21,YE,Yemen,Kyrgyzstan,39
-90d-2026-12-21,ZM,Zambia,Kyrgyzstan,13
-90d-2026-12-21,ZW,Zimbabwe,Kyrgyzstan,8
+90d-2026-12-21,YE,Yemen,Kyrgyzstan,40
+90d-2026-12-21,ZM,Zambia,Kyrgyzstan,0
+90d-2026-12-21,ZW,Zimbabwe,Kyrgyzstan,6
 90d-2026-12-21,AF,Afghanistan,Georgia,1
-90d-2026-12-21,AL,Albania,Georgia,36
+90d-2026-12-21,AL,Albania,Georgia,35
 90d-2026-12-21,DZ,Algeria,Georgia,31
-90d-2026-12-21,AD,Andorra,Georgia,86
-90d-2026-12-21,AO,Angola,Georgia,30
+90d-2026-12-21,AD,Andorra,Georgia,12
+90d-2026-12-21,AO,Angola,Georgia,28
 90d-2026-12-21,AG,Antigua & Barbuda,Georgia,100
 90d-2026-12-21,AR,Argentina,Georgia,34
-90d-2026-12-21,AM,Armenia,Georgia,61
-90d-2026-12-21,AU,Australia,Georgia,25
-90d-2026-12-21,AT,Austria,Georgia,34
-90d-2026-12-21,AZ,Azerbaijan,Georgia,40
-90d-2026-12-21,BS,Bahamas,Georgia,43
-90d-2026-12-21,BH,Bahrain,Georgia,42
+90d-2026-12-21,AM,Armenia,Georgia,62
+90d-2026-12-21,AU,Australia,Georgia,27
+90d-2026-12-21,AT,Austria,Georgia,35
+90d-2026-12-21,AZ,Azerbaijan,Georgia,39
+90d-2026-12-21,BS,Bahamas,Georgia,37
+90d-2026-12-21,BH,Bahrain,Georgia,41
 90d-2026-12-21,BD,Bangladesh,Georgia,19
 90d-2026-12-21,BB,Barbados,Georgia,38
 90d-2026-12-21,BY,Belarus,Georgia,27
-90d-2026-12-21,BE,Belgium,Georgia,35
-90d-2026-12-21,BZ,Belize,Georgia,7
-90d-2026-12-21,BJ,Benin,Georgia,26
-90d-2026-12-21,BT,Bhutan,Georgia,3
-90d-2026-12-21,BO,Bolivia,Georgia,46
-90d-2026-12-21,BA,Bosnia & Herzegovina,Georgia,34
-90d-2026-12-21,BW,Botswana,Georgia,21
+90d-2026-12-21,BE,Belgium,Georgia,36
+90d-2026-12-21,BZ,Belize,Georgia,61
+90d-2026-12-21,BJ,Benin,Georgia,27
+90d-2026-12-21,BM,Bermuda,Georgia,0
+90d-2026-12-21,BT,Bhutan,Georgia,0
+90d-2026-12-21,BO,Bolivia,Georgia,45
+90d-2026-12-21,BA,Bosnia & Herzegovina,Georgia,36
+90d-2026-12-21,BW,Botswana,Georgia,26
 90d-2026-12-21,BR,Brazil,Georgia,40
-90d-2026-12-21,BN,Brunei,Georgia,14
+90d-2026-12-21,BN,Brunei,Georgia,18
 90d-2026-12-21,BG,Bulgaria,Georgia,34
-90d-2026-12-21,BF,Burkina Faso,Georgia,53
-90d-2026-12-21,BI,Burundi,Georgia,55
+90d-2026-12-21,BF,Burkina Faso,Georgia,28
+90d-2026-12-21,BI,Burundi,Georgia,54
 90d-2026-12-21,KH,Cambodia,Georgia,26
 90d-2026-12-21,CM,Cameroon,Georgia,37
-90d-2026-12-21,CA,Canada,Georgia,26
-90d-2026-12-21,CV,Cape Verde,Georgia,96
+90d-2026-12-21,CA,Canada,Georgia,25
+90d-2026-12-21,CV,Cape Verde,Georgia,50
 90d-2026-12-21,KY,Cayman Islands,Georgia,0
-90d-2026-12-21,TD,Chad,Georgia,59
+90d-2026-12-21,CF,Central African Republic,Georgia,0
+90d-2026-12-21,TD,Chad,Georgia,88
 90d-2026-12-21,CL,Chile,Georgia,34
 90d-2026-12-21,CN,China,Georgia,12
-90d-2026-12-21,CO,Colombia,Georgia,37
-90d-2026-12-21,CG,Congo - Brazzaville,Georgia,48
-90d-2026-12-21,CD,Congo - Kinshasa,Georgia,22
-90d-2026-12-21,CR,Costa Rica,Georgia,41
+90d-2026-12-21,CO,Colombia,Georgia,36
+90d-2026-12-21,CG,Congo - Brazzaville,Georgia,37
+90d-2026-12-21,CD,Congo - Kinshasa,Georgia,23
+90d-2026-12-21,CR,Costa Rica,Georgia,40
 90d-2026-12-21,HR,Croatia,Georgia,29
 90d-2026-12-21,CU,Cuba,Georgia,87
-90d-2026-12-21,CW,Curaçao,Georgia,0
-90d-2026-12-21,CY,Cyprus,Georgia,48
-90d-2026-12-21,CZ,Czechia,Georgia,38
-90d-2026-12-21,CI,Côte d’Ivoire,Georgia,42
+90d-2026-12-21,CW,Curaçao,Georgia,93
+90d-2026-12-21,CY,Cyprus,Georgia,47
+90d-2026-12-21,CZ,Czechia,Georgia,37
+90d-2026-12-21,CI,Côte d’Ivoire,Georgia,40
 90d-2026-12-21,DK,Denmark,Georgia,37
-90d-2026-12-21,DO,Dominican Republic,Georgia,59
-90d-2026-12-21,EC,Ecuador,Georgia,37
-90d-2026-12-21,EG,Egypt,Georgia,34
-90d-2026-12-21,SV,El Salvador,Georgia,51
+90d-2026-12-21,DO,Dominican Republic,Georgia,58
+90d-2026-12-21,EC,Ecuador,Georgia,38
+90d-2026-12-21,EG,Egypt,Georgia,33
+90d-2026-12-21,SV,El Salvador,Georgia,47
 90d-2026-12-21,GQ,Equatorial Guinea,Georgia,0
-90d-2026-12-21,EE,Estonia,Georgia,40
+90d-2026-12-21,EE,Estonia,Georgia,41
 90d-2026-12-21,SZ,Eswatini,Georgia,25
-90d-2026-12-21,ET,Ethiopia,Georgia,26
-90d-2026-12-21,FO,Faroe Islands,Georgia,0
-90d-2026-12-21,FJ,Fiji,Georgia,47
+90d-2026-12-21,ET,Ethiopia,Georgia,25
+90d-2026-12-21,FO,Faroe Islands,Georgia,1
+90d-2026-12-21,FJ,Fiji,Georgia,27
 90d-2026-12-21,FI,Finland,Georgia,32
-90d-2026-12-21,FR,France,Georgia,42
-90d-2026-12-21,PF,French Polynesia,Georgia,47
-90d-2026-12-21,GA,Gabon,Georgia,3
+90d-2026-12-21,FR,France,Georgia,41
+90d-2026-12-21,PF,French Polynesia,Georgia,0
+90d-2026-12-21,GA,Gabon,Georgia,30
 90d-2026-12-21,GM,Gambia,Georgia,2
 90d-2026-12-21,GE,Georgia,Georgia,98
-90d-2026-12-21,DE,Germany,Georgia,29
-90d-2026-12-21,GH,Ghana,Georgia,41
-90d-2026-12-21,GR,Greece,Georgia,67
-90d-2026-12-21,GP,Guadeloupe,Georgia,95
-90d-2026-12-21,GU,Guam,Georgia,91
-90d-2026-12-21,GT,Guatemala,Georgia,42
-90d-2026-12-21,GG,Guernsey,Georgia,59
-90d-2026-12-21,GN,Guinea,Georgia,39
-90d-2026-12-21,GY,Guyana,Georgia,62
-90d-2026-12-21,HT,Haiti,Georgia,65
-90d-2026-12-21,HN,Honduras,Georgia,33
+90d-2026-12-21,DE,Germany,Georgia,31
+90d-2026-12-21,GH,Ghana,Georgia,39
+90d-2026-12-21,GI,Gibraltar,Georgia,0
+90d-2026-12-21,GR,Greece,Georgia,66
+90d-2026-12-21,GP,Guadeloupe,Georgia,0
+90d-2026-12-21,GU,Guam,Georgia,93
+90d-2026-12-21,GT,Guatemala,Georgia,43
+90d-2026-12-21,GG,Guernsey,Georgia,50
+90d-2026-12-21,GN,Guinea,Georgia,33
+90d-2026-12-21,GY,Guyana,Georgia,88
+90d-2026-12-21,HT,Haiti,Georgia,60
+90d-2026-12-21,HN,Honduras,Georgia,34
 90d-2026-12-21,HK,Hong Kong,Georgia,14
-90d-2026-12-21,HU,Hungary,Georgia,74
-90d-2026-12-21,IS,Iceland,Georgia,43
+90d-2026-12-21,HU,Hungary,Georgia,75
+90d-2026-12-21,IS,Iceland,Georgia,38
 90d-2026-12-21,IN,India,Georgia,29
 90d-2026-12-21,ID,Indonesia,Georgia,16
-90d-2026-12-21,IR,Iran,Georgia,16
-90d-2026-12-21,IQ,Iraq,Georgia,36
+90d-2026-12-21,IR,Iran,Georgia,17
+90d-2026-12-21,IQ,Iraq,Georgia,35
 90d-2026-12-21,IE,Ireland,Georgia,33
-90d-2026-12-21,IM,Isle of Man,Georgia,92
+90d-2026-12-21,IM,Isle of Man,Georgia,47
 90d-2026-12-21,IL,Israel,Georgia,65
-90d-2026-12-21,IT,Italy,Georgia,41
-90d-2026-12-21,JM,Jamaica,Georgia,56
+90d-2026-12-21,IT,Italy,Georgia,40
+90d-2026-12-21,JM,Jamaica,Georgia,57
 90d-2026-12-21,JP,Japan,Georgia,21
-90d-2026-12-21,JE,Jersey,Georgia,55
-90d-2026-12-21,JO,Jordan,Georgia,40
+90d-2026-12-21,JE,Jersey,Georgia,43
+90d-2026-12-21,JO,Jordan,Georgia,41
 90d-2026-12-21,KZ,Kazakhstan,Georgia,0
-90d-2026-12-21,KE,Kenya,Georgia,24
-90d-2026-12-21,XK,Kosovo,Georgia,31
-90d-2026-12-21,KW,Kuwait,Georgia,49
+90d-2026-12-21,KE,Kenya,Georgia,23
+90d-2026-12-21,XK,Kosovo,Georgia,30
+90d-2026-12-21,KW,Kuwait,Georgia,48
 90d-2026-12-21,KG,Kyrgyzstan,Georgia,0
-90d-2026-12-21,LA,Laos,Georgia,20
+90d-2026-12-21,LA,Laos,Georgia,17
 90d-2026-12-21,LV,Latvia,Georgia,37
 90d-2026-12-21,LB,Lebanon,Georgia,55
 90d-2026-12-21,LS,Lesotho,Georgia,0
-90d-2026-12-21,LR,Liberia,Georgia,33
-90d-2026-12-21,LY,Libya,Georgia,29
-90d-2026-12-21,LI,Liechtenstein,Georgia,43
+90d-2026-12-21,LR,Liberia,Georgia,53
+90d-2026-12-21,LY,Libya,Georgia,32
+90d-2026-12-21,LI,Liechtenstein,Georgia,46
 90d-2026-12-21,LT,Lithuania,Georgia,41
 90d-2026-12-21,LU,Luxembourg,Georgia,35
-90d-2026-12-21,MO,Macao,Georgia,17
-90d-2026-12-21,MG,Madagascar,Georgia,34
-90d-2026-12-21,MW,Malawi,Georgia,28
-90d-2026-12-21,MY,Malaysia,Georgia,17
-90d-2026-12-21,MV,Maldives,Georgia,12
-90d-2026-12-21,ML,Mali,Georgia,3
-90d-2026-12-21,MT,Malta,Georgia,46
-90d-2026-12-21,MQ,Martinique,Georgia,100
-90d-2026-12-21,MR,Mauritania,Georgia,4
-90d-2026-12-21,MU,Mauritius,Georgia,24
+90d-2026-12-21,MO,Macao,Georgia,16
+90d-2026-12-21,MG,Madagascar,Georgia,40
+90d-2026-12-21,MW,Malawi,Georgia,4
+90d-2026-12-21,MY,Malaysia,Georgia,16
+90d-2026-12-21,MV,Maldives,Georgia,13
+90d-2026-12-21,ML,Mali,Georgia,20
+90d-2026-12-21,MT,Malta,Georgia,41
+90d-2026-12-21,MQ,Martinique,Georgia,95
+90d-2026-12-21,MR,Mauritania,Georgia,9
+90d-2026-12-21,MU,Mauritius,Georgia,25
 90d-2026-12-21,MX,Mexico,Georgia,36
 90d-2026-12-21,MD,Moldova,Georgia,25
 90d-2026-12-21,MN,Mongolia,Georgia,8
-90d-2026-12-21,ME,Montenegro,Georgia,37
+90d-2026-12-21,ME,Montenegro,Georgia,38
 90d-2026-12-21,MA,Morocco,Georgia,27
-90d-2026-12-21,MZ,Mozambique,Georgia,39
+90d-2026-12-21,MZ,Mozambique,Georgia,41
 90d-2026-12-21,MM,Myanmar (Burma),Georgia,25
-90d-2026-12-21,NA,Namibia,Georgia,22
-90d-2026-12-21,NP,Nepal,Georgia,23
-90d-2026-12-21,NL,Netherlands,Georgia,32
+90d-2026-12-21,NA,Namibia,Georgia,26
+90d-2026-12-21,NP,Nepal,Georgia,22
+90d-2026-12-21,NL,Netherlands,Georgia,31
 90d-2026-12-21,NC,New Caledonia,Georgia,0
 90d-2026-12-21,NZ,New Zealand,Georgia,22
-90d-2026-12-21,NI,Nicaragua,Georgia,48
+90d-2026-12-21,NI,Nicaragua,Georgia,47
 90d-2026-12-21,NE,Niger,Georgia,0
 90d-2026-12-21,NG,Nigeria,Georgia,32
 90d-2026-12-21,MK,North Macedonia,Georgia,40
-90d-2026-12-21,MP,Northern Mariana Islands,Georgia,0
-90d-2026-12-21,NO,Norway,Georgia,37
+90d-2026-12-21,NO,Norway,Georgia,36
 90d-2026-12-21,OM,Oman,Georgia,20
-90d-2026-12-21,PK,Pakistan,Georgia,11
+90d-2026-12-21,PK,Pakistan,Georgia,12
 90d-2026-12-21,PS,Palestine,Georgia,52
-90d-2026-12-21,PA,Panama,Georgia,43
-90d-2026-12-21,PG,Papua New Guinea,Georgia,11
-90d-2026-12-21,PY,Paraguay,Georgia,37
+90d-2026-12-21,PA,Panama,Georgia,42
+90d-2026-12-21,PG,Papua New Guinea,Georgia,10
+90d-2026-12-21,PY,Paraguay,Georgia,34
 90d-2026-12-21,PE,Peru,Georgia,37
 90d-2026-12-21,PH,Philippines,Georgia,17
-90d-2026-12-21,PL,Poland,Georgia,49
-90d-2026-12-21,PT,Portugal,Georgia,41
-90d-2026-12-21,PR,Puerto Rico,Georgia,52
+90d-2026-12-21,PL,Poland,Georgia,48
+90d-2026-12-21,PT,Portugal,Georgia,42
+90d-2026-12-21,PR,Puerto Rico,Georgia,54
 90d-2026-12-21,QA,Qatar,Georgia,36
 90d-2026-12-21,RO,Romania,Georgia,39
-90d-2026-12-21,RU,Russia,Georgia,16
-90d-2026-12-21,RW,Rwanda,Georgia,26
-90d-2026-12-21,RE,Réunion,Georgia,4
-90d-2026-12-21,SA,Saudi Arabia,Georgia,30
-90d-2026-12-21,SN,Senegal,Georgia,28
+90d-2026-12-21,RU,Russia,Georgia,15
+90d-2026-12-21,RW,Rwanda,Georgia,27
+90d-2026-12-21,RE,Réunion,Georgia,41
+90d-2026-12-21,SA,Saudi Arabia,Georgia,32
+90d-2026-12-21,SN,Senegal,Georgia,27
 90d-2026-12-21,RS,Serbia,Georgia,38
 90d-2026-12-21,SC,Seychelles,Georgia,0
-90d-2026-12-21,SL,Sierra Leone,Georgia,26
+90d-2026-12-21,SL,Sierra Leone,Georgia,42
 90d-2026-12-21,SG,Singapore,Georgia,15
-90d-2026-12-21,SK,Slovakia,Georgia,31
+90d-2026-12-21,SK,Slovakia,Georgia,30
 90d-2026-12-21,SI,Slovenia,Georgia,36
-90d-2026-12-21,SO,Somalia,Georgia,38
+90d-2026-12-21,SO,Somalia,Georgia,26
 90d-2026-12-21,ZA,South Africa,Georgia,30
 90d-2026-12-21,KR,South Korea,Georgia,16
-90d-2026-12-21,SS,South Sudan,Georgia,2
-90d-2026-12-21,ES,Spain,Georgia,38
+90d-2026-12-21,SS,South Sudan,Georgia,0
+90d-2026-12-21,ES,Spain,Georgia,39
 90d-2026-12-21,LK,Sri Lanka,Georgia,39
-90d-2026-12-21,BL,St. Barthélemy,Georgia,0
 90d-2026-12-21,SH,"St. Helena, Ascension & Tristan da Cunha",Georgia,23
-90d-2026-12-21,SD,Sudan,Georgia,48
-90d-2026-12-21,SR,Suriname,Georgia,40
+90d-2026-12-21,LC,St. Lucia,Georgia,0
+90d-2026-12-21,SD,Sudan,Georgia,47
+90d-2026-12-21,SR,Suriname,Georgia,41
 90d-2026-12-21,SE,Sweden,Georgia,37
 90d-2026-12-21,CH,Switzerland,Georgia,31
-90d-2026-12-21,SY,Syria,Georgia,28
+90d-2026-12-21,SY,Syria,Georgia,27
 90d-2026-12-21,TW,Taiwan,Georgia,16
 90d-2026-12-21,TJ,Tajikistan,Georgia,0
-90d-2026-12-21,TZ,Tanzania,Georgia,24
-90d-2026-12-21,TH,Thailand,Georgia,24
-90d-2026-12-21,TL,Timor-Leste,Georgia,28
-90d-2026-12-21,TG,Togo,Georgia,27
-90d-2026-12-21,TT,Trinidad & Tobago,Georgia,41
-90d-2026-12-21,TN,Tunisia,Georgia,32
-90d-2026-12-21,TM,Turkmenistan,Georgia,5
-90d-2026-12-21,TC,Turks & Caicos Islands,Georgia,100
+90d-2026-12-21,TZ,Tanzania,Georgia,22
+90d-2026-12-21,TH,Thailand,Georgia,23
+90d-2026-12-21,TL,Timor-Leste,Georgia,44
+90d-2026-12-21,TG,Togo,Georgia,34
+90d-2026-12-21,TT,Trinidad & Tobago,Georgia,40
+90d-2026-12-21,TN,Tunisia,Georgia,31
+90d-2026-12-21,TM,Turkmenistan,Georgia,4
 90d-2026-12-21,TR,Türkiye,Georgia,40
 90d-2026-12-21,VI,U.S. Virgin Islands,Georgia,100
 90d-2026-12-21,UG,Uganda,Georgia,25
 90d-2026-12-21,UA,Ukraine,Georgia,53
 90d-2026-12-21,AE,United Arab Emirates,Georgia,32
-90d-2026-12-21,GB,United Kingdom,Georgia,29
-90d-2026-12-21,US,United States,Georgia,26
-90d-2026-12-21,UY,Uruguay,Georgia,31
+90d-2026-12-21,GB,United Kingdom,Georgia,30
+90d-2026-12-21,US,United States,Georgia,25
+90d-2026-12-21,UY,Uruguay,Georgia,32
 90d-2026-12-21,UZ,Uzbekistan,Georgia,0
-90d-2026-12-21,VE,Venezuela,Georgia,35
-90d-2026-12-21,VN,Vietnam,Georgia,18
+90d-2026-12-21,VE,Venezuela,Georgia,34
+90d-2026-12-21,VN,Vietnam,Georgia,17
 90d-2026-12-21,EH,Western Sahara,Georgia,0
-90d-2026-12-21,YE,Yemen,Georgia,17
-90d-2026-12-21,ZM,Zambia,Georgia,24
-90d-2026-12-21,ZW,Zimbabwe,Georgia,22
-90d-2026-12-21,AF,Afghanistan,Tajikistan,60
-90d-2026-12-21,AL,Albania,Tajikistan,4
-90d-2026-12-21,DZ,Algeria,Tajikistan,7
+90d-2026-12-21,YE,Yemen,Georgia,18
+90d-2026-12-21,ZM,Zambia,Georgia,23
+90d-2026-12-21,ZW,Zimbabwe,Georgia,21
+90d-2026-12-21,AF,Afghanistan,Tajikistan,63
+90d-2026-12-21,AL,Albania,Tajikistan,5
+90d-2026-12-21,DZ,Algeria,Tajikistan,6
 90d-2026-12-21,AD,Andorra,Tajikistan,0
 90d-2026-12-21,AO,Angola,Tajikistan,6
 90d-2026-12-21,AG,Antigua & Barbuda,Tajikistan,0
@@ -19851,51 +19865,53 @@ period,geo,country,destination,share
 90d-2026-12-21,AM,Armenia,Tajikistan,3
 90d-2026-12-21,AU,Australia,Tajikistan,6
 90d-2026-12-21,AT,Austria,Tajikistan,5
-90d-2026-12-21,AZ,Azerbaijan,Tajikistan,4
+90d-2026-12-21,AZ,Azerbaijan,Tajikistan,5
 90d-2026-12-21,BS,Bahamas,Tajikistan,0
 90d-2026-12-21,BH,Bahrain,Tajikistan,5
-90d-2026-12-21,BD,Bangladesh,Tajikistan,10
+90d-2026-12-21,BD,Bangladesh,Tajikistan,11
 90d-2026-12-21,BB,Barbados,Tajikistan,0
 90d-2026-12-21,BY,Belarus,Tajikistan,4
 90d-2026-12-21,BE,Belgium,Tajikistan,5
 90d-2026-12-21,BZ,Belize,Tajikistan,0
-90d-2026-12-21,BJ,Benin,Tajikistan,20
+90d-2026-12-21,BJ,Benin,Tajikistan,21
+90d-2026-12-21,BM,Bermuda,Tajikistan,0
 90d-2026-12-21,BT,Bhutan,Tajikistan,0
 90d-2026-12-21,BO,Bolivia,Tajikistan,5
-90d-2026-12-21,BA,Bosnia & Herzegovina,Tajikistan,7
-90d-2026-12-21,BW,Botswana,Tajikistan,13
+90d-2026-12-21,BA,Bosnia & Herzegovina,Tajikistan,5
+90d-2026-12-21,BW,Botswana,Tajikistan,19
 90d-2026-12-21,BR,Brazil,Tajikistan,6
-90d-2026-12-21,BN,Brunei,Tajikistan,10
+90d-2026-12-21,BN,Brunei,Tajikistan,0
 90d-2026-12-21,BG,Bulgaria,Tajikistan,5
 90d-2026-12-21,BF,Burkina Faso,Tajikistan,0
 90d-2026-12-21,BI,Burundi,Tajikistan,0
-90d-2026-12-21,KH,Cambodia,Tajikistan,6
-90d-2026-12-21,CM,Cameroon,Tajikistan,12
+90d-2026-12-21,KH,Cambodia,Tajikistan,5
+90d-2026-12-21,CM,Cameroon,Tajikistan,10
 90d-2026-12-21,CA,Canada,Tajikistan,8
 90d-2026-12-21,CV,Cape Verde,Tajikistan,0
 90d-2026-12-21,KY,Cayman Islands,Tajikistan,0
+90d-2026-12-21,CF,Central African Republic,Tajikistan,0
 90d-2026-12-21,TD,Chad,Tajikistan,0
 90d-2026-12-21,CL,Chile,Tajikistan,5
 90d-2026-12-21,CN,China,Tajikistan,7
 90d-2026-12-21,CO,Colombia,Tajikistan,4
-90d-2026-12-21,CG,Congo - Brazzaville,Tajikistan,0
-90d-2026-12-21,CD,Congo - Kinshasa,Tajikistan,7
+90d-2026-12-21,CG,Congo - Brazzaville,Tajikistan,15
+90d-2026-12-21,CD,Congo - Kinshasa,Tajikistan,6
 90d-2026-12-21,CR,Costa Rica,Tajikistan,4
 90d-2026-12-21,HR,Croatia,Tajikistan,6
 90d-2026-12-21,CU,Cuba,Tajikistan,0
 90d-2026-12-21,CW,Curaçao,Tajikistan,0
-90d-2026-12-21,CY,Cyprus,Tajikistan,3
+90d-2026-12-21,CY,Cyprus,Tajikistan,4
 90d-2026-12-21,CZ,Czechia,Tajikistan,4
 90d-2026-12-21,CI,Côte d’Ivoire,Tajikistan,6
 90d-2026-12-21,DK,Denmark,Tajikistan,5
-90d-2026-12-21,DO,Dominican Republic,Tajikistan,3
-90d-2026-12-21,EC,Ecuador,Tajikistan,6
+90d-2026-12-21,DO,Dominican Republic,Tajikistan,4
+90d-2026-12-21,EC,Ecuador,Tajikistan,5
 90d-2026-12-21,EG,Egypt,Tajikistan,5
 90d-2026-12-21,SV,El Salvador,Tajikistan,0
 90d-2026-12-21,GQ,Equatorial Guinea,Tajikistan,0
 90d-2026-12-21,EE,Estonia,Tajikistan,4
-90d-2026-12-21,SZ,Eswatini,Tajikistan,8
-90d-2026-12-21,ET,Ethiopia,Tajikistan,5
+90d-2026-12-21,SZ,Eswatini,Tajikistan,9
+90d-2026-12-21,ET,Ethiopia,Tajikistan,0
 90d-2026-12-21,FO,Faroe Islands,Tajikistan,0
 90d-2026-12-21,FJ,Fiji,Tajikistan,0
 90d-2026-12-21,FI,Finland,Tajikistan,5
@@ -19905,23 +19921,24 @@ period,geo,country,destination,share
 90d-2026-12-21,GM,Gambia,Tajikistan,0
 90d-2026-12-21,GE,Georgia,Tajikistan,0
 90d-2026-12-21,DE,Germany,Tajikistan,5
-90d-2026-12-21,GH,Ghana,Tajikistan,4
+90d-2026-12-21,GH,Ghana,Tajikistan,6
+90d-2026-12-21,GI,Gibraltar,Tajikistan,0
 90d-2026-12-21,GR,Greece,Tajikistan,2
 90d-2026-12-21,GP,Guadeloupe,Tajikistan,0
 90d-2026-12-21,GU,Guam,Tajikistan,0
-90d-2026-12-21,GT,Guatemala,Tajikistan,3
+90d-2026-12-21,GT,Guatemala,Tajikistan,0
 90d-2026-12-21,GG,Guernsey,Tajikistan,0
 90d-2026-12-21,GN,Guinea,Tajikistan,0
 90d-2026-12-21,GY,Guyana,Tajikistan,0
 90d-2026-12-21,HT,Haiti,Tajikistan,0
 90d-2026-12-21,HN,Honduras,Tajikistan,0
-90d-2026-12-21,HK,Hong Kong,Tajikistan,5
-90d-2026-12-21,HU,Hungary,Tajikistan,2
-90d-2026-12-21,IS,Iceland,Tajikistan,8
+90d-2026-12-21,HK,Hong Kong,Tajikistan,6
+90d-2026-12-21,HU,Hungary,Tajikistan,1
+90d-2026-12-21,IS,Iceland,Tajikistan,9
 90d-2026-12-21,IN,India,Tajikistan,5
-90d-2026-12-21,ID,Indonesia,Tajikistan,7
+90d-2026-12-21,ID,Indonesia,Tajikistan,6
 90d-2026-12-21,IR,Iran,Tajikistan,32
-90d-2026-12-21,IQ,Iraq,Tajikistan,11
+90d-2026-12-21,IQ,Iraq,Tajikistan,12
 90d-2026-12-21,IE,Ireland,Tajikistan,4
 90d-2026-12-21,IM,Isle of Man,Tajikistan,0
 90d-2026-12-21,IL,Israel,Tajikistan,2
@@ -19929,18 +19946,18 @@ period,geo,country,destination,share
 90d-2026-12-21,JM,Jamaica,Tajikistan,0
 90d-2026-12-21,JP,Japan,Tajikistan,4
 90d-2026-12-21,JE,Jersey,Tajikistan,0
-90d-2026-12-21,JO,Jordan,Tajikistan,5
+90d-2026-12-21,JO,Jordan,Tajikistan,4
 90d-2026-12-21,KZ,Kazakhstan,Tajikistan,0
-90d-2026-12-21,KE,Kenya,Tajikistan,10
+90d-2026-12-21,KE,Kenya,Tajikistan,11
 90d-2026-12-21,XK,Kosovo,Tajikistan,0
 90d-2026-12-21,KW,Kuwait,Tajikistan,5
 90d-2026-12-21,KG,Kyrgyzstan,Tajikistan,1
-90d-2026-12-21,LA,Laos,Tajikistan,10
+90d-2026-12-21,LA,Laos,Tajikistan,13
 90d-2026-12-21,LV,Latvia,Tajikistan,5
 90d-2026-12-21,LB,Lebanon,Tajikistan,5
 90d-2026-12-21,LS,Lesotho,Tajikistan,0
 90d-2026-12-21,LR,Liberia,Tajikistan,0
-90d-2026-12-21,LY,Libya,Tajikistan,5
+90d-2026-12-21,LY,Libya,Tajikistan,0
 90d-2026-12-21,LI,Liechtenstein,Tajikistan,0
 90d-2026-12-21,LT,Lithuania,Tajikistan,6
 90d-2026-12-21,LU,Luxembourg,Tajikistan,4
@@ -19948,68 +19965,67 @@ period,geo,country,destination,share
 90d-2026-12-21,MG,Madagascar,Tajikistan,0
 90d-2026-12-21,MW,Malawi,Tajikistan,0
 90d-2026-12-21,MY,Malaysia,Tajikistan,6
-90d-2026-12-21,MV,Maldives,Tajikistan,5
+90d-2026-12-21,MV,Maldives,Tajikistan,0
 90d-2026-12-21,ML,Mali,Tajikistan,0
-90d-2026-12-21,MT,Malta,Tajikistan,0
+90d-2026-12-21,MT,Malta,Tajikistan,7
 90d-2026-12-21,MQ,Martinique,Tajikistan,0
 90d-2026-12-21,MR,Mauritania,Tajikistan,0
-90d-2026-12-21,MU,Mauritius,Tajikistan,6
+90d-2026-12-21,MU,Mauritius,Tajikistan,7
 90d-2026-12-21,MX,Mexico,Tajikistan,5
-90d-2026-12-21,MD,Moldova,Tajikistan,4
-90d-2026-12-21,MN,Mongolia,Tajikistan,3
+90d-2026-12-21,MD,Moldova,Tajikistan,5
+90d-2026-12-21,MN,Mongolia,Tajikistan,4
 90d-2026-12-21,ME,Montenegro,Tajikistan,3
-90d-2026-12-21,MA,Morocco,Tajikistan,6
-90d-2026-12-21,MZ,Mozambique,Tajikistan,0
+90d-2026-12-21,MA,Morocco,Tajikistan,5
+90d-2026-12-21,MZ,Mozambique,Tajikistan,12
 90d-2026-12-21,MM,Myanmar (Burma),Tajikistan,9
 90d-2026-12-21,NA,Namibia,Tajikistan,0
-90d-2026-12-21,NP,Nepal,Tajikistan,8
+90d-2026-12-21,NP,Nepal,Tajikistan,9
 90d-2026-12-21,NL,Netherlands,Tajikistan,5
 90d-2026-12-21,NC,New Caledonia,Tajikistan,0
-90d-2026-12-21,NZ,New Zealand,Tajikistan,7
+90d-2026-12-21,NZ,New Zealand,Tajikistan,6
 90d-2026-12-21,NI,Nicaragua,Tajikistan,0
 90d-2026-12-21,NE,Niger,Tajikistan,0
 90d-2026-12-21,NG,Nigeria,Tajikistan,7
-90d-2026-12-21,MK,North Macedonia,Tajikistan,4
-90d-2026-12-21,MP,Northern Mariana Islands,Tajikistan,0
+90d-2026-12-21,MK,North Macedonia,Tajikistan,6
 90d-2026-12-21,NO,Norway,Tajikistan,6
 90d-2026-12-21,OM,Oman,Tajikistan,9
 90d-2026-12-21,PK,Pakistan,Tajikistan,13
 90d-2026-12-21,PS,Palestine,Tajikistan,11
-90d-2026-12-21,PA,Panama,Tajikistan,6
+90d-2026-12-21,PA,Panama,Tajikistan,7
 90d-2026-12-21,PG,Papua New Guinea,Tajikistan,0
-90d-2026-12-21,PY,Paraguay,Tajikistan,0
-90d-2026-12-21,PE,Peru,Tajikistan,5
+90d-2026-12-21,PY,Paraguay,Tajikistan,5
+90d-2026-12-21,PE,Peru,Tajikistan,6
 90d-2026-12-21,PH,Philippines,Tajikistan,3
 90d-2026-12-21,PL,Poland,Tajikistan,4
 90d-2026-12-21,PT,Portugal,Tajikistan,4
 90d-2026-12-21,PR,Puerto Rico,Tajikistan,0
-90d-2026-12-21,QA,Qatar,Tajikistan,5
-90d-2026-12-21,RO,Romania,Tajikistan,3
+90d-2026-12-21,QA,Qatar,Tajikistan,4
+90d-2026-12-21,RO,Romania,Tajikistan,4
 90d-2026-12-21,RU,Russia,Tajikistan,9
-90d-2026-12-21,RW,Rwanda,Tajikistan,12
+90d-2026-12-21,RW,Rwanda,Tajikistan,11
 90d-2026-12-21,RE,Réunion,Tajikistan,0
 90d-2026-12-21,SA,Saudi Arabia,Tajikistan,6
-90d-2026-12-21,SN,Senegal,Tajikistan,15
+90d-2026-12-21,SN,Senegal,Tajikistan,17
 90d-2026-12-21,RS,Serbia,Tajikistan,4
 90d-2026-12-21,SC,Seychelles,Tajikistan,0
 90d-2026-12-21,SL,Sierra Leone,Tajikistan,0
 90d-2026-12-21,SG,Singapore,Tajikistan,4
 90d-2026-12-21,SK,Slovakia,Tajikistan,2
 90d-2026-12-21,SI,Slovenia,Tajikistan,3
-90d-2026-12-21,SO,Somalia,Tajikistan,1
+90d-2026-12-21,SO,Somalia,Tajikistan,0
 90d-2026-12-21,ZA,South Africa,Tajikistan,4
 90d-2026-12-21,KR,South Korea,Tajikistan,4
 90d-2026-12-21,SS,South Sudan,Tajikistan,0
 90d-2026-12-21,ES,Spain,Tajikistan,4
-90d-2026-12-21,LK,Sri Lanka,Tajikistan,6
-90d-2026-12-21,BL,St. Barthélemy,Tajikistan,0
+90d-2026-12-21,LK,Sri Lanka,Tajikistan,5
 90d-2026-12-21,SH,"St. Helena, Ascension & Tristan da Cunha",Tajikistan,8
+90d-2026-12-21,LC,St. Lucia,Tajikistan,0
 90d-2026-12-21,SD,Sudan,Tajikistan,1
 90d-2026-12-21,SR,Suriname,Tajikistan,0
 90d-2026-12-21,SE,Sweden,Tajikistan,6
-90d-2026-12-21,CH,Switzerland,Tajikistan,5
-90d-2026-12-21,SY,Syria,Tajikistan,12
-90d-2026-12-21,TW,Taiwan,Tajikistan,4
+90d-2026-12-21,CH,Switzerland,Tajikistan,6
+90d-2026-12-21,SY,Syria,Tajikistan,13
+90d-2026-12-21,TW,Taiwan,Tajikistan,5
 90d-2026-12-21,TJ,Tajikistan,Tajikistan,80
 90d-2026-12-21,TZ,Tanzania,Tajikistan,8
 90d-2026-12-21,TH,Thailand,Tajikistan,5
@@ -20018,19 +20034,18 @@ period,geo,country,destination,share
 90d-2026-12-21,TT,Trinidad & Tobago,Tajikistan,0
 90d-2026-12-21,TN,Tunisia,Tajikistan,5
 90d-2026-12-21,TM,Turkmenistan,Tajikistan,5
-90d-2026-12-21,TC,Turks & Caicos Islands,Tajikistan,0
 90d-2026-12-21,TR,Türkiye,Tajikistan,2
 90d-2026-12-21,VI,U.S. Virgin Islands,Tajikistan,0
-90d-2026-12-21,UG,Uganda,Tajikistan,10
+90d-2026-12-21,UG,Uganda,Tajikistan,9
 90d-2026-12-21,UA,Ukraine,Tajikistan,3
-90d-2026-12-21,AE,United Arab Emirates,Tajikistan,4
+90d-2026-12-21,AE,United Arab Emirates,Tajikistan,5
 90d-2026-12-21,GB,United Kingdom,Tajikistan,5
 90d-2026-12-21,US,United States,Tajikistan,7
 90d-2026-12-21,UY,Uruguay,Tajikistan,6
 90d-2026-12-21,UZ,Uzbekistan,Tajikistan,1
 90d-2026-12-21,VE,Venezuela,Tajikistan,4
-90d-2026-12-21,VN,Vietnam,Tajikistan,6
+90d-2026-12-21,VN,Vietnam,Tajikistan,5
 90d-2026-12-21,EH,Western Sahara,Tajikistan,0
-90d-2026-12-21,YE,Yemen,Tajikistan,8
+90d-2026-12-21,YE,Yemen,Tajikistan,4
 90d-2026-12-21,ZM,Zambia,Tajikistan,0
-90d-2026-12-21,ZW,Zimbabwe,Tajikistan,8
+90d-2026-12-21,ZW,Zimbabwe,Tajikistan,10
