@@ -263,11 +263,18 @@ def _forecast_check(rel: dict) -> list[str]:
 
 def income_post(new_periods=None):
     """Monthly tourism income post (official SIAT data + our per-visitor calculation + forecast)."""
+    text = income_text()
+    if text:
+        send_message(channel_id(), text)
+
+
+def income_text() -> str:
+    """Text of the tourism income report (channel post and the bot's 💰 button)."""
     from . import income
     d = income.monthly()
     d = d[d["income"].notna()]
     if d.empty:
-        return
+        return ""
     r = d.iloc[-1]
     y, mth = int(r.year), int(r.month)
     lines = [f"<b>{t('inc_title').format(month=month_name(mth), year=y)}</b>", "",
@@ -295,7 +302,7 @@ def income_post(new_periods=None):
         bad = d[d["flag"]].tail(1).iloc[0]
         lines += ["", f"<i>{t('inc_flag').format(month=month_name(int(bad.month)), year=int(bad.year), v=bad.income)}</i>"]
     lines += ["", f"<i>{t('inc_src')}</i>"]
-    send_message(channel_id(), "\n".join(lines))
+    return "\n".join(lines)
 
 def monthly(releases: list[dict]):
     """Post each newly published stat.uz release, compared with Wikipedia interest."""

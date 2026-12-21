@@ -23,7 +23,8 @@ B_UPCOMING = "🗓 Kutilayotgan voqealar"
 B_ADD = "➕ Voqea qo'shish"
 B_HELP = "❓ Yordam"
 B_VISITS = "📈 Sahifaga tashriflar"
-MENU = [[B_STATUS, B_UPCOMING], [B_VISITS, B_ADD], [B_HELP]]
+B_INCOME = "💰 Turizm daromadi"
+MENU = [[B_STATUS, B_UPCOMING], [B_VISITS, B_INCOME], [B_ADD, B_HELP]]
 
 TYPE_UZ = {"visa": "viza o'zgarishi", "border": "chegara ochilishi", "crossing": "yangi chegara o'tish punkti",
            "flight": "yangi reys / aviakompaniya", "event": "tadbir (festival, konferensiya, ko'rgazma)",
@@ -39,6 +40,8 @@ HELP = (
     f"<b>{B_UPCOMING}</b> — kelgusi voqealar va ular turistlar soniga qanday ta'sir qilishi mumkinligi.\n\n"
     f"<b>{B_VISITS}</b> — A va B kampaniya sahifalariga tashriflar: bugun, oxirgi 7 kun, jami, davlatlar, "
     "manbalar va AQSh sinovi natijasi.\n\n"
+    f"<b>{B_INCOME}</b> — xorijiy turistlar sarflagan pul: oxirgi oy, yil boshidan, bir turist o'rtacha, "
+    "Markaziy Osiyo va boshqa davlatlar taqqosi, kelgusi oylar bashorati.\n\n"
     f"<b>{B_ADD}</b> — voqeani <b>oddiy so'zlar bilan</b> yozing, hech qanday format kerak emas. Masalan:\n"
     "<i>«5-dekabr kuni Samarqandda Ipak yo'li festivali bo'ladi, Xitoy va Koreyadan mehmonlar kutilmoqda»</i>\n"
     "<i>«Yanvardan Seul–Samarqand to'g'ridan-to'g'ri reysi ochiladi»</i>\n"
@@ -319,6 +322,15 @@ def handle_message(msg, alog) -> None:
         return
     if text == B_STATUS or first in ("/status", "/holat"):
         send_message(chat, status_text(), keyboard=MENU)
+        return
+    if text == B_INCOME or first in ("/income", "/daromad"):
+        from .posts import income_text
+        try:
+            reply = income_text() or "Daromad ma'lumoti hali yuklanmagan."
+        except Exception as e:  # noqa: BLE001 — never leave the admin without an answer
+            log.warning("income button failed: %s", e)
+            reply = "Daromad ma'lumotini hozir o'qib bo'lmadi. Birozdan keyin qayta urinib ko'ring."
+        send_message(chat, reply, keyboard=MENU)
         return
     if text == B_VISITS or first in ("/visits", "/tashriflar"):
         from . import campaign
