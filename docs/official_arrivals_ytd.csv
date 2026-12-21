@@ -256,7 +256,7 @@ year,month,country,ytd,exact,note
 2026,1,Kyrgyzstan,282798,True,
 2026,1,Republic of Korea,3237,True,
 2026,1,Russia,69070,True,
-2026,1,TOTAL,950278,True,"Russia: 'Russia - 69,070 thousand people;' read as 69070 (source typo); Afghanistan: 'Afghanistan - 43,572,000 people;' read as 43572 (source typo); please confirm; please confirm; CHECK FAILED: source contained a typo that was auto-corrected; please confirm"
+2026,1,TOTAL,950278,True,"Russia: 'Russia - 69,070 thousand people;' read as 69070 (source typo); Afghanistan: 'Afghanistan - 43,572,000 people;' read as 43572 (source typo); please confirm; please confirm; please confirm; CHECK FAILED: source contained a typo that was auto-corrected; please confirm"
 2026,1,Tajikistan,244373,True,
 2026,1,Turkmenistan,28150,True,
 2026,1,Türkiye,12740,True,
@@ -359,3 +359,14 @@ year,month,country,ytd,exact,note
 2026,10,Tajikistan,2553147,True,
 2026,10,Turkmenistan,289933,True,
 2026,10,Türkiye,169553,True,
+2026,11,Afghanistan,481251,True,
+2026,11,China,477683,True,
+2026,11,Germany,52816,True,
+2026,11,India,70403,True,
+2026,11,Kazakhstan,2952678,True,
+2026,11,Kyrgyzstan,3510318,True,
+2026,11,Russia,1191744,True,
+2026,11,TOTAL,12788336,True,Statistika qo'mitasi Telegram kanali
+2026,11,Tajikistan,2850524,True,
+2026,11,Turkmenistan,320843,True,
+2026,11,Türkiye,184802,True,
