@@ -11,7 +11,7 @@ from urllib.parse import urljoin
 import pandas as pd
 from bs4 import BeautifulSoup
 
-from . import config, country_releases
+from . import config, country_releases, statuz_tg
 from .util import http_get, log, read_json, write_json
 
 CSV = config.DATA / "arrivals_ytd.csv"
@@ -200,11 +200,35 @@ def collect() -> list[dict]:
     for i in range(1, pages):
         links += _list_links(f"{config.STATUZ_LIST_URL}?start={i * config.STATUZ_PAGE_SIZE}")
     links = list(dict.fromkeys(links))
-    if not links:
+    if not links:   # keep going: the Telegram channel below is a second source
         log.warning("stat.uz: no press-release links found (site down or layout changed)")
-        return []
 
     df, new_releases = load(), []
+    def store(df, url, rel):
+        """Add one release unless the same period is already stored from an equal or better release."""
+        same = (df["year"] == rel["year"]) & (df["month"] == rel["month"])
+        if same.any():
+            # Several releases cover the same period: the national top-10 release, a by-gender
+            # release (no countries), single-country releases (small totals)... The national
+            # release always has the LARGEST total; among equal totals prefer more countries.
+            old_total = int(df.loc[same & (df["country"] == "TOTAL"), "ytd"].iloc[0])
+            old_n = int((same & (df["country"] != "TOTAL")).sum())
+            if rel["total"] < old_total * 0.98:
+                return df
+            if rel["total"] <= old_total * 1.02 and len(rel["countries"]) <= old_n:
+                return df
+            df = df[~same]
+            new_releases[:] = [r for r in new_releases if (r["year"], r["month"]) != (rel["year"], rel["month"])]
+        note = "; ".join(rel["notes"])
+        rows = [(rel["year"], rel["month"], "TOTAL", rel["total"], rel["total_exact"], url, note)]
+        rows += [(rel["year"], rel["month"], c, n, e, url, "") for c, (n, e) in rel["countries"].items()]
+        df = pd.concat([df, pd.DataFrame(rows, columns=COLUMNS)], ignore_index=True)
+        rel["url"] = url
+        new_releases.append(rel)
+        log.info("stat.uz: stored %s-%02d total=%s (%d countries)", rel["year"], rel["month"], rel["total"],
+                 len(rel["countries"]))
+        return df
+
     for url, title in links:
         if url in seen:
             continue
@@ -226,27 +250,14 @@ def collect() -> list[dict]:
             elif is_inbound(title, text) and not crel:
                 log.warning("stat.uz: could not parse %s", url)
             continue
-        same = (df["year"] == rel["year"]) & (df["month"] == rel["month"])
-        if same.any():
-            # Several releases cover the same period: the national top-10 release, a by-gender
-            # release (no countries), single-country releases (small totals)... The national
-            # release always has the LARGEST total; among equal totals prefer more countries.
-            old_total = int(df.loc[same & (df["country"] == "TOTAL"), "ytd"].iloc[0])
-            old_n = int((same & (df["country"] != "TOTAL")).sum())
-            if rel["total"] < old_total * 0.98:
-                continue
-            if rel["total"] <= old_total * 1.02 and len(rel["countries"]) <= old_n:
-                continue
-            df = df[~same]
-            new_releases = [r for r in new_releases if (r["year"], r["month"]) != (rel["year"], rel["month"])]
-        note = "; ".join(rel["notes"])
-        rows = [(rel["year"], rel["month"], "TOTAL", rel["total"], rel["total_exact"], url, note)]
-        rows += [(rel["year"], rel["month"], c, n, e, url, "") for c, (n, e) in rel["countries"].items()]
-        df = pd.concat([df, pd.DataFrame(rows, columns=COLUMNS)], ignore_index=True)
-        rel["url"] = url
-        new_releases.append(rel)
-        log.info("stat.uz: stored %s-%02d total=%s (%d countries)", rel["year"], rel["month"], rel["total"],
-                 len(rel["countries"]))
+        df = store(df, url, rel)
+
+    # second source: the committee's Telegram channel (some releases appear only there)
+    try:
+        for url, rel in statuz_tg.releases(seen):
+            df = store(df, url, rel)
+    except Exception as e:  # noqa: BLE001
+        log.warning("telegram source failed: %s", e)
 
     # Validate every stored period against its neighbours (a later release can change them).
     if new_releases:

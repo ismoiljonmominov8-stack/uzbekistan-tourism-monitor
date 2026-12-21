@@ -233,6 +233,33 @@ def weekly():
     write_json(STATE, state)
 
 
+
+def _forecast_check(rel: dict) -> list[str]:
+    """How the live forecasts for this month did (latest set made before the release)."""
+    try:
+        from .scorecard import NAME_UZ
+        sc = pd.read_csv(config.DATA / "forecast_scores.csv")
+        ym = f"{rel['year']}-{rel['month']:02d}"
+        live = sc[(sc["kind"] == "live") & (sc["target"] == ym) & sc["actual"].notna()]
+        if live.empty:
+            return []
+        live = live[live["made_on"] == live["made_on"].max()]
+        out = ["", t("fc_check_title").format(made=live["made_on"].iloc[0])]
+        tot = live[live["level"] == "TOTAL"]
+        if len(tot):
+            r = tot.iloc[0]
+            out.append(t("fc_check_total").format(f=int(r.forecast), a=int(r.actual), e=r.error,
+                                                  ok="✅" if r.inside else "❌"))
+        c = live[live["level"] != "TOTAL"]
+        if len(c):
+            worst = c.loc[c["error"].abs().idxmax()]
+            out.append(t("fc_check_countries").format(n=int(c["inside"].sum()), k=len(c), mae=c["error"].abs().mean(),
+                                                      worst=NAME_UZ.get(worst.level, worst.level), we=worst.error))
+        return out
+    except Exception as e:  # noqa: BLE001 — the release post must go out anyway
+        log.warning("forecast check line failed: %s", e)
+        return []
+
 def monthly(releases: list[dict]):
     """Post each newly published stat.uz release, compared with Wikipedia interest."""
     if not releases:
@@ -269,7 +296,9 @@ def monthly(releases: list[dict]):
         for note in rel.get("notes", []):
             if "typo" in note:
                 lines.append(t("monthly_note").format(note=esc(note)))
-        lines += ["", f"<i>{t('monthly_src')}</i> — <a href=\"{esc(rel['url'])}\">stat.uz</a>"]
+        lines += _forecast_check(rel)
+        label = "Telegram" if "t.me/" in rel["url"] else "stat.uz"
+        lines += ["", f"<i>{t('monthly_src')}</i> — <a href=\"{esc(rel['url'])}\">{label}</a>"]
         if rel.get("problems"):
             # failed a sanity check: show it to the admin only, never the channel
             head = [t("check_failed")] + [f"• {esc(p)}" for p in rel["problems"]] + [""]
