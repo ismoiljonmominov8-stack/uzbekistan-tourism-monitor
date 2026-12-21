@@ -5,7 +5,13 @@ on:
     - cron: "47 4 * * *"   # 09:47 Tashkent time, every day
     - cron: "23 5 * * *"   # backups: GitHub sometimes skips a scheduled run;
     - cron: "11 6 * * *"   # the job runs only once per day (run_date guard)
-  workflow_dispatch: {}      # "Run workflow" button for manual runs
+  workflow_dispatch:         # "Run workflow" button for manual runs
+    inputs:
+      command:
+        description: "daily (normal run) or release (official figures only)"
+        default: daily
+        type: choice
+        options: [daily, release]
 
 permissions:
   contents: write
@@ -34,7 +40,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           POST_LANG: ${{ vars.POST_LANG || 'uz' }}
           NEWS_APPROVAL: ${{ vars.NEWS_APPROVAL || 'on' }}
-        run: python -m src.main daily
+        run: python -m src.main ${{ inputs.command || 'daily' }}
       - name: Save data to the repository
         run: |
           git config user.name "tourism-monitor-bot"

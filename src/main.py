@@ -5,6 +5,7 @@
   weekly       post the weekly chart
   test-models  compare Gemini and Groq on today's Uzbek news (prints only, posts nothing)
   collect      collect data only, post nothing
+  release      check stat.uz + Telegram for official figures; score forecasts and post them
 """
 import json
 import os
@@ -141,6 +142,14 @@ def test_models():
         print(json.dumps(items, ensure_ascii=False, indent=2))
 
 
+
+def release():
+    """Official figures only (stat.uz website + Telegram channel), then scorecard, monthly post and page."""
+    rels = step("stat.uz", statuz.collect) or []
+    step("forecast scorecard", scorecard.run)
+    step("monthly post", posts.monthly, rels)
+    step("history chart", history.build)
+
 COMMANDS = {
     "daily": daily,
     "approvals": lambda: approvals(),
@@ -153,6 +162,8 @@ COMMANDS = {
     "post-daily-now": lambda: (collect(), step("history chart", history.build),
                                step("daily post", posts.daily, True)),
     "collect": collect,
+    # official figures only: stat.uz website + Telegram channel -> scorecard -> monthly post (with forecast check)
+    "release": lambda: release(),
     # stat.uz is skipped on purpose: a release found here would be marked seen but never posted
     "refresh": lambda: (step("pageviews", pageviews.collect), step("wikipedia totals", pageviews.collect_projects),
                         step("yearly arrivals by country", statuz.collect_yearly),
