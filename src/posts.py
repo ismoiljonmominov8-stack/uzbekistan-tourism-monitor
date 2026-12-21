@@ -260,6 +260,43 @@ def _forecast_check(rel: dict) -> list[str]:
         log.warning("forecast check line failed: %s", e)
         return []
 
+
+def income_post(new_periods=None):
+    """Monthly tourism income post (official SIAT data + our per-visitor calculation + forecast)."""
+    from . import income
+    d = income.monthly()
+    d = d[d["income"].notna()]
+    if d.empty:
+        return
+    r = d.iloc[-1]
+    y, mth = int(r.year), int(r.month)
+    lines = [f"<b>{t('inc_title').format(month=month_name(mth), year=y)}</b>", "",
+             t("inc_month").format(v=r.income, yoy=(f" ({t('inc_yoy')} {r.yoy:+.0%})" if pd.notna(r.yoy) else "")),
+             t("inc_ytd").format(v=r.ytd)]
+    if pd.notna(r.usd_per_visitor):
+        ly = d[(d["year"] == y - 1) & (d["month"] == mth)]
+        was = f" ({t('inc_ly')} ${ly.usd_per_visitor.iloc[0]:,.0f})" if len(ly) and pd.notna(ly.usd_per_visitor.iloc[0]) else ""
+        lines.append(t("inc_per").format(v=r.usd_per_visitor, was=was))
+    g = income.groups()
+    if len(g):
+        x = g.iloc[-1]
+        lines += ["", t("inc_groups").format(months=f"{month_name(1)}–{month_name(int(x.month))} {int(x.year)}"),
+                  t("inc_ca").format(v=x.ca_usd_per_visitor, share=x.ca_share),
+                  t("inc_other").format(v=x.other_usd_per_visitor, share=1 - x.ca_share,
+                                        k=x.other_usd_per_visitor / x.ca_usd_per_visitor)]
+    fc = income.forecast()
+    if fc:
+        lines += ["", t("inc_fc_title")]
+        for f in fc[:4]:
+            yy, mm = map(int, f["target"].split("-"))
+            tag = t("inc_nowcast") if f.get("kind") == "nowcast" else ""
+            lines.append(f"{month_name(mm)} {yy}: ~${f['income']:,.0f} mln ({f['lo']:,.0f}–{f['hi']:,.0f}){tag}")
+    if d["flag"].tail(6).any():
+        bad = d[d["flag"]].tail(1).iloc[0]
+        lines += ["", f"<i>{t('inc_flag').format(month=month_name(int(bad.month)), year=int(bad.year), v=bad.income)}</i>"]
+    lines += ["", f"<i>{t('inc_src')}</i>"]
+    send_message(channel_id(), "\n".join(lines))
+
 def monthly(releases: list[dict]):
     """Post each newly published stat.uz release, compared with Wikipedia interest."""
     if not releases:

@@ -8,10 +8,10 @@ on:
   workflow_dispatch:         # "Run workflow" button for manual runs
     inputs:
       command:
-        description: "daily (normal run) or release (official figures only)"
+        description: "daily (normal run), release (official figures only) or income-post (tourism income post)"
         default: daily
         type: choice
-        options: [daily, release]
+        options: [daily, release, income-post]
 
 permissions:
   contents: write

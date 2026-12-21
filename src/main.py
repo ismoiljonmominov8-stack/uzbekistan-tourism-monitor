@@ -11,7 +11,7 @@ import json
 import os
 import sys
 
-from . import campaign, ai, history, news, pageviews, posts, scorecard, statuz
+from . import campaign, ai, history, income, news, pageviews, posts, scorecard, statuz
 from .util import log
 
 
@@ -28,6 +28,9 @@ def collect():
     step("pageviews", pageviews.collect)
     step("wikipedia totals", pageviews.collect_projects)
     step("yearly arrivals by country", statuz.collect_yearly)
+    new_income = step("tourism income", income.collect) or []
+    if new_income:
+        step("income post", posts.income_post, new_income)
     return step("stat.uz", statuz.collect) or []
 
 
@@ -162,6 +165,7 @@ COMMANDS = {
     "post-daily-now": lambda: (collect(), step("history chart", history.build),
                                step("daily post", posts.daily, True)),
     "collect": collect,
+    "income-post": lambda: step("income post", posts.income_post, None),
     # official figures only: stat.uz website + Telegram channel -> scorecard -> monthly post (with forecast check)
     "release": lambda: release(),
     # stat.uz is skipped on purpose: a release found here would be marked seen but never posted
