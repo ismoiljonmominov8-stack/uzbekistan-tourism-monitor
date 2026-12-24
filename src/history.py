@@ -283,6 +283,30 @@ def trends_data() -> dict | None:
     return out
 
 
+def income_data() -> dict | None:
+    """Tourism income for the page: monthly official values, spend per visitor, the two-group split, forecast."""
+    try:
+        from . import income
+        d = income.monthly()
+        if d.empty:
+            return None
+        num = lambda v, n=1: None if v is None or pd.isna(v) else round(float(v), n)  # noqa: E731
+        months = [{"m": f"{int(r.year)}-{int(r.month):02d}", "inc": num(r.income), "per": num(r.usd_per_visitor, 0),
+                   "flag": bool(r.flag) if not pd.isna(r.flag) else False} for r in d.itertuples()]
+        g = income.groups()
+        group = None
+        if len(g):
+            x = g.iloc[-1]
+            group = {"m": f"{int(x.year)}-{int(x.month):02d}", "share": float(x.ca_share),
+                     "ca": num(x.ca_usd_per_visitor, 0), "other": num(x.other_usd_per_visitor, 0)}
+        fc = [{"m": f["target"], "v": num(f["income"]), "lo": num(f["lo"]), "hi": num(f["hi"]), "kind": f["kind"]}
+              for f in income.forecast()]
+        return {"months": months, "group": group, "fc": fc}
+    except Exception:  # noqa: BLE001  the page must still build without income
+        log.exception("income data failed")
+        return None
+
+
 def build():
     df = pageviews.load()
     wide = pageviews.market_daily(df)
@@ -327,7 +351,8 @@ def build():
         mon["period"] = mon["year"].astype(int).astype(str) + "-" + mon["month"].astype(int).map("{:02d}".format)
         # full month range so missing months show as gaps instead of straight lines across them
         months = pd.period_range(mon["period"].min(), mon["period"].max(), freq="M").astype(str).tolist()
-        for country in ["TOTAL", "China", "Republic of Korea", "Türkiye", "India", "Germany", "Russia"]:
+        for country in ["TOTAL", "Kazakhstan", "Kyrgyzstan", "Tajikistan", "Russia", "China", "Turkmenistan", "Afghanistan",
+                        "Türkiye", "India", "Germany", "Republic of Korea"]:
             sub = mon[mon["country"] == country].set_index("period")
             if len(sub):
                 monthly[country] = {
@@ -365,12 +390,13 @@ def build():
         overall = None
     data = {"dates": dates, "series": series, "monthly": monthly, "overall": overall, "trends": trends_data(),
             "score": score_data(), "leisure": leisure_data(), "attraction": attraction_data(), "map": map_data(wide, proj, mon),
-            "events": ev_list, "effects": ev_rows, "ev_summary": ev_summary,
+            "income": income_data(), "events": ev_list, "effects": ev_rows, "ev_summary": ev_summary,
             "updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
             "first": dates[0], "last": dates[-1]}
     a2 = json.loads((VENDOR / "iso_numeric_alpha2.json").read_text(encoding="utf-8"))
     html = TEMPLATE.replace("__I18N__", json.dumps(as_json_dict(), ensure_ascii=False, separators=(",", ":"))) \
                    .replace("__A2__", json.dumps(a2, separators=(",", ":"))) \
+                   .replace("__FONT__", (VENDOR / "golos_text.css").read_text(encoding="utf-8")) \
                    .replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")))
     path = DOCS / "index.html"
     path.write_text(html, encoding="utf-8")

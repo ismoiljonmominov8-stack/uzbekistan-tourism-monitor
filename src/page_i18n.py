@@ -6,9 +6,7 @@ STRINGS = {
     "tagline": ("Turistlarni raqamli kuzatish, prognoz va jalb etish tizimi",
                 "Цифровая система мониторинга, прогноза и привлечения туристов",
                 "A digital system to monitor, forecast and attract tourists"),
-    "meta": ("Ma'lumot: {first} — {last} · {n} kun · yangilangan {upd}",
-             "Данные: {first} — {last} · {n} дней · обновлено {upd}",
-             "Data: {first} — {last} · {n} days · updated {upd}"),
+    "meta": ("Ma'lumot {last} gacha. Yangilangan: {upd}", 'Данные по {last}. Обновлено: {upd}', 'Data to {last}. Updated {upd}'),
     "hero_lead": ("Bu tizim har kuni ochiq manbalardan ma'lumot yig'ib, <b>O'zbekistonga qancha xorijiy turist kelishini</b>, "
                   "<b>ular nima maqsadda kelishini</b> va <b>qaysi davlatlardan ko'proq jalb qilish mumkinligini</b> ko'rsatadi. "
                   "Hammasi bepul ishlaydi va o'z-o'zidan yangilanadi.",
@@ -24,7 +22,7 @@ STRINGS = {
     "kpi_leis_s": ("{v} safar; qarindoshlarni ko'rish — {r}", "{v} поездок; к родственникам — {r}", "{v} visits; visiting relatives — {r}"),
     "kpi_acc": ("oylik prognozning o'rtacha xatosi", "средняя ошибка месячного прогноза", "average error of the monthly forecast"),
     "kpi_acc_s": ("1 oy oldin, o'tmish sinovi ({n} holat)", "на 1 месяц вперёд, проверка на истории ({n} случаев)", "1 month ahead, tested on past data ({n} cases)"),
-    "mln": ("mln", "млн", "M"),
+    "mln": ("mln", "млн", "million"),
     "how_title": ("Tizim qanday ishlaydi", "Как работает система", "How the system works"),
     "step1_t": ("Yig'ish", "Сбор", "Collect"),
     "step1_p": ("Har kuni: Vikipediya ko'rishlari (15 til = 15 bozor). Har oy: rasmiy turistlar soni. Har hafta: Google qidiruvlari, yangiliklar.",
@@ -75,8 +73,7 @@ STRINGS = {
     "howto": ("Qanday o'qish kerak", "Как читать", "How to read this"),
     # ---------------------------------------------------------------- chapter 1
     "overall_t": ("Jami xorijiy turistlar, 2018 – 2026", "Всего иностранных туристов, 2018 – 2026", "Total foreign visitors, 2018 – 2026"),
-    "overall_what": ("Qora — rasmiy raqamlar, oltin rang — prognoz va uning oralig'i.", "Чёрное — официальные данные, золотое — прогноз и его диапазон.",
-                     "Solid line — official figures; gold — the forecast and its range."),
+    "overall_what": ("Ko'k — rasmiy raqamlar, oltin rang — prognoz va uning oralig'i.", 'Синий — официальные данные, золотой — прогноз и его диапазон.', 'Blue is the official figure; gold is the forecast and its range.'),
     "g_day": ("Kun", "День", "Day"), "g_week": ("Hafta", "Неделя", "Week"), "g_month": ("Oy", "Месяц", "Month"), "g_year": ("Yil", "Год", "Year"),
     "overall_note": ("Rasmiy statistika faqat <b>oylik</b> (2022-yil avgustidan, ba'zi oylar yo'q) va <b>yillik</b> chiqadi; kunlik yoki haftalik rasmiy raqam yo'q. "
                      "«Kun» va «Hafta» — o'rtacha qiymat (oy ÷ kunlar, ×7). Kulrang uzuq chiziq — oylik ma'lumot yo'q davr. Ochiq nuqta — manbada yaxlitlangan yoki ikki oy birga e'lon qilingan raqam.",
@@ -125,9 +122,8 @@ STRINGS = {
                   "В скобках — число оценённых прогнозов (* — меньше 8, ненадёжно). Смещение: плюс = метод завышает. Живые: сохранено {a}, оценено {b}.",
                   "In brackets: number of scored forecasts (* = fewer than 8, unreliable). Bias: positive = the method over-forecasts. Live: {a} forecasts saved, {b} scored."),
     "not_enough": ("ma'lumot yetarli emas", "недостаточно данных", "not enough data"),
-    "arr_t": ("Rasmiy statistika: oyma-oy kelganlar", "Официальная статистика по месяцам", "Official monthly arrivals"),
-    "arr_what": ("Eng katta bozorlar va jami (o'ng o'q). Manba: Milliy statistika qo'mitasi.", "Крупнейшие рынки и итог (правая ось). Источник: Национальный комитет по статистике.",
-                 "Largest markets and the total (right axis). Source: National Statistics Committee."),
+    "arr_t": ('Asosiy davlatlar, oxirgi 24 oy', 'Основные страны, последние 24 месяца', 'Main countries, last 24 months'),
+    "arr_what": ("Har bir ustun — bir oy, har bir davlat o'z shkalasida. Bo'sh joy — o'sha oy raqami e'lon qilinmagan. Foiz — o'tgan yilning shu oyiga nisbatan. Manba: Milliy statistika qo'mitasi.", 'Каждый столбец — месяц, у каждой страны своя шкала. Пропуск — данные за месяц не публиковались. Процент — к тому же месяцу прошлого года. Источник: Национальный комитет по статистике.', 'Each bar is a month and each country has its own scale. A gap means that month was not published. The percentage compares with the same month last year. Source: National Statistics Committee.'),
     "arr_y1": ("turist / oy (davlatlar)", "туристов / месяц (страны)", "visitors / month (countries)"),
     "arr_y2": ("jami / oy", "всего / месяц", "total / month"),
     # ---------------------------------------------------------------- chapter 2
@@ -184,10 +180,8 @@ STRINGS = {
                     "Destinations: Uzbekistan, Kazakhstan, Kyrgyzstan, Georgia, Tajikistan. Source: Google Trends (topics, any language), weekly. <b>Caution:</b> these are all searches — news, sport, business — not only travel. Google is blocked in China."),
     "world_cup": ("Jahon chempionati", "Чемпионат мира", "World Cup"),
     # ---------------------------------------------------------------- chapter 4
-    "map_t": ("Dunyo xaritasi: kim keladi va kim qiziqadi", "Карта мира: кто приезжает и кто интересуется", "World map: who visits and who is interested"),
-    "map_what": ("Davlatni bosing — yonida uning statistikasi, grafiklari va voqealari chiqadi. Xaritani surish va kattalashtirish mumkin.",
-                 "Нажмите на страну — рядом появятся её статистика, графики и события. Карту можно двигать и увеличивать.",
-                 "Click a country to see its statistics, charts and events. The map can be dragged and zoomed."),
+    "map_t": ('Kim keladi va kim qiziqadi', 'Кто приезжает и кто интересуется', 'Who visits and who is interested'),
+    "map_what": ('Davlatni bosing: statistikasi, grafiklari va voqealari chiqadi. Yilni yoki oyni tanlang; oltin rangli oylar — prognoz.', 'Нажмите на страну: появятся её статистика, графики и события. Выберите год или месяц; золотые месяцы — прогноз.', 'Click a country for its statistics, charts and events. Choose a year or a month; gold months are forecasts.'),
     "m_arrivals": ("Turistlar soni", "Число туристов", "Visitors"), "m_growth": ("O'sish (oldingi yilga)", "Рост (к прошлому году)", "Growth (vs previous year)"),
     "m_share": ("Vikipediya qiziqishi", "Интерес в Википедии", "Wikipedia interest"), "m_change": ("Qiziqish o'zgarishi (yillik)", "Изменение интереса (за год)", "Change in interest (yearly)"),
     "year_lbl": ("Yil:", "Год:", "Year:"),
@@ -195,12 +189,12 @@ STRINGS = {
     "mon_years": ("Yillar bo'yicha", "По годам", "By year"),
     "mon_short": ("Yan,Fev,Mar,Apr,May,Iyun,Iyul,Avg,Sen,Okt,Noy,Dek", "Янв,Фев,Мар,Апр,Май,Июн,Июл,Авг,Сен,Окт,Ноя,Дек",
                   "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec"),
-    "mon_note": ("Oy tugmasini bosing: o'sha oyda qaysi davlatdan qancha turist kelgani. Yulduzchali (*) chiziqli tugmalar — "
+    "mon_note": ("Oy tugmasini bosing: o'sha oyda qaysi davlatdan qancha turist kelgani. Oltin rangli tugmalar — "
                  "kelgusi oylar bashorati, 80% ishonch oralig'i bilan. Oylik raqamlar faqat eng ko'p turist yuboradigan ~10 davlat "
                  "uchun e'lon qilinadi, shuning uchun qolgan davlatlar kulrang.",
-                 "Нажмите на месяц: сколько туристов приехало из каждой страны. Пунктирные кнопки со звёздочкой (*) — прогноз на "
+                 "Нажмите на месяц: сколько туристов приехало из каждой страны. Золотые кнопки — прогноз на "
                  "следующие месяцы с 80% интервалом. Помесячные данные публикуются только по ~10 главным странам, остальные — серые.",
-                 "Click a month to see how many visitors came from each country. Dashed buttons with a star (*) are forecasts for the "
+                 "Click a month to see how many visitors came from each country. Gold buttons are forecasts for the "
                  "coming months, with an 80% range. Monthly figures are published only for the ~10 largest source countries, so the "
                  "rest of the map stays grey."),
     "mon_fc": ("bashorat", "прогноз", "forecast"),
@@ -261,9 +255,7 @@ STRINGS = {
     "mini_arr": ("Turistlar, yillar bo'yicha", "Туристы по годам", "Visitors by year"),
     "mini_wiki": ("Vikipediya, 7 kunlik o'rtacha (2 yil)", "Википедия, среднее за 7 дней (2 года)", "Wikipedia, 7-day average (2 years)"),
     "views_t": ("Vikipediya ko'rishlari, bozorlar bo'yicha", "Просмотры Википедии по рынкам", "Wikipedia views by market"),
-    "views_what": ("O'zbekiston, Samarqand, Buxoro, Xiva, Toshkent sahifalari; har bir til = bir bozor. ▼ — voqealar.",
-                   "Страницы Узбекистан, Самарканд, Бухара, Хива, Ташкент; каждый язык = один рынок. ▼ — события.",
-                   "Pages on Uzbekistan, Samarkand, Bukhara, Khiva and Tashkent; each language = one market. ▼ = events."),
+    "views_what": ("Oxirgi 28 kun va o'tgan yilning shu 28 kuniga nisbatan o'zgarish. Har bir til bitta bozor sifatida olinadi. Batafsil ko'rish uchun bozorni tanlang.", 'Последние 28 дней и изменение к тем же 28 дням прошлого года. Каждый язык считается одним рынком. Выберите рынок, чтобы увидеть подробности.', 'The last 28 days, and the change from the same 28 days a year earlier. Each language stands for one market. Choose a market to see its history.'),
     "scale_log": ("Log shkala", "Лог. шкала", "Log scale"), "scale_lin": ("Oddiy shkala", "Обычная шкала", "Linear scale"),
     "views_note": ("Hafta/oy/yil — shu davrdagi ko'rishlar yig'indisi (tugallanmagan oxirgi davr ko'rsatilmaydi). Qo'shni davlatlar yashirin — legendani bosib yoqing. Kamera belgisi grafikni PNG qilib yuklaydi. Bir kunlik keskin sakrash avtomatik trafik bo'lishi mumkin.",
                    "Неделя/месяц/год — сумма просмотров за период (незавершённый последний период не показан). Соседние страны скрыты — включите кликом по легенде. Значок камеры сохраняет график в PNG. Резкий скачок за один день может быть автоматическим трафиком.",
@@ -400,6 +392,48 @@ STRINGS = {
     "no_plotly": ("Grafik kutubxonasi yuklanmadi. Sahifani brauzerda oching yoki oflayn faylni yuklab oling.",
                   "Библиотека графиков не загрузилась. Откройте страницу в браузере или скачайте офлайн-файл.",
                   "The chart library did not load. Open the page in a browser or download the offline file."),
+    # ---------------------------------------------------------------- menu, overview, income (2026-12 redesign)
+    "nav_overview": ("Asosiy", "Главное", "Overview"), "nav_arrivals": ("Qancha turist keladi", "Сколько приезжает", "How many visitors"),
+    "nav_income": ("Qancha pul sarflaydi", "Сколько тратят", "How much they spend"), "nav_purpose": ("Nima uchun keladi", "Зачем приезжают", "Why they come"),
+    "nav_markets": ("Qayerdan jalb qilish", "Откуда привлекать", "Where to attract from"), "nav_map": ("Dunyo xaritasi", "Карта мира", "World map"),
+    "nav_interest": ("Kim qiziqmoqda", "Кто интересуется", "Who is interested"), "nav_events": ("Voqealar", "События", "Events"),
+    "nav_methods": ("Manba va usul", "Источники и метод", "Sources and method"),
+    "key_fact": ("Rasmiy raqam", "Официальные данные", "Official figure"), "key_fc": ("Prognoz yoki baho", "Прогноз или оценка", "Forecast or estimate"),
+    "months_long": ("Yanvar,Fevral,Mart,Aprel,May,Iyun,Iyul,Avgust,Sentabr,Oktabr,Noyabr,Dekabr",
+                    "Январь,Февраль,Март,Апрель,Май,Июнь,Июль,Август,Сентябрь,Октябрь,Ноябрь,Декабрь",
+                    "January,February,March,April,May,June,July,August,September,October,November,December"),
+    "bln": ("mlrd", "млрд", "billion"), "less": ("Kamroq ko'rsatish", "Свернуть", "Show fewer"),
+    "ov_title": ("{m}: O'zbekistonga {v} xorijiy turist keldi", "{m}: в Узбекистан приехало {v} иностранных туристов", "{m}: {v} foreign visitors came to Uzbekistan"),
+    "ov_yoy": ("O'tgan yilning shu oyiga nisbatan <b>{p}</b>.", "К тому же месяцу прошлого года: <b>{p}</b>.", "That is <b>{p}</b> on the same month last year."),
+    "ov_next": ("Keyingi oy prognozi ({m}): <b>{v}</b>, oraliq {lo} – {hi}.", "Прогноз на следующий месяц ({m}): <b>{v}</b>, диапазон {lo} – {hi}.", "Forecast for the next month ({m}): <b>{v}</b>, range {lo} – {hi}."),
+    "ov_chart_t": ("Oylik xorijiy turistlar", "Иностранные туристы по месяцам", "Foreign visitors by month"),
+    "ov_who_t": ("Eng ko'p kelgan davlatlar, {m}", "Больше всего приехало, {m}", "Top countries, {m}"),
+    "ov_who_n": ("Davlatni bossangiz, xaritada ochiladi.", "Нажмите на страну, чтобы открыть её на карте.", "Choose a country to open it on the map."),
+    "q_income": ("Ular qancha pul sarfladi?", "Сколько они потратили?", "How much did they spend?"), "a_income": ("{v}, {m}", "{v}, {m}", "{v}, {m}"),
+    "d_income": ("Bir turistga o'rtacha {v}.", "В среднем {v} на туриста.", "An average of {v} per visitor."), "more_income": ("Turizm daromadi", "Доход от туризма", "Tourism income"),
+    "q_purpose": ("Nima uchun kelishadi?", "Зачем приезжают?", "Why do they come?"), "a_purpose": ("Faqat {p}% dam olish uchun", "Только {p}% — на отдых", "Only {p}% come for leisure"),
+    "d_purpose": ("{r}% qarindoshlarini ko'rishga keladi ({y}-yil, rasmiy).", "{r}% едут к родственникам ({y} год, официально).", "{r}% visit relatives ({y}, official)."), "more_purpose": ("Safar maqsadlari", "Цели поездок", "Purpose of visit"),
+    "q_markets": ("Qayerdan ko'proq jalb qilish mumkin?", "Откуда можно привлечь больше?", "Where could more visitors come from?"),
+    "d_markets": ("Odamlari safarga qodir, lekin hozir kam keladi.", "Люди могут позволить поездку, но пока приезжают мало.", "People there can afford the trip but still visit little."), "more_markets": ("Bozorlar bo'yicha tavsiya", "Рекомендации по рынкам", "Advice for each market"),
+    "q_interest": ("Kimning qiziqishi eng ko'p oshdi?", "Чей интерес вырос сильнее всего?", "Whose interest grew most?"),
+    "d_interest": ("Vikipediyada O'zbekiston sahifalari, 28 kunda, yillik o'zgarish: {p}.", "Страницы об Узбекистане в Википедии за 28 дней, изменение за год: {p}.", "Uzbekistan pages on Wikipedia over 28 days, against a year ago: {p}."), "more_interest": ("Barcha bozorlar qiziqishi", "Интерес всех рынков", "Interest in every market"),
+    "q_trust": ("Prognozga ishonsa bo'ladimi?", "Можно ли доверять прогнозу?", "Can the forecast be trusted?"), "a_trust": ("O'rtacha xato {p}%", "Средняя ошибка {p}%", "Average error {p}%"),
+    "d_trust": ("Jami turistlar, 1 oy oldin; {n} oyda sinalgan.", "Всего туристов, за 1 месяц; проверено на {n} месяцах.", "Total visitors, 1 month ahead, tested on {n} months."),
+    "d_trust_live": ("Jami turistlar, 1 oy oldin, o'tmish sinovi. Jonli sinovda ({n} oy): {p}%.", "Всего туристов, за 1 месяц, проверка на истории. В живой проверке ({n} мес.): {p}%.", "Total visitors, 1 month ahead, on past data. In the live test ({n} months): {p}%."), "more_arrivals": ("Aniqlik jadvali", "Таблица точности", "Accuracy table"),
+    "q_events": ("Oldinda qanday voqea bor?", "Какое событие впереди?", "What event is coming up?"), "more_events": ("Barcha voqealar", "Все события", "All events"),
+    "inc_t": ("Turistlar qancha pul sarflaydi", "Сколько тратят туристы", "How much visitors spend"),
+    "inc_p": ("Xorijiy turistlar O'zbekistonda sarflagan pul: rasmiy oylik ma'lumot va kelgusi oylar prognozi.", "Деньги, потраченные иностранными туристами в Узбекистане: официальные месячные данные и прогноз.", "Money foreign visitors spend in Uzbekistan: official monthly data and a forecast."),
+    "inc_g_t": ("Bir turist o'rtacha qancha sarflaydi", "Сколько в среднем тратит один турист", "Average spending per visitor"),
+    "inc_g_what": ("Boshqa davlatlardan kelgan turist Markaziy Osiyodan kelganiga qaraganda {k} barobar ko'p sarflaydi (yil boshidan, {m} gacha).", "Турист из других стран тратит в {k} раза больше, чем из Центральной Азии (с начала года, по {m}).", "A visitor from another country spends {k} times as much as one from Central Asia (year to date, through {m})."),
+    "inc_ca": ("Markaziy Osiyo", "Центральная Азия", "Central Asia"), "inc_ca_s": ("Qozog'iston, Qirg'iziston, Tojikiston, Turkmaniston; daromadning {p}%", "Казахстан, Киргизия, Таджикистан, Туркменистан; {p}% дохода", "Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan; {p}% of income"),
+    "inc_ot": ("Boshqa davlatlar", "Другие страны", "Other countries"), "inc_ot_s": ("daromadning {p}%", "{p}% дохода", "{p}% of income"),
+    "inc_g_note": ("Loyiha hisob-kitobi: Turizm qo'mitasi e'lon qilgan daromad ulushi rasmiy turistlar soniga bo'lingan. Har bir davlat bo'yicha rasmiy raqam e'lon qilinmaydi.", "Расчёт проекта: доля дохода, опубликованная Комитетом по туризму, разделена на официальное число туристов. По отдельным странам данные не публикуются.", "Calculated by this project: the income share published by the Tourism Committee divided by official visitor numbers. No official figure exists for single countries."),
+    "inc_m_t": ("Oylik daromad", "Доход по месяцам", "Income by month"), "inc_m_what": ("Million AQSH dollari. Manba: Milliy statistika qo'mitasi, «Safarlar (turizm)» xizmatlari eksporti.", "Миллионы долларов США. Источник: Национальный комитет по статистике, экспорт услуг «Поездки (туризм)».", "Million US dollars. Source: National Statistics Committee, exports of “Trips (tourism)” services."),
+    "inc_axis": ("mln $", "млн $", "million $"), "inc_flagged": ("{m} ({v}) qo'shni oylardan ancha yuqori, sababi aniqlanmagan. U och ko'k rangda va o'rtacha hisobga kiritilmagan.", "{m} ({v}) намного выше соседних месяцев, причина не установлена. Месяц показан светлым и не входит в средние.", "{m} ({v}) is far above its neighbours and the reason is unknown. It is shown in light blue and left out of averages."),
+    "inc_v_t": ("Bir turistga to'g'ri keladigan daromad, oylar bo'yicha", "Доход на одного туриста по месяцам", "Income per visitor, month by month"), "inc_v_what": ("Qishda kam, yoz oxiri va kuzda ko'p. Uzilgan joy — o'sha oy turistlar soni e'lon qilinmagan.", "Зимой меньше, в конце лета и осенью больше. Пропуск — число туристов за месяц не публиковалось.", "Lower in winter, higher in late summer and autumn. A gap means visitor numbers were not published for that month."),
+    "inc_note": ("Oylik daromad = yil boshidan jami raqamlar farqi. Bir turistga = oylik daromad ÷ shu oydagi rasmiy turistlar soni. Prognoz = turistlar soni prognozi × kutilgan sarf; turistlar soni ma'lum, daromad hali chiqmagan oy ham oltin rangda.", "Доход за месяц = разница накопленных итогов. На туриста = доход ÷ официальное число туристов. Прогноз = прогноз числа туристов × ожидаемые расходы; месяц, где туристы известны, а доход ещё не вышел, тоже золотой.", "Monthly income is the difference between year-to-date totals. Per visitor is monthly income divided by official visitors. The forecast multiplies forecast visitors by expected spending; a month with known visitors but no published income is also gold."),
+    "ms_views": ("Ko'rishlar soni", "Число просмотров", "Page views"), "ms_share": ("1 mln ko'rishga nisbatan", "На 1 млн просмотров", "Per 1 million views"),
+    "views_one": ("{n}: vaqt bo'yicha", "{n}: динамика", "{n}: over time"),
 }
 
 
