@@ -13,7 +13,7 @@ Neighbours are a separate model (method "v2", from 24 Dec 2026). Kazakhstan, Kyr
 come mostly to visit relatives, all year round, and their 2025 figures were published rounded to 100 000, so
 "same month last year" alone produced false swings (Kyrgyzstan: +31% in October, -37% in November). Their forecast is
 the average of the seasonal forecast and the mean of the latest 3 months. On past months this cut the 1-month error
-for these markets from about 10% to 7%; for seasonal markets (Russia, China, India, Türkiye) it made things worse, so
+for these markets from 13.6% to 10.7% (60 cases); for seasonal markets (Russia, China, India, Türkiye) it made things worse, so
 they keep the first method. It was chosen on that same history: only the live record can confirm it.
 
 Two kinds of scored forecasts, kept apart:

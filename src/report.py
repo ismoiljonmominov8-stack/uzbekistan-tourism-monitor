@@ -215,6 +215,7 @@ def score_section(r: Report):
                      f"{b.at[1, 'bias']:+.1%}".replace("-", "−"), str(int(b.at[1, "n"]))])
     r.table(["Bozor", "1 oy oldin", "2 oy", "3 oy", "Siljish", "Holatlar"], rows, [2600, 1300, 1300, 1300, 1300, 1200], align="right")
     live = df[df["kind"] == "live"]
+    live = live[~live.duplicated(["data_through", "level", "target", "forecast"])]   # unchanged v2 copies count once
     scored = live[live["actual"].notna()]
     if len(scored):
         r.p(f"Jonli prognozlar: {len(scored)} tasi baholandi, o'rtacha xato {scored['error'].abs().mean():.1%}, "

@@ -178,6 +178,8 @@ footer{max-width:1180px;margin:26px auto 0;color:var(--muted);font-size:14px}
   .two .r{grid-template-columns:minmax(0,1fr)}
   #month-btns{flex-wrap:nowrap;overflow-x:auto}#month-btns button{white-space:nowrap;flex:none}
   button{padding:8px 11px}
+  #fc-table th:nth-child(2),#fc-table td:nth-child(2){display:none}
+  #fc-table th,#fc-table td{padding-left:4px;padding-right:4px;white-space:normal;font-size:13px}#fc-table .rng{font-size:12px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{.side,.util,.controls{display:none}.app{display:block}}
