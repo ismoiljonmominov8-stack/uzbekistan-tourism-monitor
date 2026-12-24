@@ -599,8 +599,9 @@ function drawScore(){
     targets.forEach(x => {
       const r = f.rows.find(q => q.target === x); const td = document.createElement("td");
       if (r) {
-        const v = document.createElement("div"); v.textContent = nf(r.forecast);
-        const rg = document.createElement("div"); rg.className = "rng"; rg.textContent = nf(r.lo) + "–" + nf(r.hi);
+        const k = x => nf(Math.round(x / 1000) * 1000);     // neighbours: the range is the forecast, rounded to thousands
+        const v = document.createElement("div"); v.textContent = f.band ? k(r.lo) + "–" + k(r.hi) : nf(r.forecast);
+        const rg = document.createElement("div"); rg.className = "rng"; rg.textContent = f.band ? "≈ " + k(r.forecast) : nf(r.lo) + "–" + nf(r.hi);
         td.append(v, rg);
       } else { td.textContent = t("not_enough"); td.style.color = css("--muted"); }
       tr.appendChild(td);

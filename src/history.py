@@ -202,7 +202,7 @@ def score_data() -> dict | None:
         c = cur.get(level)
         fc.append({"level": level, "name": scorecard.NAME_UZ.get(level, level),
                    "last": c["last"] if c else None, "last_value": c["last_value"] if c else None,
-                   "rows": c["rows"] if c else []})
+                   "rows": c["rows"] if c else [], "band": level in scorecard.NEIGHBOURS})
     live_n = int(((df["kind"] == "live") & df["actual"].notna()).sum())
     return {"accuracy": acc, "forecasts": fc, "live_scored": live_n,
             "live_logged": int((df["kind"] == "live").sum()), "damp": forecast.DAMP}

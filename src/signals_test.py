@@ -108,7 +108,7 @@ def backtest_rows() -> pd.DataFrame:
             pts = scorecard.monthly_points(y_c, yl_c, level)
             if c not in pts or pts[c]["kind"] not in ("month", "span"):
                 continue
-            for r in scorecard.project(pts, c):
+            for r in scorecard.project(pts, c, level=level):
                 a = actual[level].get(r["target"])
                 if not a or a["kind"] != "month":
                     continue

@@ -9,6 +9,13 @@ Growth is damped (only DAMP = 75% of recent growth assumed to continue, see fore
 calibrated: once a level/horizon has 8+ scored back-test forecasts, the range is the 10th-90th percentile
 of its past errors (target: the actual falls inside ~80% of the time); otherwise the method range is used.
 
+Neighbours are a separate model (method "v2", from 24 Dec 2026). Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan
+come mostly to visit relatives, all year round, and their 2025 figures were published rounded to 100 000, so
+"same month last year" alone produced false swings (Kyrgyzstan: +31% in October, -37% in November). Their forecast is
+the average of the seasonal forecast and the mean of the latest 3 months. On past months this cut the 1-month error
+for these markets from about 10% to 7%; for seasonal markets (Russia, China, India, Türkiye) it made things worse, so
+they keep the first method. It was chosen on that same history: only the live record can confirm it.
+
 Two kinds of scored forecasts, kept apart:
   backtest — rolling back-test: for every past month c with enough data, pretend the data ends at c and
              forecast c+1 .. c+3. Gives dozens of measured forecasts now. (December totals of finished
@@ -52,6 +59,8 @@ def rounding_unit(v: int, exact: bool) -> int:
     return u if u >= 100 else 0
 COUNTRIES = ["Kazakhstan", "Kyrgyzstan", "Tajikistan", "Russia", "China", "Türkiye", "India",
              "Turkmenistan", "Republic of Korea"]
+NEIGHBOURS = {"Kazakhstan", "Kyrgyzstan", "Tajikistan", "Turkmenistan"}
+METHOD = "v2"          # logged with every live forecast; "v1" = everything saved before the neighbours were split off
 NAME_UZ = {"TOTAL": "Jami", "Kazakhstan": "Qozog'iston", "Kyrgyzstan": "Qirg'iziston", "Tajikistan": "Tojikiston",
            "Russia": "Rossiya", "China": "Xitoy", "Türkiye": "Turkiya", "India": "Hindiston",
            "Turkmenistan": "Turkmaniston", "Republic of Korea": "Janubiy Koreya"}
@@ -94,7 +103,7 @@ def monthly_points(ytd: pd.DataFrame, yearly: pd.DataFrame, level: str) -> dict[
     return out
 
 
-def project(pts: dict[str, dict], last: str, horizon: int = HORIZON) -> list[dict]:
+def project(pts: dict[str, dict], last: str, horizon: int = HORIZON, level: str = "") -> list[dict]:
     """Forecasts for last+1 .. last+horizon (may cross the year end). [] if inputs are missing."""
     usable = ("month", "span")
     pairs = []
@@ -111,6 +120,7 @@ def project(pts: dict[str, dict], last: str, horizon: int = HORIZON) -> list[dic
     damp = lambda r: 1 + (r - 1) * DAMP  # noqa: E731
     six = [damp(p[1] / p[2]) for p in pairs if p[3]] or [damp(p[1] / p[2]) for p in pairs]
     lo_r, hi_r = min(six + [central]), max(six + [central])
+    recent = [pts[ym_add(last, -k)]["v"] for k in range(3)] if level in NEIGHBOURS else None
     out = []
     for h in range(1, horizon + 1):
         target = ym_add(last, h)
@@ -121,8 +131,11 @@ def project(pts: dict[str, dict], last: str, horizon: int = HORIZON) -> list[dic
         if not base["exact"] and rel == 0:
             rel = ROUNDED_PAD if base["kind"] != "month" else 0
         rel = min(rel, 0.5)
-        out.append({"target": target, "h": h, "forecast": round(base["v"] * central),
-                    "lo": round(base["v"] * (1 - rel) * lo_r), "hi": round(base["v"] * (1 + rel) * hi_r),
+        f, lo, hi = base["v"] * central, base["v"] * (1 - rel) * lo_r, base["v"] * (1 + rel) * hi_r
+        if recent:      # neighbours: half seasonal, half latest level; the rounding of the base then counts half
+            run = sum(recent) / 3
+            f, lo, hi, rel = (f + run) / 2, (lo + min(recent)) / 2, (hi + max(recent)) / 2, rel / 2
+        out.append({"target": target, "h": h, "forecast": round(f), "lo": round(lo), "hi": round(hi),
                     "growth": round(central, 3), "rounding": round(rel, 3)})
     return out
 
@@ -167,7 +180,7 @@ def current(ytd=None, yearly=None) -> dict[str, dict]:
         if not months:
             continue
         last = max(pts)
-        rows = apply_calibration(project(pts, last), level, calibration())
+        rows = apply_calibration(project(pts, last, level=level), level, calibration())
         out[level] = {"last": last, "rows": rows, "last_value": round(pts[last]["v"])}
     return out
 
@@ -188,16 +201,19 @@ def coherence(cur: dict | None = None) -> list[dict]:
 
 
 def log_live(ytd=None, yearly=None) -> int:
-    """Save today's forecasts once per (data month, level, target). Returns rows added."""
+    """Save today's forecasts once per (method, data month, level, target). Returns rows added."""
     cur = current(ytd, yearly)
     old = pd.read_csv(LOG) if LOG.exists() else pd.DataFrame(columns=["made_on", "data_through", "level", "target", "h",
                                                                          "forecast", "lo", "hi", "growth"])
-    have = set(zip(old["data_through"].astype(str), old["level"].astype(str), old["target"].astype(str)))
+    if "method" not in old:
+        old["method"] = "v1"
+    old["method"] = old["method"].fillna("v1")
+    have = set(zip(old["method"], old["data_through"].astype(str), old["level"].astype(str), old["target"].astype(str)))
     new = []
     for level, c in cur.items():
         for r in c["rows"]:
-            if (c["last"], level, r["target"]) not in have:
-                new.append({"made_on": date.today().isoformat(), "data_through": c["last"], "level": level} | r)
+            if (METHOD, c["last"], level, r["target"]) not in have:
+                new.append({"made_on": date.today().isoformat(), "data_through": c["last"], "level": level, "method": METHOD} | r)
     if new:
         pd.concat([old, pd.DataFrame(new)], ignore_index=True).to_csv(LOG, index=False)
         from .util import log
@@ -222,7 +238,7 @@ def score(ytd=None, yearly=None, start: str = "2023-01") -> pd.DataFrame:
                 pts = monthly_points(y_c, yl_c, level)
                 if c not in pts or pts[c]["kind"] not in ("month", "span"):
                     continue
-                for r in project(pts, c):
+                for r in project(pts, c, level=level):
                     rows.append({"kind": "backtest", "made_on": None, "data_through": c, "level": level} | r)
     if LOG.exists():
         for r in pd.read_csv(LOG).to_dict("records"):
@@ -253,6 +269,8 @@ def summary(df: pd.DataFrame) -> pd.DataFrame:
     d = df[df["actual"].notna()].copy()
     if d.empty:
         return pd.DataFrame()
+    # a level whose method did not change is logged again unchanged under the new method name: count it once
+    d = d[(d["kind"] != "live") | ~d.duplicated(["kind", "data_through", "level", "target", "forecast"])]
     d["abs"] = d["error"].abs()
     g = d.groupby(["kind", "level", "h"])
     return pd.DataFrame({"n": g.size(), "mae": g["abs"].mean().round(3), "bias": g["error"].median().round(3),
