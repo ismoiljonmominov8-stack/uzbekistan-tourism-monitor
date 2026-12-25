@@ -1,8 +1,3 @@
-2026-12-22 05:13:22 getUpdates offset=182455076 pending=18 got=0 kinds=[]
-2026-12-22 05:14:05 getUpdates offset=182455076 pending=18 got=1 kinds=['callback_query']
-2026-12-22 05:14:05 not an event (type marketing): b9aa133d532f
-2026-12-22 05:14:06 press handled: ok b9aa133d532f
-2026-12-22 05:14:56 getUpdates offset=182455077 pending=17 got=0 kinds=[]
 2026-12-22 05:15:22 getUpdates offset=182455077 pending=17 got=1 kinds=['message']
 2026-12-22 05:15:22 message received: '❓ Yordam'
 2026-12-22 05:15:25 getUpdates offset=182455078 pending=17 got=1 kinds=['message']
@@ -198,3 +193,8 @@
 2026-12-25 05:25:21 press handled: ok 2309c23f9001
 2026-12-25 05:25:21 getUpdates offset=182455088 pending=17 got=0 kinds=[]
 2026-12-25 08:17:53 getUpdates offset=182455088 pending=17 got=0 kinds=[]
+2026-12-25 11:51:34 getUpdates offset=182455088 pending=17 got=0 kinds=[]
+2026-12-25 11:52:24 getUpdates offset=182455088 pending=17 got=0 kinds=[]
+2026-12-25 11:52:43 getUpdates offset=182455088 pending=17 got=0 kinds=[]
+2026-12-25 11:52:43 getUpdates offset=182455088 pending=17 got=0 kinds=[]
+2026-12-25 11:52:46 getUpdates offset=182455088 pending=17 got=0 kinds=[]
