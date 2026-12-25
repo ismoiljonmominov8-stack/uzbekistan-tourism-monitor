@@ -1,8 +1,3 @@
-2026-12-22 05:15:22 getUpdates offset=182455077 pending=17 got=1 kinds=['message']
-2026-12-22 05:15:22 message received: '❓ Yordam'
-2026-12-22 05:15:25 getUpdates offset=182455078 pending=17 got=1 kinds=['message']
-2026-12-22 05:15:25 message received: '💰 Turizm daromadi'
-2026-12-22 05:16:15 getUpdates offset=182455079 pending=17 got=0 kinds=[]
 2026-12-22 05:17:06 getUpdates offset=182455079 pending=17 got=0 kinds=[]
 2026-12-22 05:17:56 getUpdates offset=182455079 pending=17 got=0 kinds=[]
 2026-12-22 05:18:46 getUpdates offset=182455079 pending=17 got=0 kinds=[]
@@ -198,3 +193,8 @@
 2026-12-25 11:52:43 getUpdates offset=182455088 pending=17 got=0 kinds=[]
 2026-12-25 11:52:43 getUpdates offset=182455088 pending=17 got=0 kinds=[]
 2026-12-25 11:52:46 getUpdates offset=182455088 pending=17 got=0 kinds=[]
+2026-12-25 12:23:16 getUpdates offset=182455088 pending=17 got=0 kinds=[]
+2026-12-25 12:24:06 getUpdates offset=182455088 pending=17 got=0 kinds=[]
+2026-12-25 12:24:25 getUpdates offset=182455088 pending=17 got=0 kinds=[]
+2026-12-25 12:24:25 getUpdates offset=182455088 pending=17 got=0 kinds=[]
+2026-12-25 12:24:28 getUpdates offset=182455088 pending=17 got=0 kinds=[]
