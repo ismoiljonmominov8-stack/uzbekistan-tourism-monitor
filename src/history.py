@@ -307,6 +307,15 @@ def income_data() -> dict | None:
         return None
 
 
+def packages_data() -> list[dict] | None:
+    """Tours to Uzbekistan offered abroad, summary per market (collected by hand from operators' websites)."""
+    p = config.DATA / "package_summary.csv"
+    if not p.exists():
+        return None
+    d = pd.read_csv(p, keep_default_na=False, na_values=[""])
+    return [{k: (None if pd.isna(v) else v) for k, v in r.items()} for r in d.to_dict("records")]
+
+
 def build():
     df = pageviews.load()
     wide = pageviews.market_daily(df)
@@ -390,7 +399,7 @@ def build():
         overall = None
     data = {"dates": dates, "series": series, "monthly": monthly, "overall": overall, "trends": trends_data(),
             "score": score_data(), "leisure": leisure_data(), "attraction": attraction_data(), "map": map_data(wide, proj, mon),
-            "income": income_data(), "events": ev_list, "effects": ev_rows, "ev_summary": ev_summary,
+            "income": income_data(), "packages": packages_data(), "events": ev_list, "effects": ev_rows, "ev_summary": ev_summary,
             "updated": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
             "first": dates[0], "last": dates[-1]}
     a2 = json.loads((VENDOR / "iso_numeric_alpha2.json").read_text(encoding="utf-8"))

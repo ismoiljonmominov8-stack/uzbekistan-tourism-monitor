@@ -178,6 +178,7 @@ footer{max-width:1180px;margin:26px auto 0;color:var(--muted);font-size:14px}
   .two .r{grid-template-columns:minmax(0,1fr)}
   #month-btns{flex-wrap:nowrap;overflow-x:auto}#month-btns button{white-space:nowrap;flex:none}
   button{padding:8px 11px}
+  #pk-table th,#pk-table td{white-space:normal;padding-left:5px;padding-right:5px;font-size:14px}
   #fc-table th:nth-child(2),#fc-table td:nth-child(2){display:none}
   #fc-table th,#fc-table td{padding-left:4px;padding-right:4px;white-space:normal;font-size:13px}#fc-table .rng{font-size:12px}
 }
@@ -238,6 +239,7 @@ footer{max-width:1180px;margin:26px auto 0;color:var(--muted);font-size:14px}
 <section><h3 class="title" data-i18n="inc_m_t"></h3><p class="what" data-i18n="inc_m_what"></p><div id="inc-chart" class="chart"></div><p class="note" id="inc-flag"></p></section>
 <section><h3 class="title" data-i18n="inc_v_t"></h3><p class="what" data-i18n="inc_v_what"></p><div id="inc-per" class="chart" style="height:320px"></div>
 <details class="howto"><summary data-i18n="howto"></summary><div data-i18n-html="inc_note"></div></details></section>
+<section id="pk-box"><h3 class="title" data-i18n="pk_t"></h3><p class="what" data-i18n="pk_what"></p><div class="tablewrap"><table class="tbl" id="pk-table"></table></div><p class="note" data-i18n="pk_note"></p></section>
 </div>
 <div class="view" id="v-purpose" hidden>
 <h1 data-i18n="ch2_t"></h1><p class="intro" data-i18n="ch2_p"></p>
@@ -521,6 +523,12 @@ function drawIncome(){
   Plotly.react("inc-per", ys.map((y, i) => { const r = p.filter(x => x.m.startsWith(y));
     return {type: "scatter", mode: "lines+markers", name: y, x: [...Array(12).keys()], y: [...Array(12).keys()].map(k => (r.find(x => +x.m.slice(5) - 1 === k) || {}).per ?? null), connectgaps: false, line: {color: col[i], width: i === ys.length - 1 ? 3 : 2}, marker: {size: 7},
       customdata: [...Array(12).keys()].map(k => monLong(y + "-" + String(k + 1).padStart(2, "0"))), hovertemplate: "%{customdata}: $%{y:,.0f}<extra></extra>"}; }), L2, cfgMini);
+}
+function drawPackages(){
+  const P = D.packages; if (!P || !P.length) { document.getElementById("pk-box").style.display = "none"; return; }
+  const c = (v, n) => v == null ? "—" : usd(v) + `<div class="rng">${t("pk_n", {n})}</div>`;
+  document.getElementById("pk-table").innerHTML = `<thead><tr><th>${t("c_market")}</th><th>${t("pk_days")}</th><th>${t("pk_fl")}</th><th>${t("pk_nofl")}</th></tr></thead><tbody>` +
+    P.map(r => `<tr><td>${flag(r.a2)} ${ckey(r.market)}</td><td>${dec(r.days)}</td><td>${c(r.usd_flight, r.n_flight)}</td><td>${c(r.usd_noflight, r.n_noflight)}</td></tr>`).join("") + "</tbody>";
 }
 // ---------------------------------------------------------------- small charts
 function spark(vals, opt){            // inline SVG: bars (months, gaps allowed) or a line (weeks)
@@ -1076,7 +1084,7 @@ document.querySelectorAll("[data-meas]").forEach(b => b.onclick = () => {
 document.querySelectorAll("[data-og]").forEach(b => b.onclick = () => {
   og = b.dataset.og; document.querySelectorAll("[data-og]").forEach(x => x.classList.toggle("on", x===b)); drawOverall(); });
 // one view per question; a view is drawn when it is opened (charts need a visible box) and again after a language change
-const VIEWS = {overview: [drawOverview], arrivals: [drawOverall, drawArrivals, drawScore], income: [drawIncome], purpose: [drawLeisure],
+const VIEWS = {overview: [drawOverview], arrivals: [drawOverall, drawArrivals, drawScore], income: [drawIncome, drawPackages], purpose: [drawLeisure],
   markets: [drawAttraction, drawTrends], map: [() => MAPS.refresh && MAPS.refresh()], interest: [drawViews], events: [() => MAPS.events && MAPS.events(), renderEvents], methods: []};
 const OLD = {ch1: "arrivals", ch2: "purpose", ch3: "markets", ch4: "map", ch5: "events", ch6: "methods"};
 let drawn = new Set(), current = null;
