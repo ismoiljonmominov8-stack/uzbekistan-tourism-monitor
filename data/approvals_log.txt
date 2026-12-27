@@ -1,5 +1,3 @@
-2026-12-24 05:17:47 getUpdates offset=182455083 pending=20 got=0 kinds=[]
-2026-12-24 05:18:32 getUpdates offset=182455083 pending=20 got=0 kinds=[]
 2026-12-24 05:18:32 getUpdates offset=182455083 pending=20 got=0 kinds=[]
 2026-12-24 05:35:13 getUpdates offset=182455083 pending=20 got=3 kinds=['callback_query', 'callback_query', 'callback_query']
 2026-12-24 05:35:13 press handled: no 15f3d3c5408f
@@ -198,3 +196,5 @@
 2026-12-27 13:11:52 getUpdates offset=182455090 pending=17 got=0 kinds=[]
 2026-12-27 13:12:42 getUpdates offset=182455090 pending=17 got=0 kinds=[]
 2026-12-27 13:13:01 getUpdates offset=182455090 pending=17 got=0 kinds=[]
+2026-12-27 14:56:21 getWebhookInfo failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-27 14:56:21 getUpdates offset=182455090 pending=17 got=0 kinds=[]
